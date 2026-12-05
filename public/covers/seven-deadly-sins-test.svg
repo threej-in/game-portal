@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">7 Deadly Sins Test</title>
+  <desc id="desc">Seven colored choice markers surround a hidden result waiting for a friend to guess.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#171020"/>
+      <stop offset=".52" stop-color="#3b1832"/>
+      <stop offset="1" stop-color="#130d1a"/>
+    </linearGradient>
+    <radialGradient id="center" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#fff1d6"/>
+      <stop offset=".55" stop-color="#e5b86f"/>
+      <stop offset="1" stop-color="#aa614c"/>
+    </radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#050207" flood-opacity=".72"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="282" fill="none" stroke="#a2677e" stroke-width="3" stroke-dasharray="10 16" opacity=".5"/>
+  <text x="70" y="104" fill="#d5afbd" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="8">SEVEN CHOICES · ONE REVEAL</text>
+  <g font-family="Arial, sans-serif" font-size="28" font-weight="900" text-anchor="middle" filter="url(#shadow)">
+    <g transform="translate(400 170)"><circle r="54" fill="#d15e83"/><text y="10" fill="#351324">P</text></g>
+    <g transform="translate(603 268)"><circle r="54" fill="#7fbf7b"/><text y="10" fill="#17301c">E</text></g>
+    <g transform="translate(653 487)"><circle r="54" fill="#d9574f"/><text y="10" fill="#381516">W</text></g>
+    <g transform="translate(514 662)"><circle r="54" fill="#779bc9"/><text y="10" fill="#18263a">S</text></g>
+    <g transform="translate(286 662)"><circle r="54" fill="#d6b252"/><text y="10" fill="#3a2b13">G</text></g>
+    <g transform="translate(147 487)"><circle r="54" fill="#d8814d"/><text y="10" fill="#3d2115">G</text></g>
+    <g transform="translate(197 268)"><circle r="54" fill="#9f6bc2"/><text y="10" fill="#29173a">L</text></g>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="400" cy="430" r="145" fill="#1d1123" stroke="#6d4058" stroke-width="8"/>
+    <circle cx="400" cy="430" r="108" fill="url(#center)"/>
+    <text x="400" y="474" text-anchor="middle" fill="#341729" font-family="Arial, sans-serif" font-size="130" font-weight="900">?</text>
+  </g>
+  <path d="M334 724c24-37 61-55 101-55 58 0 105 37 105 82 0 27-17 52-45 67l8 56-55-38c-5 1-9 1-13 1-58 0-105-38-105-86 0-9 1-18 4-27z" fill="#f2e9db" stroke="#cda98f" stroke-width="7" filter="url(#shadow)"/>
+  <text x="435" y="775" text-anchor="middle" fill="#3c2433" font-family="Arial, sans-serif" font-size="29" font-weight="900">YOUR GUESS?</text>
+  <rect x="0" y="850" width="800" height="150" fill="#0e0812" opacity=".97"/>
+  <text x="400" y="915" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="53" font-weight="900">7 DEADLY SINS</text>
+  <text x="400" y="966" text-anchor="middle" fill="#e5b86f" font-family="Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="9">TEST</text>
+</svg>

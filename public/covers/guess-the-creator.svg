@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Guess the Creator</title>
+  <desc id="desc">Four creator silhouettes surround a question mark in a daily trivia puzzle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#17122e"/>
+      <stop offset=".5" stop-color="#39256d"/>
+      <stop offset="1" stop-color="#101c38"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffca58"/>
+      <stop offset="1" stop-color="#ff7657"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#05030c" flood-opacity=".6"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="92" cy="112" r="210" fill="#8e6cff" opacity=".12"/>
+  <circle cx="730" cy="780" r="250" fill="#ff7657" opacity=".1"/>
+  <text x="400" y="105" text-anchor="middle" fill="#d8d1ff" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="8">TODAY'S CREATOR</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(108 210)">
+      <rect width="270" height="230" rx="34" fill="#251d49" stroke="#7f6ac5" stroke-width="4"/>
+      <circle cx="135" cy="82" r="47" fill="#8f80be"/>
+      <path d="M54 204c10-60 44-91 81-91s71 31 81 91" fill="#8f80be"/>
+    </g>
+    <g transform="translate(422 210)">
+      <rect width="270" height="230" rx="34" fill="#251d49" stroke="#7f6ac5" stroke-width="4"/>
+      <circle cx="135" cy="82" r="47" fill="#8f80be"/>
+      <path d="M54 204c10-60 44-91 81-91s71 31 81 91" fill="#8f80be"/>
+    </g>
+    <g transform="translate(108 480)">
+      <rect width="270" height="230" rx="34" fill="#251d49" stroke="#7f6ac5" stroke-width="4"/>
+      <circle cx="135" cy="82" r="47" fill="#8f80be"/>
+      <path d="M54 204c10-60 44-91 81-91s71 31 81 91" fill="#8f80be"/>
+    </g>
+    <g transform="translate(422 480)">
+      <rect width="270" height="230" rx="34" fill="#251d49" stroke="#7f6ac5" stroke-width="4"/>
+      <circle cx="135" cy="82" r="47" fill="#8f80be"/>
+      <path d="M54 204c10-60 44-91 81-91s71 31 81 91" fill="#8f80be"/>
+    </g>
+  </g>
+  <circle cx="400" cy="460" r="105" fill="url(#glow)" stroke="#fff3c6" stroke-width="10" filter="url(#shadow)"/>
+  <text x="400" y="502" text-anchor="middle" fill="#25152f" font-family="Arial, sans-serif" font-size="124" font-weight="900">?</text>
+  <text x="400" y="825" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="67" font-weight="900">GUESS THE</text>
+  <text x="400" y="902" text-anchor="middle" fill="url(#glow)" font-family="Arial, sans-serif" font-size="76" font-weight="900">CREATOR</text>
+  <text x="400" y="950" text-anchor="middle" fill="#c7bee8" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="7">THREE CLUES · TWO GUESSES</text>
+</svg>

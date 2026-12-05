@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Sequin Play Guide cover</title>
+  <desc id="desc">Five numbered fabric tiles arranged as a colorful daily ordering puzzle.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18203d"/>
+      <stop offset="0.55" stop-color="#31245b"/>
+      <stop offset="1" stop-color="#6b2f70"/>
+    </linearGradient>
+    <pattern id="stitch" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 14h7M21 14h7M14 0v7M14 21v7" stroke="#fff" stroke-width="2" opacity="0.08"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#090b1f" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#background)"/>
+  <rect width="900" height="1200" rx="52" fill="url(#stitch)"/>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="124" fill="#ffdc72" font-size="42" font-weight="800" letter-spacing="12">DAILY ORDER</text>
+    <text x="450" y="220" fill="#fff" font-size="104" font-weight="900">SEQUIN</text>
+  </g>
+  <g filter="url(#shadow)" font-family="Trebuchet MS, Verdana, sans-serif" font-size="70" font-weight="900" text-anchor="middle">
+    <g transform="translate(120 334) rotate(-7 120 120)">
+      <rect width="240" height="240" rx="42" fill="#ef5474" stroke="#ff9dad" stroke-width="9"/>
+      <path d="M22 42h196M22 198h196" stroke="#941e4a" stroke-width="6" stroke-dasharray="12 13" opacity="0.55"/>
+      <text x="120" y="148" fill="#fff">3</text>
+    </g>
+    <g transform="translate(480 310) rotate(6 140 140)">
+      <rect width="280" height="280" rx="46" fill="#46b8d2" stroke="#a7f0fa" stroke-width="9"/>
+      <path d="M26 48h228M26 232h228" stroke="#176b91" stroke-width="6" stroke-dasharray="12 13" opacity="0.55"/>
+      <text x="140" y="170" fill="#fff">1</text>
+    </g>
+    <g transform="translate(72 655) rotate(5 105 105)">
+      <rect width="210" height="210" rx="38" fill="#f4b942" stroke="#ffe7a5" stroke-width="9"/>
+      <path d="M20 38h170M20 172h170" stroke="#a66519" stroke-width="6" stroke-dasharray="11 12" opacity="0.55"/>
+      <text x="105" y="132" fill="#342044">5</text>
+    </g>
+    <g transform="translate(344 630) rotate(-4 120 120)">
+      <rect width="240" height="240" rx="42" fill="#65ca75" stroke="#c9f7b8" stroke-width="9"/>
+      <path d="M22 42h196M22 198h196" stroke="#247343" stroke-width="6" stroke-dasharray="12 13" opacity="0.55"/>
+      <text x="120" y="148" fill="#fff">2</text>
+    </g>
+    <g transform="translate(631 666) rotate(8 95 95)">
+      <rect width="190" height="190" rx="34" fill="#9a75e8" stroke="#d9c9ff" stroke-width="9"/>
+      <path d="M18 34h154M18 156h154" stroke="#523594" stroke-width="6" stroke-dasharray="10 11" opacity="0.55"/>
+      <text x="95" y="121" fill="#fff">4</text>
+    </g>
+  </g>
+  <path d="M175 955h550" stroke="#ffdc72" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 22"/>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="1041" fill="#fff" font-size="44" font-weight="800">3 ROUNDS</text>
+    <text x="450" y="1111" fill="#d8c8ff" font-size="34" font-weight="700" letter-spacing="6">SORT FIVE ITEMS</text>
+  </g>
+</svg>

@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { AdultGamesToggle } from "@/components/adult-games-toggle";
 import { HomeFab } from "@/components/home-fab";
 import { SiteFooter } from "@/components/site-footer";
-import { getAllGames } from "@/lib/games";
+import { getAllCategories, getAllGames, sortGamesByNewest } from "@/lib/games";
 import { getMostPlayedGameSlug, readPlayStats, sortGamesByPopularity } from "@/lib/play-stats";
 import { readAllVideos } from "@/lib/video-store";
 
@@ -18,15 +19,109 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Home() {
+type HomePageProps = {
+  searchParams: Promise<{
+    sort?: string;
+    adult?: string;
+    category?: string;
+  }>;
+};
+
+export default async function Home({ searchParams }: HomePageProps) {
+  const { sort, adult, category } = await searchParams;
   const [stats, mostPlayedSlug, videos] = await Promise.all([readPlayStats(), getMostPlayedGameSlug(), readAllVideos()]);
-  const games = sortGamesByPopularity(getAllGames(), stats);
+  const allGames = getAllGames();
+  const categories = getAllCategories();
+  const sortMode = sort === "newest" ? "newest" : "popular";
+  const showAdult = adult === "show";
+  const activeCategory = category && categories.includes(category) ? category : "";
+  const orderedGames = sortMode === "newest" ? sortGamesByNewest(allGames) : sortGamesByPopularity(allGames, stats);
+  const games = orderedGames.filter(
+    (game) => (showAdult || !game.ageRating) && (!activeCategory || game.categories.includes(activeCategory)),
+  );
+
+  const catalogHref = (
+    nextSort: "popular" | "newest",
+    nextShowAdult: boolean,
+    nextCategory = activeCategory,
+  ) => {
+    const params = new URLSearchParams();
+    if (nextSort === "newest") params.set("sort", "newest");
+    if (nextShowAdult) params.set("adult", "show");
+    if (nextCategory) params.set("category", nextCategory);
+    const query = params.toString();
+    return query ? `/?${query}` : "/";
+  };
 
   return (
     <main>
+      <section aria-label="Catalog controls" className="flex flex-wrap items-center justify-between gap-2 px-2 pb-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center rounded-full border border-slate-700/80 bg-slate-950/80 p-1 shadow-lg shadow-black/20 backdrop-blur">
+            <span className="px-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">Sort</span>
+            <Link
+              href={catalogHref("popular", showAdult)}
+              aria-current={sortMode === "popular" ? "page" : undefined}
+              className={`rounded-full px-3 py-1.5 text-xs font-semibold transition ${
+                sortMode === "popular" ? "bg-cyan-400 text-slate-950" : "text-slate-300 hover:bg-slate-800 hover:text-white"
+              }`}
+            >
+              Most played
+            </Link>
+            <Link
+              href={catalogHref("newest", showAdult)}
+              aria-current={sortMode === "newest" ? "page" : undefined}
+              className={`rounded-full px-3 py-1.5 text-xs font-semibold transition ${
+                sortMode === "newest" ? "bg-cyan-400 text-slate-950" : "text-slate-300 hover:bg-slate-800 hover:text-white"
+              }`}
+            >
+              Newest
+            </Link>
+          </div>
+          <form className="inline-flex items-center rounded-full border border-slate-700/80 bg-slate-950/80 p-1 shadow-lg shadow-black/20 backdrop-blur">
+            {sortMode === "newest" ? <input type="hidden" name="sort" value="newest" /> : null}
+            {showAdult ? <input type="hidden" name="adult" value="show" /> : null}
+            <label htmlFor="home-category" className="sr-only">
+              Filter games by category
+            </label>
+            <select
+              id="home-category"
+              name="category"
+              defaultValue={activeCategory}
+              className="max-w-40 rounded-full bg-transparent px-3 py-1.5 text-xs font-semibold text-slate-200 outline-none focus:bg-slate-900 sm:max-w-52"
+            >
+              <option value="" className="bg-slate-950">All categories</option>
+              {categories.map((item) => (
+                <option key={item} value={item} className="bg-slate-950">
+                  {item}
+                </option>
+              ))}
+            </select>
+            <button
+              type="submit"
+              className="rounded-full bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-100 transition hover:bg-cyan-400 hover:text-slate-950"
+            >
+              Filter
+            </button>
+          </form>
+        </div>
+        <AdultGamesToggle
+          showAdult={showAdult}
+          showHref={catalogHref(sortMode, true)}
+          hideHref={catalogHref(sortMode, false)}
+        />
+      </section>
       <section aria-label="Game catalog">
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5 xl:grid-cols-6">
-          {games.map((game) => (
+        {games.length === 0 ? (
+          <div className="mx-2 rounded-2xl border border-slate-800 bg-slate-950/70 px-5 py-8 text-center">
+            <p className="text-sm text-slate-300">No visible games match this category.</p>
+            <Link href={catalogHref(sortMode, showAdult, "")} className="mt-3 inline-flex text-sm font-semibold text-cyan-300 hover:text-cyan-200">
+              Show all categories
+            </Link>
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5 xl:grid-cols-6">
+            {games.map((game) => (
             <article
               key={game.slug}
               className="group relative aspect-[4/5] overflow-hidden rounded-lg border border-slate-800 bg-slate-900 shadow-lg shadow-black/30 transition duration-200 hover:shadow-2xl hover:shadow-black/50"
@@ -86,8 +181,9 @@ export default async function Home() {
                 {game.title}
               </div>
             </article>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
       </section>
       <section aria-label="Game index" className="mt-6 border-t border-slate-800/70 px-3 py-4">
         <h2 className="text-sm font-semibold uppercase tracking-[0.22em] text-slate-500">Game index</h2>
@@ -99,7 +195,7 @@ export default async function Home() {
           ))}
         </div>
       </section>
-      <SiteFooter gameCount={games.length} videoCount={videos.length} />
+      <SiteFooter gameCount={allGames.length} videoCount={videos.length} />
       <HomeFab />
     </main>
   );

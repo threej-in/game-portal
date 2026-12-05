@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">GridzyPals cover</title>
+  <desc id="desc">Colorful letter tiles connected into a word path on a bright blue board.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff8ff"/>
+      <stop offset="0.48" stop-color="#63cfe9"/>
+      <stop offset="1" stop-color="#3385c8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#164f82"/>
+      <stop offset="1" stop-color="#0b315f"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="185%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#07365f" flood-opacity="0.42"/>
+    </filter>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#background)"/>
+  <circle cx="119" cy="184" r="78" fill="#fff" opacity="0.18"/>
+  <circle cx="777" cy="327" r="113" fill="#fff" opacity="0.13"/>
+  <rect x="93" y="318" width="714" height="666" rx="57" fill="url(#panel)" stroke="#b9f2ff" stroke-width="8" filter="url(#shadow)"/>
+  <g stroke="#ffd34f" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#glow)">
+    <path d="M218 474L450 474 682 646 450 818 218 818"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" font-size="72" font-weight="900" text-anchor="middle" filter="url(#shadow)">
+    <g transform="translate(138 394)"><rect width="160" height="160" rx="35" fill="#ff6b67" stroke="#ffb9a8" stroke-width="8"/><text x="80" y="106" fill="#fff">G</text></g>
+    <g transform="translate(370 394)"><rect width="160" height="160" rx="35" fill="#ffbd3f" stroke="#ffe59e" stroke-width="8"/><text x="80" y="106" fill="#17365c">R</text></g>
+    <g transform="translate(602 566)"><rect width="160" height="160" rx="35" fill="#6dd07e" stroke="#c6f4b6" stroke-width="8"/><text x="80" y="106" fill="#fff">I</text></g>
+    <g transform="translate(370 738)"><rect width="160" height="160" rx="35" fill="#9078e8" stroke="#d8c9ff" stroke-width="8"/><text x="80" y="106" fill="#fff">D</text></g>
+    <g transform="translate(138 738)"><rect width="160" height="160" rx="35" fill="#45bfe0" stroke="#b8eff8" stroke-width="8"/><text x="80" y="106" fill="#fff">Z</text></g>
+    <g transform="translate(138 566)"><rect width="160" height="160" rx="35" fill="#f186d0" stroke="#ffd0ef" stroke-width="8"/><text x="80" y="106" fill="#fff">Y</text></g>
+    <g transform="translate(370 566)"><rect width="160" height="160" rx="35" fill="#3fc4a1" stroke="#b8f5df" stroke-width="8"/><text x="80" y="106" fill="#fff">P</text></g>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="127" fill="#0c3c70" font-size="42" font-weight="800" letter-spacing="10">CONNECT THE LETTERS</text>
+    <text x="450" y="230" fill="#fff" font-size="94" font-weight="900">GRIDZYPALS</text>
+    <rect x="224" y="1041" width="452" height="94" rx="47" fill="#ffd34f"/>
+    <text x="450" y="1104" fill="#17365c" font-size="37" font-weight="900">SOLO  |  RELAX</text>
+  </g>
+</svg>

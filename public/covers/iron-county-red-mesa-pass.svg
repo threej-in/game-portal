@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Iron County: Red Mesa Pass catalog cover</title>
+  <desc id="desc">An original canyon tower-defense scene with a winding road, defensive positions, and incoming vehicles.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#162638"/>
+      <stop offset="1" stop-color="#d5764b"/>
+    </linearGradient>
+    <linearGradient id="mesa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b84f35"/>
+      <stop offset="1" stop-color="#55291f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#160c0a" flood-opacity=".7"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="526" cy="76" r="41" fill="#ffd889" opacity=".85"/>
+  <path d="M0 156h74l31-70h118l25 70h87l26-52h105l26 52h148v244H0z" fill="url(#mesa)"/>
+  <path d="M0 231h120l44-43h93l47 43h336v169H0z" fill="#713724" opacity=".78"/>
+  <path d="M-18 365c141-13 178-78 274-74 92 4 109 57 218 42 72-10 116-47 184-36" fill="none" stroke="#d9a66f" stroke-width="62"/>
+  <path d="M-18 365c141-13 178-78 274-74 92 4 109 57 218 42 72-10 116-47 184-36" fill="none" stroke="#f4d7a0" stroke-opacity=".55" stroke-width="4" stroke-dasharray="20 18"/>
+  <g filter="url(#shadow)">
+    <path d="M131 270h54l12 24h-78z" fill="#263b38" stroke="#0e1718" stroke-width="5"/>
+    <rect x="137" y="245" width="40" height="31" rx="5" fill="#42645a" stroke="#0e1718" stroke-width="5"/>
+    <path d="M157 244v-29m0 0 27 11" fill="none" stroke="#e6c875" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="127" cy="300" r="10" fill="#121a1c"/><circle cx="188" cy="300" r="10" fill="#121a1c"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M437 292h63l20 24h-98z" fill="#242d34" stroke="#10161c" stroke-width="5"/>
+    <rect x="450" y="273" width="42" height="25" rx="4" fill="#56646d"/>
+    <circle cx="439" cy="321" r="11" fill="#10161c"/><circle cx="503" cy="321" r="11" fill="#10161c"/>
+  </g>
+  <g fill="#f0c75c" stroke="#2d1b18" stroke-width="5" filter="url(#shadow)">
+    <circle cx="267" cy="244" r="22"/><circle cx="353" cy="278" r="22"/><circle cx="552" cy="245" r="22"/>
+  </g>
+  <g fill="#2d1b18" font-family="Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">
+    <text x="267" y="251">A</text><text x="353" y="285">B</text><text x="552" y="252">F</text>
+  </g>
+  <rect x="28" y="27" width="403" height="100" rx="16" fill="#0b1620" fill-opacity=".9" stroke="#f0c75c" stroke-width="3" filter="url(#shadow)"/>
+  <text x="50" y="62" fill="#f0c75c" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">IRON COUNTY</text>
+  <text x="50" y="106" fill="#fff" font-family="Arial, sans-serif" font-size="39" font-weight="900">RED MESA PASS</text>
+  <rect x="395" y="349" width="217" height="30" rx="15" fill="#0b1620" fill-opacity=".88"/>
+  <text x="504" y="370" fill="#f4d7a0" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="3">HOLD 4 WAVES</text>
+</svg>

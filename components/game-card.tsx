@@ -14,6 +14,11 @@ export function GameCard({ game }: GameCardProps) {
             {category}
           </span>
         ))}
+        {game.ageRating ? (
+          <span className="rounded-full border border-red-300/70 bg-red-950/90 px-3 py-1 text-xs font-semibold text-red-50">
+            {game.ageRating}
+          </span>
+        ) : null}
         <span
           className={`rounded-full px-3 py-1 text-xs font-semibold ${
             game.mobile
@@ -27,8 +32,8 @@ export function GameCard({ game }: GameCardProps) {
       <h3 className="text-xl font-semibold text-slate-100">{game.title}</h3>
       <p className="mt-2 text-sm text-slate-400">{game.shortDescription}</p>
       <div className="mt-4 flex items-center gap-2">
-        <Link className="btn btn-primary" href={`/play/${game.slug}`}>
-          Play
+        <Link className="btn btn-primary" href={game.ageRating ? `/game/${game.slug}` : `/play/${game.slug}`}>
+          {game.ageRating ? "Age warning" : "Play"}
         </Link>
         <Link className="btn btn-secondary" href={`/game/${game.slug}`}>
           Details

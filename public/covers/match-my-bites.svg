@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Match My Bites cover</title>
+  <desc id="desc">A cheerful fish swimming toward six floating bites in a bright underwater scene.</desc>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18c8d8"/>
+      <stop offset="0.52" stop-color="#087aa6"/>
+      <stop offset="1" stop-color="#063659"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd84d"/>
+      <stop offset="1" stop-color="#ff7a32"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#001d38" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#water)"/>
+  <circle cx="112" cy="164" r="54" fill="#9ef4f0" opacity="0.16"/>
+  <circle cx="748" cy="268" r="88" fill="#9ef4f0" opacity="0.12"/>
+  <circle cx="684" cy="108" r="26" fill="#d8ffff" opacity="0.45"/>
+  <path d="M0 973c128-58 235-57 349 0 128 64 243 63 351 2 72-41 139-50 200-28v253H0z" fill="#052a43"/>
+  <path d="M66 1082c30-97 58-150 84-159 31 67 38 159 21 277H68zM750 1200c-18-122-5-220 39-294 39 62 54 160 44 294z" fill="#29ad7b" opacity="0.85"/>
+  <g filter="url(#shadow)">
+    <path d="M202 635c-102-61-127-165-69-263 62 17 112 58 151 124z" fill="#ff8a35"/>
+    <ellipse cx="415" cy="582" rx="234" ry="169" fill="url(#fish)"/>
+    <path d="M376 439c23-71 82-117 176-136-5 86-43 143-114 173z" fill="#ffb23f"/>
+    <path d="M393 723c49 60 116 83 200 70-31-77-83-120-157-128z" fill="#f26a2d"/>
+    <circle cx="527" cy="529" r="39" fill="#fff"/>
+    <circle cx="539" cy="535" r="17" fill="#082c48"/>
+    <circle cx="545" cy="528" r="5" fill="#fff"/>
+    <path d="M585 606c42-19 75-16 100 9-27 38-64 51-111 39" fill="none" stroke="#082c48" stroke-width="18" stroke-linecap="round"/>
+    <path d="M303 575c46 25 77 67 93 125" fill="none" stroke="#d75829" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <g fill="#ffe16a" stroke="#fff3ac" stroke-width="8">
+    <circle cx="682" cy="579" r="26"/>
+    <circle cx="744" cy="535" r="23"/>
+    <circle cx="795" cy="478" r="20"/>
+    <circle cx="823" cy="414" r="17"/>
+    <circle cx="832" cy="353" r="14"/>
+    <circle cx="823" cy="300" r="11"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="122" fill="#eaffff" font-size="54" font-weight="700" letter-spacing="10">GLORIOUS GULP</text>
+    <text x="450" y="203" fill="#fff" font-size="82" font-weight="900">MATCH MY BITES</text>
+    <rect x="238" y="850" width="424" height="112" rx="56" fill="#ff5f35" stroke="#ffbd54" stroke-width="8"/>
+    <text x="450" y="928" fill="#fff" font-size="62" font-weight="900">6 BITES</text>
+    <text x="450" y="1037" fill="#bdfbff" font-size="34" font-weight="700" letter-spacing="5">TIME  |  GROW  |  MATCH</text>
+  </g>
+</svg>

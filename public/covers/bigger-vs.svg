@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Bigger vs cover</title>
+  <desc id="desc">Two contrasting geometric objects stand beside measurement marks in a size comparison challenge.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3d1"/>
+      <stop offset="0.55" stop-color="#ffd46d"/>
+      <stop offset="1" stop-color="#ff9856"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#25b9e8"/>
+      <stop offset="1" stop-color="#1255aa"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a54"/>
+      <stop offset="1" stop-color="#c91f47"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#7d2d28" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#background)"/>
+  <path d="M0 840C170 780 314 812 450 886c138 75 285 75 450 2v312H0z" fill="#172843"/>
+  <g fill="none" stroke="#9d4e43" stroke-width="6" opacity="0.42">
+    <path d="M82 310h64M82 390h38M82 470h64M82 550h38M82 630h64M82 710h38M82 790h64"/>
+    <path d="M106 288v526"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M195 782V535c0-34 28-62 62-62h128c34 0 62 28 62 62v247z" fill="url(#blue)"/>
+    <path d="M247 473l74-116 74 116z" fill="#25b9e8"/>
+    <rect x="270" y="625" width="103" height="157" rx="10" fill="#e6f9ff" opacity="0.8"/>
+    <path d="M501 782V350c0-45 37-82 82-82h102c45 0 82 37 82 82v432z" fill="url(#red)"/>
+    <path d="M550 268l84-146 84 146z" fill="#ff6a58"/>
+    <g fill="#ffdca6" opacity="0.88">
+      <rect x="550" y="405" width="62" height="72" rx="8"/>
+      <rect x="655" y="405" width="62" height="72" rx="8"/>
+      <rect x="550" y="522" width="62" height="72" rx="8"/>
+      <rect x="655" y="522" width="62" height="72" rx="8"/>
+    </g>
+  </g>
+  <path d="M159 827h649" stroke="#fff3d1" stroke-width="12" stroke-linecap="round"/>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="103" fill="#172843" font-size="48" font-weight="800" letter-spacing="10">HOW BIG?</text>
+    <text x="450" y="964" fill="#fff" font-size="108" font-weight="900">BIGGER</text>
+    <rect x="337" y="994" width="226" height="91" rx="45" fill="#ffd248"/>
+    <text x="450" y="1063" fill="#172843" font-size="64" font-weight="900">VS</text>
+    <text x="450" y="1145" fill="#ffdca6" font-size="31" font-weight="700" letter-spacing="5">ESTIMATE THE SCALE</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Football Krillion catalog cover</title>
+  <desc id="desc">An original illustration of a football pitch, ball, and seven trivia markers.</desc>
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d503c"/>
+      <stop offset="1" stop-color="#092c29"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f5d76e" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#f5d76e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#001b16" flood-opacity=".6"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#grass)"/>
+  <path d="M0 72h640M0 328h640M160 0v400M480 0v400" stroke="#fff" stroke-opacity=".055" stroke-width="80"/>
+  <rect x="22" y="22" width="596" height="356" rx="24" fill="none" stroke="#d9f1dc" stroke-opacity=".68" stroke-width="4"/>
+  <path d="M320 22v356" stroke="#d9f1dc" stroke-opacity=".68" stroke-width="4"/>
+  <circle cx="320" cy="200" r="74" fill="url(#glow)" stroke="#d9f1dc" stroke-opacity=".68" stroke-width="4"/>
+  <g fill="#f3cd5f" stroke="#102d2c" stroke-width="4" filter="url(#shadow)">
+    <circle cx="116" cy="92" r="17"/><circle cx="184" cy="92" r="17"/>
+    <circle cx="456" cy="92" r="17"/><circle cx="524" cy="92" r="17"/>
+    <circle cx="116" cy="308" r="17"/><circle cx="184" cy="308" r="17"/>
+    <circle cx="524" cy="308" r="17"/>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="320" cy="200" r="48" fill="#f8f5e8" stroke="#102d2c" stroke-width="5"/>
+    <path d="M320 174l24 17-9 28h-30l-9-28z" fill="#102d2c"/>
+    <path d="M320 152v22m45 32-21-15m4 53-13-25m-50 25 20-25m-30-13 21-15" fill="none" stroke="#102d2c" stroke-width="8"/>
+  </g>
+  <rect x="110" y="127" width="132" height="146" rx="18" fill="#071f20" fill-opacity=".9" stroke="#f3cd5f" stroke-width="3" filter="url(#shadow)"/>
+  <text x="176" y="168" fill="#f3cd5f" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="3">DAILY</text>
+  <text x="176" y="237" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="900" text-anchor="middle">7</text>
+  <text x="176" y="258" fill="#bcd4ca" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">QUESTIONS</text>
+  <rect x="398" y="127" width="132" height="146" rx="18" fill="#071f20" fill-opacity=".9" stroke="#f3cd5f" stroke-width="3" filter="url(#shadow)"/>
+  <text x="464" y="168" fill="#f3cd5f" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="3">RARE</text>
+  <text x="464" y="226" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="900" text-anchor="middle">100</text>
+  <text x="464" y="258" fill="#bcd4ca" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">POINTS</text>
+  <path d="M72 345h496" stroke="#f3cd5f" stroke-width="3" stroke-linecap="round"/>
+  <text x="320" y="367" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="4">FOOTBALL KRILLION</text>
+</svg>

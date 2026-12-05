@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Deepcut Duel catalog cover</title>
+  <desc id="desc">An original trivia illustration of two drills descending toward rare underground treasures.</desc>
+  <defs>
+    <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172431"/>
+      <stop offset="1" stop-color="#291c2a"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334d5a"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#07090e" flood-opacity=".75"/>
+    </filter>
+    <filter id="glow" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#earth)"/>
+  <path d="M0 126h640M0 205h640M0 285h640M0 350h640" stroke="#c99558" stroke-opacity=".15" stroke-width="3"/>
+  <path d="M0 166l82-31 80 28 85-36 82 42 89-35 93 28 129-40v278H0z" fill="#462d2a" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <path d="M171 104h104l-16 222h-72z" fill="url(#shaft)" stroke="#816149" stroke-width="5"/>
+    <path d="M365 104h104l-16 222h-72z" fill="url(#shaft)" stroke="#816149" stroke-width="5"/>
+    <path d="M181 111l84 0-42 72z" fill="#d9664f" stroke="#141b23" stroke-width="6"/>
+    <path d="M375 111l84 0-42 72z" fill="#5aa3bd" stroke="#141b23" stroke-width="6"/>
+    <path d="M223 176v106m194-106v106" stroke="#d7c2a0" stroke-width="10" stroke-dasharray="17 12"/>
+    <path d="M201 279h44l-22 43z" fill="#e8b94e" stroke="#141b23" stroke-width="6"/>
+    <path d="M395 279h44l-22 43z" fill="#e8b94e" stroke="#141b23" stroke-width="6"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="321" cy="319" r="28" fill="#5ee0d4"/>
+    <path d="M321 282l27 22-10 35h-34l-10-35z" fill="#8ff7ee" stroke="#d9fffb" stroke-width="4"/>
+  </g>
+  <g fill="#d7b15a" filter="url(#shadow)">
+    <circle cx="100" cy="252" r="19"/><circle cx="529" cy="234" r="19"/>
+    <path d="M84 345l16-31 16 31z"/><path d="M514 342l15-31 16 31z"/>
+  </g>
+  <g fill="#efe4cf" font-family="Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">
+    <text x="223" y="89">YOU</text><text x="417" y="89">RIVAL</text>
+  </g>
+  <rect x="28" y="24" width="359" height="89" rx="18" fill="#08131d" fill-opacity=".94" stroke="#e8b94e" stroke-width="3" filter="url(#shadow)"/>
+  <text x="51" y="56" fill="#e8b94e" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">FIVE QUESTIONS · RARE ANSWERS</text>
+  <text x="51" y="96" fill="#fff" font-family="Arial, sans-serif" font-size="41" font-weight="900">DEEPCUT DUEL</text>
+  <rect x="366" y="352" width="246" height="30" rx="15" fill="#08131d" fill-opacity=".9"/>
+  <text x="489" y="373" fill="#f2e8d4" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">DAILY · UNLIMITED · 1V1</text>
+</svg>

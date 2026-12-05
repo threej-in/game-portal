@@ -24,7 +24,11 @@ const tempRoot = await fsp.mkdtemp(path.join(os.tmpdir(), "game-portal-sync-"));
 
 async function copyDirectory(source, target) {
   await fsp.mkdir(target, { recursive: true });
-  await fsp.cp(source, target, { recursive: true, force: true });
+  await fsp.cp(source, target, {
+    recursive: true,
+    force: true,
+    filter: (sourcePath) => path.basename(sourcePath) !== ".git",
+  });
 }
 
 async function syncEntry(entry) {

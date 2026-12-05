@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Moon Juego</title>
+  <desc id="desc">A trivia rocket climbs from Spain toward the moon through seven rarity-scored stages.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset=".55" stop-color="#28204e"/>
+      <stop offset="1" stop-color="#090b18"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="35%" cy="30%" r="72%">
+      <stop offset="0" stop-color="#fff5c9"/>
+      <stop offset=".58" stop-color="#ddce9b"/>
+      <stop offset="1" stop-color="#877b72"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff4a0"/>
+      <stop offset=".45" stop-color="#f6b13d"/>
+      <stop offset="1" stop-color="#d53937"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="210%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#02030a" flood-opacity=".72"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#space)"/>
+  <g fill="#e7e4ff" opacity=".72">
+    <circle cx="88" cy="122" r="4"/><circle cx="188" cy="77" r="3"/><circle cx="685" cy="112" r="5"/>
+    <circle cx="721" cy="310" r="3"/><circle cx="584" cy="192" r="4"/><circle cx="116" cy="475" r="3"/>
+  </g>
+  <circle cx="565" cy="252" r="155" fill="url(#moon)" filter="url(#shadow)"/>
+  <g fill="#8b8076" opacity=".38">
+    <circle cx="517" cy="208" r="28"/><circle cx="626" cy="278" r="38"/><circle cx="526" cy="333" r="22"/>
+  </g>
+  <path d="M123 720c85-112 156-78 213-169 50-80 26-166 109-231" fill="none" stroke="#14142c" stroke-width="30" stroke-linecap="round" opacity=".65"/>
+  <path d="M123 720c85-112 156-78 213-169 50-80 26-166 109-231" fill="none" stroke="#f2c64f" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 19"/>
+  <g font-family="Arial, sans-serif" font-weight="900" text-anchor="middle">
+    <g transform="translate(140 693)"><circle r="29" fill="#65c6aa"/><text y="8" fill="#17332f" font-size="22">1</text></g>
+    <g transform="translate(221 624)"><circle r="29" fill="#91ca83"/><text y="8" fill="#243329" font-size="22">2</text></g>
+    <g transform="translate(297 564)"><circle r="29" fill="#c7cb69"/><text y="8" fill="#343124" font-size="22">3</text></g>
+    <g transform="translate(342 487)"><circle r="29" fill="#efc657"/><text y="8" fill="#3c2d24" font-size="22">4</text></g>
+    <g transform="translate(355 414)"><circle r="29" fill="#efa047"/><text y="8" fill="#3c2623" font-size="22">5</text></g>
+    <g transform="translate(381 350)"><circle r="29" fill="#e66c45"/><text y="8" fill="#3b2023" font-size="22">6</text></g>
+    <g transform="translate(441 306)"><circle r="31" fill="#d9424c" stroke="#ffd178" stroke-width="5"/><text y="8" fill="#3a1720" font-size="22">7</text></g>
+  </g>
+  <g transform="translate(245 395) rotate(29)" filter="url(#shadow)">
+    <path d="M0-122c51 24 82 67 83 132L39 67h-78L-83 10C-82-55-51-98 0-122z" fill="#f4eee2" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+    <circle cy="-34" r="29" fill="#4e79a0" stroke="#bfe4ed" stroke-width="7"/>
+    <path d="M-47 40l-57 58 72-14zm94 0l57 58-72-14z" fill="#d43b3e" stroke="#ff8d73" stroke-width="6"/>
+    <path d="M-30 69L0 155 30 69z" fill="url(#flame)"/>
+    <path d="M-16 72L0 128 16 72z" fill="#fff5a9"/>
+  </g>
+  <rect x="0" y="810" width="800" height="190" fill="#070916" opacity=".97"/>
+  <text x="400" y="900" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="91" font-weight="900">MOON JUEGO</text>
+  <text x="400" y="958" text-anchor="middle" fill="#f2c64f" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="7">SEVEN ANSWERS · 700 METRES</text>
+</svg>

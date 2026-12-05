@@ -790,22 +790,6 @@ const coreGames: Game[] = [
     embedUrl: "https://backmir.org/en/",
   },
   {
-    slug: "wildkin",
-    title: "Wildkin",
-    coverImage: "/covers/wildkin.svg",
-    shortDescription: "Browser creature RPG with catching, evolution, teams, and turn-based battles.",
-    description:
-      "Wildkin is a free browser creature RPG in public beta from @playwildkin. Players explore four regions, catch and evolve creatures, and build a team for turn-based battles, with 52 creatures including evolved forms. Players share the overworld and chat, while battles and saved progress are individual. A free account is required, and the game needs a WebGPU-capable browser with hardware acceleration. This is a link-only listing to the official hosted game because no open-source code or rehosting permission was provided. The site could not be reached from the local verification environment when this listing was added.",
-    categories: ["RPG", "Multiplayer"],
-    tags: ["Creatures", "WebGPU", "Turn Based"],
-    featured: false,
-    mobile: false,
-    license: "Proprietary link-only listing; no open-source or rehosting permission provided",
-    sourceUrl: "https://playwildkin.online/",
-    attribution: "Wildkin / @playwildkin",
-    embedUrl: "https://playwildkin.online/",
-  },
-  {
     slug: "nonograms-games",
     title: "Nonograms.games",
     coverImage: "/covers/nonograms-games.svg",
@@ -870,38 +854,6 @@ const coreGames: Game[] = [
     embedUrl: "https://countrydraw.games/",
   },
   {
-    slug: "mystrix-seed-vault-petition",
-    title: "Mystrix — The Seed Vault Petition",
-    coverImage: "/covers/mystrix-seed-vault.svg",
-    shortDescription: "Browser-playable interactive mystery where choices shape the story.",
-    description:
-      "Mystrix — The Seed Vault Petition is a free browser-playable interactive mystery hosted by Mystrix. Player choices shape the story, and the experience can remember earlier decisions as the mystery develops. This is an external link-only listing to the hosted story because the suggestion did not grant rehosting, redistribution, or embedding permission. The page timed out from the local verification environment when this listing was added, so the listing uses the submitted details.",
-    categories: ["Adventure", "Interactive Fiction"],
-    tags: ["Mystery", "Choices", "Story"],
-    featured: false,
-    mobile: true,
-    license: "Proprietary external link-only listing; no rehosting, redistribution, or embedding permission provided",
-    sourceUrl: "https://mystrix.ink/stories/st_41c16b0e3b42?action=start",
-    attribution: "Mystrix",
-    embedUrl: "https://mystrix.ink/stories/st_41c16b0e3b42?action=start",
-  },
-  {
-    slug: "supaida-spider-solitaire",
-    title: "SupaiDa — Spider Solitaire",
-    coverImage: "/covers/supaida.webp",
-    shortDescription: "Free Japanese Spider Solitaire with 1, 2, and 4-suit boards.",
-    description:
-      "SupaiDa is a free Japanese Spider Solitaire game that runs entirely in the browser. Players can clear 1-suit, 2-suit, or 4-suit boards with hint, undo, and auto-save support. No account or download is required, and deals plus progress save automatically between sessions. It works on desktop, tablet, and mobile browsers. This is an external link-only listing because no source-code reuse, rehosting, or embedding permission was provided.",
-    categories: ["Card", "Puzzle"],
-    tags: ["Solitaire", "Spider", "Japanese"],
-    featured: false,
-    mobile: true,
-    license: "Proprietary external link-only listing; no source-code reuse, rehosting, or embedding permission provided",
-    sourceUrl: "https://supaida.org/",
-    attribution: "SupaiDa",
-    embedUrl: "https://supaida.org/",
-  },
-  {
     slug: "fleetoku",
     title: "Fleetoku",
     coverImage: "/covers/fleetoku.jpg",
@@ -934,22 +886,6 @@ const coreGames: Game[] = [
     embedUrl: "https://coreball.gg/",
   },
   {
-    slug: "daily-red-game",
-    title: "Daily Red Game",
-    coverImage: "/covers/daily-red-game.png",
-    shortDescription: "Unofficial daily six-on-six browser battle with date-based practice.",
-    description:
-      "Daily Red Game is an independently operated, unofficial fan site based on Daily Red by amoi-builds. It offers a daily six-on-six browser battle against RED using six level 100 Pokemon from Generations I-III, plus date-based practice, controls, and team guides. No sign-up is required. This listing links to the independently hosted fan website and does not claim ownership of the original game or Pokemon assets. Licensing, rights, and suitability should be independently reviewed before any deeper integration; no source-code reuse, rehosting, redistribution, or embedding permission was provided.",
-    categories: ["Strategy", "RPG"],
-    tags: ["Daily", "Fan Project", "Turn Based"],
-    featured: false,
-    mobile: true,
-    license: "Unofficial fan-project external link-only listing; ownership and licensing should be independently reviewed; no rehosting, redistribution, or embedding permission provided",
-    sourceUrl: "https://dailyredgame.com/",
-    attribution: "DailyRedGame.com; based on Daily Red by amoi-builds",
-    embedUrl: "https://dailyredgame.com/",
-  },
-  {
     slug: "roadrival",
     title: "RoadRival",
     coverImage: "/covers/roadrival.webp",
@@ -980,22 +916,6 @@ const coreGames: Game[] = [
     sourceUrl: "https://q-gambit.com/",
     attribution: "Q-Gambit creator",
     embedUrl: "https://q-gambit.com/",
-  },
-  {
-    slug: "all-22-pokemon",
-    title: "All 22 Pokemon",
-    coverImage: "/covers/all-22-pokemon.webp",
-    shortDescription: "Unofficial football roster builder with 22 positions and draft challenges.",
-    description:
-      "All 22 Pokemon is a free, unofficial browser football team builder with 22 roster positions. Players can filter by generation, switch between 3-4 and 4-3 defensive formations, shuffle rosters, use scouting guidance, draft with friends, and attempt challenge modes including the 17-0 Challenge. The lineup builder works without an account. This is an external game and tool listing only. The site is not affiliated with Nintendo, Game Freak, Creatures, or The Pokemon Company, and Pokemon assets belong to their respective owners. No source-code reuse, rehosting, redistribution, or embedding permission was provided.",
-    categories: ["Sports", "Strategy"],
-    tags: ["Team Builder", "Football", "Fan Project"],
-    featured: false,
-    mobile: true,
-    license: "Unofficial fan-project external link-only listing; Pokemon assets belong to their respective owners and no rehosting, redistribution, or embedding permission was provided",
-    sourceUrl: "https://all22pokemon.top/",
-    attribution: "All 22 Pokemon; unofficial fan project",
-    embedUrl: "https://all22pokemon.top/",
   },
   {
     slug: "bubble-shooter-ultra",
@@ -1461,6 +1381,760 @@ const coreGames: Game[] = [
     attribution: "Jing Lee / Poke Survivor Wildlands team; engine adapted from JPTER78",
     embedUrl: "https://pokesurvivor.app/play/",
   },
+  {
+    slug: "schizle",
+    title: "Schizle",
+    coverImage: "/covers/schizle.svg",
+    shortDescription: "Compare clues and reports to expose the impossible story in each daily case.",
+    description:
+      "Schizle is a free daily browser logic game set in the fictional Department of Oddities. Each night shift contains three cases: players compare three pieces of evidence with three reports, identify the one report that contradicts the clues, and then review the explanation. A case can be solved without guessing because every required clue is included in the file. The game has no timer, takes roughly three to five minutes per shift, requires no account or download, and saves progress in the current browser. Daily shifts, an archive, practice cases, hints, keyboard controls, and shareable spoiler-free results are available on the official site. This is an external link-only editorial listing; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Puzzle", "Logic"],
+    tags: ["Daily Challenge", "Deduction", "Mystery"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://schizle.org/about/",
+    attribution: "Schizle / chengdajun",
+    embedUrl: "https://schizle.org/",
+  },
+  {
+    slug: "guess-the-creator",
+    title: "Guess the Creator",
+    coverImage: "/covers/guess-the-creator.svg",
+    shortDescription: "Reveal career, audience, and name clues to identify the daily creator.",
+    description:
+      "Guess the Creator is a short daily browser trivia game made by FameMetric. Players choose between four creators using up to three progressively revealed clues about career, audience, and name initials, with two guesses available to solve the puzzle. A new challenge opens each day at midnight UTC, and browser-local streak tracking records continued play. The game works on phones and desktop browsers without a download, account, or payment. Creator answers link to FameMetric profiles and supporting career or audience sources; FameMetric states that some profile portraits are generated illustrations and that Codex assisted with development. This is an external link-only listing to the original hosted game; no copying, rehosting, redistribution, embedding, source-code reuse, portrait reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Puzzle"],
+    tags: ["Daily Challenge", "Creators", "Clue Game"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, rehosting, redistribution, embedding, source-code reuse, portrait reuse, or additional asset permission provided",
+    sourceUrl: "https://famemetric.com/en/guess",
+    attribution: "FameMetric",
+    embedUrl: "https://famemetric.com/en/guess",
+  },
+  {
+    slug: "terraday",
+    title: "Terraday",
+    coverImage: "/covers/terraday.svg",
+    shortDescription: "Identify the daily mystery country from its outline or distance clues.",
+    description:
+      "Terraday is a free daily geography game with a new mystery country at 00:00 UTC. Daily challenges alternate between choosing a country from a four-choice outline round and narrowing down a country through distance feedback. The site also offers country practice rounds and additional geography puzzles for players who want to continue after the shared challenge. It works in desktop and mobile browsers without an account, payment, or download. This is an external link-only listing to the official hosted game; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Geography", "Puzzle"],
+    tags: ["Daily Challenge", "Country Outlines", "Distance Clues"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://terraday.io/about/",
+    attribution: "Terraday",
+    embedUrl: "https://terraday.io/",
+  },
+  {
+    slug: "mykrillion-original-practice",
+    title: "MyKrillion Original Practice",
+    coverImage: "/covers/mykrillion-practice.svg",
+    shortDescription: "Find uncommon valid answers across seven fast, replayable trivia prompts.",
+    description:
+      "MyKrillion Original Practice is a free browser trivia game built around a replayable bank of original questions. Each round presents seven prompts with 25 seconds available for each answer. Players type one valid response and receive more points for less-obvious picks, followed by an example and scoring context after the prompt. New rounds can be drawn from the question bank for continued practice. It works on desktop and mobile browsers without an account or download. This is an external link-only listing to the official hosted game; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Word"],
+    tags: ["Rarity Scoring", "Timed", "Replayable"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://mykrillion.com/krillion-practice",
+    attribution: "MyKrillion",
+    embedUrl: "https://mykrillion.com/krillion-practice",
+  },
+  {
+    slug: "targon-climb-guide",
+    title: "Targon Climb Guide",
+    coverImage: "/covers/targon-climb-guide.svg",
+    shortDescription: "Play the daily rare-answer League trivia challenge with rules and scoring guidance.",
+    description:
+      "Targon Climb Guide is an independent browser play page and strategy resource for the daily Targon Climb trivia challenge. The guide embeds the original game from targonclimb.com, explains its rarity-based scoring, covers modes and controls, and offers spoiler-free strategy and result guidance. The original fan-made quiz asks players to find valid League of Legends answers while less-common responses produce stronger scores. The guide states that it does not own the game and clearly credits its original creator. Targon Climb is not an official Riot Games title, and neither the game nor this independent guide is endorsed or sponsored by Riot Games; League of Legends and related rights belong to Riot Games. This is an external link-only resource listing, not a hosted copy, and no copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Guide"],
+    tags: ["Daily Challenge", "Rarity Scoring", "League of Legends Fan Game"],
+    featured: false,
+    mobile: true,
+    license:
+      "Independent proprietary external resource; no copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided, and Riot Games retains rights to League of Legends",
+    sourceUrl: "https://targonclimb.com/",
+    attribution:
+      "Independent guide at targonclimbgame.com; original game by targonclimb.com; League of Legends rights belong to Riot Games",
+    embedUrl: "https://targonclimbgame.com/",
+  },
+  {
+    slug: "krillion-unlimited-practice-guide",
+    title: "Krillion Unlimited Practice Guide",
+    coverImage: "/covers/krillion-unlimited-practice-guide.svg",
+    shortDescription: "Practice rare-answer trivia with scoring guides, dated answers, and mode comparisons.",
+    description:
+      "Krillion Unlimited Practice Guide is an independent, unofficial browser companion for rare-answer trivia. Its play page uses the public embed supplied by Unlimited Krillion at unlimitedkrillion.com and adds its own scoring explanations, dated practice answers, mode comparisons, and strategy guidance. The embedded practice edition has separate questions, tiers, scores, and results from the original game at krillion.io; scores and purchases do not transfer between providers. This guide is also separate from Threej's existing Rare Dive and MyKrillion listings. The site identifies itself as fan-made and states that it is neither krillion.io nor krillionunlimited.com. This is a clearly labeled external link-only resource; no hosting, copying, re-embedding, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Guide"],
+    tags: ["Rarity Scoring", "Practice", "Mode Comparison"],
+    featured: false,
+    mobile: true,
+    license:
+      "Unofficial proprietary external resource; no hosting, copying, re-embedding, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://krillionunlimited.xyz/",
+    attribution:
+      "Independent guide at krillionunlimited.xyz; public embed provided by unlimitedkrillion.com; original Krillion at krillion.io",
+    embedUrl: "https://krillionunlimited.xyz/",
+  },
+  {
+    slug: "chess-mars",
+    title: "Chess Mars",
+    coverImage: "/covers/chess-mars.svg",
+    shortDescription: "Choose a computer opponent and clock, then play a guest chess match.",
+    description:
+      "Chess Mars offers a browser chess board for practicing against the computer without signing in. Players can choose a computer opponent and clock settings before starting a match, making it suitable for quick games as well as longer practice sessions. The official page describes the mode as offline chess practice and is directly playable in a modern browser. This is a direct external link-only listing to the official Chess Mars page; no embedding, copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Board", "Strategy"],
+    tags: ["Chess", "Computer Opponent", "Guest Play"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://chessmars.com/play/offline",
+    attribution: "Chess Mars",
+    embedUrl: "https://chessmars.com/play/offline",
+  },
+  {
+    slug: "boreen-unlimited",
+    title: "Boreen Unlimited",
+    coverImage: "/covers/boreen-unlimited.svg",
+    shortDescription: "Travel farther with rare answers across seven-question Irish trivia runs.",
+    description:
+      "Boreen Unlimited is a free, replayable browser trivia game focused on Ireland. Each run contains seven questions, and valid answers award a distance based on rarity: less-common correct responses carry the player farther. The site offers a shared Daily Challenge and replayable Unlimited Challenges, with a standard 25-second timer or an untimed option that retains the same distance scoring. Its mixed Ireland quiz cycles through multiple runs before questions repeat. Boreen Unlimited identifies itself as an independent fan-made trivia practice project inspired by the separate Boreen game and states that it is not affiliated with boreen.ie, boreen.co.uk, or boreen.scot. This is an external link-only listing to the operator's hosted game; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Geography"],
+    tags: ["Ireland", "Rarity Scoring", "Timed or Untimed"],
+    featured: false,
+    mobile: true,
+    license:
+      "Unofficial proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://boreengame.com/",
+    attribution:
+      "Boreen Unlimited; independent fan-made project not affiliated with boreen.ie, boreen.co.uk, or boreen.scot",
+    embedUrl: "https://boreengame.com/",
+  },
+  {
+    slug: "tidebird-island",
+    title: "3x3eggs: Tidebird Island",
+    coverImage: "/covers/tidebird-island.svg",
+    shortDescription: "Raid guarded nests, escape with eggs, and hatch island animals at camp.",
+    description:
+      "3x3eggs: Tidebird Island is a free original 3D browser adventure made by the independent 3x3eggs team. Players sneak into guarded nests, carry eggs across a safe line, hatch animals at camp, place animals in pens to earn coins, train speed, and unlock seven island regions. The game includes 42 base animals, timed island events, optional multiplication practice, guest-local saves, optional account-based cloud sync, and friend multiplayer rooms. Keyboard players use WASD or the arrow keys, Space, E, and mouse look, while phones use twin-stick-style touch controls and on-screen actions. It requires a modern WebGL 2 browser but no account or download for guest play. This direct external listing launches the creator-hosted English game; embedding, copying, rehosting, redistribution, source-code reuse, artwork reuse, and additional asset use are not authorized.",
+    categories: ["Adventure", "Simulation"],
+    tags: ["3D", "Animal Collection", "Multiplayer"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; embedding, copying, rehosting, redistribution, source-code reuse, artwork reuse, and additional asset use are not authorized",
+    sourceUrl: "https://3x3eggs.com/about",
+    attribution: "3x3eggs independent development team",
+    embedUrl: "https://play.3x3eggs.com/?lang=en",
+  },
+  {
+    slug: "rupee-recount",
+    title: "Rupee Recount",
+    coverImage: "/covers/rupee-recount.svg",
+    shortDescription: "Deduce the mix of rupee notes from a total, note count, and daily clue.",
+    description:
+      "Rupee Recount is a free daily arithmetic and logic puzzle made by ModuMath in Korea. Players determine how many ₹10, ₹20, and ₹50 notes are in a till using the total value, total number of notes, and one additional clue. The same daily puzzle is available in English and Hindi, with an optional hint, answer checking, and a worked solution that verifies both the note count and rupee total. It runs directly in desktop and mobile browsers without an account or download. The implementation is publicly visible on GitHub, but the repository declares no software license, so no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset rights are inferred. This direct external listing uses the playable URL supplied by ModuMath.",
+    categories: ["Puzzle", "Educational"],
+    tags: ["Daily Challenge", "Arithmetic", "English and Hindi"],
+    featured: false,
+    mobile: true,
+    license:
+      "Public source repository with no declared license; external link-only listing with no copying, rehosting, redistribution, embedding, source-code reuse, artwork reuse, or additional asset rights inferred",
+    sourceUrl: "https://github.com/lmo0317/modumath-probability-lab",
+    attribution: "ModuMath",
+    embedUrl:
+      "https://lmo0317.github.io/modumath-probability-lab/rupee-recount/?lang=en&utm_source=threej_games&utm_medium=directory&utm_campaign=india_math",
+  },
+  {
+    slug: "timeflung",
+    title: "Timeflung",
+    coverImage: "/covers/timeflung.svg",
+    shortDescription: "Explore a 3D globe and choose the historical event closest to each target year.",
+    description:
+      "Timeflung is a free daily history puzzle created by Miles Lee. Each daily expedition contains five rounds with ten event stops per round on an interactive 3D globe. Players inspect the events and choose the one closest in year to the prompt, earning points based on chronological distance for a maximum daily score of 500. The current expedition starts in relaxed mode and can be played as a guest in desktop or mobile browsers. A free optional Passport profile can save progress and support account recovery or friends, while the optional paid Expedition Pass unlocks past puzzles and additional subscriber features. This is a direct external link-only listing to the creator-hosted game; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["History", "Puzzle"],
+    tags: ["Daily Challenge", "3D Globe", "Closest Year"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://timeflung.com/about",
+    attribution: "Miles Lee / Timeflung",
+    embedUrl: "https://timeflung.com/",
+  },
+  {
+    slug: "iqtestmetric-reaction-time-test",
+    title: "IQTestMetric Reaction Time Test",
+    coverImage: "/covers/iqtestmetric-reaction-time.svg",
+    shortDescription: "Wait for the signal, react quickly, and compare five millisecond results.",
+    description:
+      "IQTestMetric Reaction Time Test is a free browser reflex game. Players activate the test, wait for the panel to show the go signal, and respond by clicking, tapping, or pressing Enter or Space while the panel is focused. Five valid rounds are measured in milliseconds, after which the page reports both the median response time and the fastest attempt. Early reactions can be retried rather than counted as valid results. It works on desktop and mobile browsers without signup or payment. Reaction measurements can vary with the device, display, browser, input hardware, and attention, and should not be treated as an intelligence score or medical assessment. This is a direct external link-only listing to IQTestMetric's hosted test; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Arcade", "Skill"],
+    tags: ["Reaction Time", "Reflex", "Five Rounds"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://iqtestmetric.com/reaction-time-test",
+    attribution: "IQTestMetric",
+    embedUrl: "https://iqtestmetric.com/reaction-time-test.html",
+  },
+  {
+    slug: "moon-juego",
+    title: "Moon Juego",
+    coverImage: "/covers/moon-juego.svg",
+    shortDescription: "Answer Spanish-culture trivia and climb farther with less-obvious valid answers.",
+    description:
+      "Moon Juego is a free independent browser trivia game about Spanish culture. Each mission contains seven open questions, with three seconds to read each prompt and 25 seconds to submit an answer. Valid answers move the player's rocket by a preset rarity distance, with less-obvious accepted responses climbing farther toward a maximum mission total of 700 metres. The game includes a 30-mission pack, archive replays, answer recaps, and browser-local progress. It supports English, Spanish, French, German, Portuguese, and Simplified Chinese; the same answer receives the same score in every language. The published rarity levels are curated scoring tiers rather than measured live player percentages. This is a direct external link-only listing to the creator-hosted game; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Educational"],
+    tags: ["Spanish Culture", "Rarity Scoring", "Six Languages"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://moonjuego.org/guide/",
+    attribution: "Moon Juego",
+    embedUrl: "https://moonjuego.org/",
+  },
+  {
+    slug: "seven-deadly-sins-test",
+    title: "7 Deadly Sins Test",
+    coverImage: "/covers/seven-deadly-sins-test.svg",
+    shortDescription: "Make seven choices, reveal your leading tendency, and let a friend guess it.",
+    description:
+      "7 Deadly Sins Test is a free browser entertainment quiz built around seven fictional everyday dilemmas. Each choice contributes to scores for Pride, Envy, Wrath, Sloth, Greed, Gluttony, and Lust; multiple tendencies can tie for the lead. After seeing the full score breakdown, a player can send a challenge link so a friend chooses the likely leader before the result is revealed. The shared link carries only the leading result or tied leaders and one answer-derived clue, while the full answer sheet and score breakdown remain in the original browser. No signup is required. The site states that the result is a conversation starter and measures neither mental health nor moral character. It records limited anonymous usage events for up to 30 days, but skips that measurement when Global Privacy Control or Do Not Track is enabled. This is a direct external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Trivia", "Social"],
+    tags: ["Personality Quiz", "Friend Challenge", "Seven Choices"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://7deadlysinstest.link/privacy/",
+    attribution: "7 Deadly Sins Test",
+    embedUrl: "https://7deadlysinstest.link/",
+  },
+  {
+    slug: "only-the-king",
+    title: "Only the King",
+    coverImage: "/covers/only-the-king.svg",
+    shortDescription: "Aim physics-driven shots that topple every guard while sparing the king.",
+    description:
+      "Only the King is a short browser physics puzzler from Zupio. Players drag backward from a ball to set both direction and power, then release it to knock down every clockwork guard without toppling the king. Its 24 levels introduce stone obstacles, bank shots, portal exits, and later setups where the first ball must position the board for a second shot. The game supports pointer and mobile drag controls and is free to play without an account or download. This is a direct external link-only listing to the original Zupio page; embedding is not permitted, and no copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission was provided.",
+    categories: ["Puzzle", "Physics"],
+    tags: ["Aim and Shoot", "24 Levels", "Portals"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; embedding is not permitted and no copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://zupio.app/games/only-the-king/guide/",
+    attribution: "Zupio",
+    embedUrl: "https://zupio.app/games/only-the-king/",
+  },
+  {
+    slug: "match-my-bites",
+    title: "Match My Bites: Glorious Gulp",
+    coverImage: "/covers/match-my-bites.svg",
+    shortDescription: "Time six fish feedings, watch the growth, and try to match a shared perfect round.",
+    description:
+      "Match My Bites is a short browser sample of Glorious Gulp by Sjouheim. One fish takes six bites: players time each feeding, watch the fish grow, then retry to match the shared 6/6 target. According to the developer, it supports touch controls and requires no account or download. The result screen includes an optional Google Play link to the full Glorious Gulp Android game, which contains ads and in-app purchases. The supplied playable URL is preserved with its sharing parameters and target value. This is a direct external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, game-file reuse, or artwork reuse permission was provided.",
+    categories: ["Arcade", "Timing"],
+    tags: ["One Touch", "Six Bites", "Score Matching"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, game-file reuse, or artwork reuse permission provided",
+    sourceUrl:
+      "https://play.google.com/store/apps/details?id=com.sjouheim.gloriousgulp&utm_source=threej&utm_medium=browser_directory&utm_campaign=gulp_match_my_bites_202612&referrer=utm_source%3Dthreej%26utm_medium%3Dbrowser_directory%26utm_campaign%3Dgulp_match_my_bites_202612",
+    attribution: "Sjouheim",
+    embedUrl:
+      "https://sjouheim.com/glorious-gulp/six-little-bites/match-my-bites.html?utm_source=friend_share&utm_medium=player_share&utm_campaign=gulp_match_my_bites_202612&target=6",
+  },
+  {
+    slug: "bigger-vs",
+    title: "Bigger vs",
+    coverImage: "/covers/bigger-vs.svg",
+    shortDescription: "Resize real-world objects beside a known reference and discover how close your scale estimate was.",
+    description:
+      "Bigger vs is a free real-world size estimation game published by YuYoung under the Bigger vs name. Players resize an illustrated object beside a known reference, lock in their estimate, then compare it with the documented measurement. Each daily puzzle has five rounds, while unlimited mode provides category-based practice and the archive keeps past daily puzzles available. The game supports mouse, keyboard, touch, and pinch controls on desktop and mobile. It requires no account or installation, stores progress in the browser, and provides measurement records with source links. The project identifies its use of AI-assisted artwork and development assistance from Claude and Codex. This is a direct external link-only listing to the original website; no copying, embedding, rehosting, redistribution, source-code reuse, or artwork reuse permission was provided.",
+    categories: ["Educational", "Puzzle"],
+    tags: ["Size Estimation", "Daily Puzzle", "Real-World Scale"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://biggervs.com/about/",
+    attribution: "YuYoung / Bigger vs",
+    embedUrl: "https://biggervs.com/",
+  },
+  {
+    slug: "sequin-play-guide",
+    title: "Sequin Play Guide",
+    coverImage: "/covers/sequin-play-guide.svg",
+    shortDescription: "Arrange five items into the requested order across three rounds of a daily sorting puzzle.",
+    description:
+      "Sequin Play Guide is an independent fan page for the daily Sequin sorting puzzle. Each puzzle has three rounds, and each round gives players up to four attempts to arrange five items in the requested order. Correct placements lock while incorrect items return for another try. The page provides playing instructions, archive guidance, comments, and an embedded copy served by the original game website at playsequin.com. It explicitly states that it is not the official Sequin website and that ownership remains with the game's creators. The responsive interface supports draggable blocks on touch devices, although input behavior can vary by browser. This listing links to the submitted independent guide only; it does not imply affiliation with the original game or permission to copy, rehost, redistribute, or reuse its code or artwork.",
+    categories: ["Puzzle", "Sorting"],
+    tags: ["Daily Puzzle", "Ordering", "Five Items"],
+    featured: false,
+    mobile: true,
+    license:
+      "Independent external play guide; no affiliation with the original game and no copying, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://playsequin.com/",
+    attribution: "Independent guide; Sequin is provided by playsequin.com",
+    embedUrl: "https://sequingame.com/",
+  },
+  {
+    slug: "always-solitaire",
+    title: "Always Solitaire",
+    coverImage: "/covers/always-solitaire.svg",
+    shortDescription: "Play hundreds of thousands of certified winnable solitaire deals in your browser.",
+    description:
+      "Always Solitaire is a free browser card-game website centered on Klondike Solitaire. Its Turn 1 game offers more than 300,000 certified winnable deals across Easy, Medium, and Hard difficulties, with no download required. Players can choose individual deals, share them with others, and optionally compete through rankings. The site also exposes additional solitaire variants through its game selector and is designed for desktop and mobile browsers. This is a direct external link-only listing to the original Always Solitaire website; the game is not available for copying, embedding, rehosting, redistribution, source-code reuse, or artwork reuse.",
+    categories: ["Card", "Puzzle"],
+    tags: ["Klondike", "Winnable Deals", "Rankings"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://alwayssolitaire.com/",
+    attribution: "Always Solitaire",
+    embedUrl: "https://alwayssolitaire.com/",
+  },
+  {
+    slug: "spider-solitaire-world",
+    title: "Spider Solitaire World",
+    coverImage: "/covers/spider-solitaire-world.svg",
+    shortDescription: "Build descending card sequences in one-, two-, or four-suit games and a dated Daily Deal.",
+    description:
+      "Spider Solitaire World is a free browser version of the classic Spider Solitaire card game. Players can choose one-suit, two-suit, or four-suit difficulty, move cards into descending sequences, use hint and undo controls, restart the current layout, or begin a new deal. A dated Daily Deal provides a shared puzzle alongside the regular game modes. This is a direct external link-only listing to the existing hosted game; no source repository, copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional hosting permission was provided.",
+    categories: ["Card", "Puzzle"],
+    tags: ["Spider Solitaire", "Daily Deal", "Four Suits"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional hosting permission provided",
+    sourceUrl: "https://spidersolitaireworld.com/",
+    attribution: "Spider Solitaire World",
+    embedUrl: "https://spidersolitaireworld.com/",
+  },
+  {
+    slug: "rivet-nova",
+    title: "Rivet Nova: Idle Online RPG",
+    coverImage: "/covers/rivet-nova.png",
+    shortDescription: "Engineer a robot, craft and trade components, then test your build in online battles and guild wars.",
+    description:
+      "Rivet Nova is a free-to-play online robot-building RPG for desktop and mobile browsers and Android. Players gather resources, research blueprints, craft and upgrade components, trade parts through the player market, join guilds, and prepare specialized builds for automatic PvE Hunts and PvP Arena battles. Gathering and component production can continue for up to four hours offline, while online guild wars revolve around claiming and defending industrial bases. The current Android release also connects this idle progression to active 3D areas where players can move, aim, explore a shared world, and fight directly using the same robot and inventory. Internet access and Google sign-in are required. The game includes optional purchases, rewarded advertising, player interaction, and chat. This is an outbound link to the official playable site only; no hosting, copying, modification, source-code reuse, or game-file distribution permission was provided.",
+    categories: ["RPG", "Idle"],
+    tags: ["Robot Building", "Online", "Guild Wars"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; the official press-kit icon permits editorial use with Rivet Nova attribution, while no hosting, copying, modification, source-code reuse, game-file distribution, or 3D model license was provided",
+    sourceUrl: "https://play.google.com/store/apps/details?id=com.rivetnova.game",
+    attribution: "Rivet Nova; cover image from the official Rivet Nova press kit",
+    embedUrl: "https://game.rivetnova.com/",
+  },
+  {
+    slug: "chimefall",
+    title: "Chimefall",
+    coverImage: "/covers/chimefall.svg",
+    shortDescription: "Enter a first-person browser arcade experience from Joyrondo.",
+    description:
+      "Chimefall is a first-person browser arcade game published by Joyrondo. The official play page launches the game directly from Joyrondo's website. At the time of this listing, the developer states that browser play requires no account and no purchase, but has explicitly noted that later releases may use a different access or pricing model. Mobile support has not been verified, so the listing is treated as a desktop browser experience. This is a direct external link-only listing to the official play URL; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, or artwork reuse permission was provided.",
+    categories: ["Arcade", "First-Person"],
+    tags: ["Browser Arcade", "First Person", "Desktop"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://www.joyrondo.com/",
+    attribution: "Joyrondo",
+    embedUrl: "https://www.joyrondo.com/play/chimefall",
+  },
+  {
+    slug: "brinewake-patrol",
+    title: "Brinewake Patrol",
+    coverImage: "/covers/brinewake-patrol.svg",
+    shortDescription: "Launch an arcade shooter directly in your browser from Joyrondo.",
+    description:
+      "Brinewake Patrol is a browser arcade shooter published by Joyrondo. The official play page launches the game directly from Joyrondo's website. At the time of this listing, the developer states that browser play requires no account and no purchase, but has explicitly noted that later releases may use a different access or pricing model. Mobile support has not been verified, so the listing is treated as a desktop browser experience. This is a direct external link-only listing to the official play URL; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, or artwork reuse permission was provided.",
+    categories: ["Shooter", "Arcade"],
+    tags: ["Browser Shooter", "Arcade", "Desktop"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://www.joyrondo.com/",
+    attribution: "Joyrondo",
+    embedUrl: "https://www.joyrondo.com/play/brinewake-patrol",
+  },
+  {
+    slug: "night-walker",
+    title: "Night Walker",
+    coverImage: "/covers/night-walker.svg",
+    shortDescription: "Defend against the night in a browser tower-defence game from Joyrondo.",
+    description:
+      "Night Walker is a browser tower-defence game published by Joyrondo. The official play page launches the game directly from Joyrondo's website. At the time of this listing, the developer states that browser play requires no account and no purchase, but has explicitly noted that later releases may use a different access or pricing model. Mobile support has not been verified, so the listing is treated as a desktop browser experience. This is a direct external link-only listing to the official play URL; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, or artwork reuse permission was provided.",
+    categories: ["Strategy", "Tower Defense"],
+    tags: ["Tower Defense", "Browser Strategy", "Desktop"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, modification, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://www.joyrondo.com/",
+    attribution: "Joyrondo",
+    embedUrl: "https://www.joyrondo.com/play/night-walker",
+  },
+  {
+    slug: "gridzypals",
+    title: "GridzyPals",
+    coverImage: "/covers/gridzypals.svg",
+    shortDescription: "Connect neighboring letters in timed Solo hunts or an untimed Relax mode.",
+    description:
+      "GridzyPals is a mobile-friendly browser word hunt built around connecting neighboring letters into words. Players can enter timed Solo games or use the untimed Relax mode without signing up. The current official metadata also advertises Daily challenges, Live Party, and turn-based VS play. This listing preserves the submitted staging URL and its Solo mode parameter; the staging page is currently marked noindex and may move or change before a production release. This is a direct external link-only listing to the official game; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, or artwork reuse permission was provided.",
+    categories: ["Word", "Puzzle"],
+    tags: ["Word Hunt", "Adjacent Letters", "Relax Mode"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, game-file distribution, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://staging.gridzy.app/",
+    attribution: "GridzyPals",
+    embedUrl: "https://staging.gridzy.app/?mode=solo",
+  },
+  {
+    slug: "extreme-demon-gacha",
+    title: "Extreme Demon Gacha",
+    coverImage: "/covers/extreme-demon-gacha.svg",
+    shortDescription: "Open five-card packs, discover seven rarity tiers, and collect special holo variants.",
+    description:
+      "Extreme Demon Gacha is a free browser card-collection game for Geometry Dash Extreme Demon fans. Each pack contains five independent draws across seven rarity tiers, followed by a separate 10% holo chance for every card. Guests can open three browser-only trial packs without an account, download, or payment; those trial cards remain on the current device and do not transfer if the player later signs in. Account collections start separately, refill one pack every ten minutes up to ten stored, support cross-device progress, and allow duplicate cards to be salvaged into crafting resources. The game works in phone and desktop browsers and does not contain or launch Geometry Dash levels. It is an unofficial fan project with no affiliation with or endorsement from RobTop Games, Geometry Dash, or AREDL; level names, rankings, and third-party media retain their respective owners' rights. This is an external link-only listing with no copying, embedding, rehosting, redistribution, source-code reuse, or artwork reuse permission provided.",
+    categories: ["Card", "Collection"],
+    tags: ["Gacha", "Holo Cards", "Fan Project"],
+    featured: false,
+    mobile: true,
+    license:
+      "Unofficial proprietary external link-only fan project; no copying, embedding, rehosting, redistribution, source-code reuse, artwork reuse, or additional asset permission provided, and third-party names and media retain their respective rights",
+    sourceUrl: "https://extremedemongacha.net/about/",
+    attribution: "Extreme Demon Gacha; level data credited by the site to AREDL",
+    embedUrl: "https://extremedemongacha.net/",
+  },
+  {
+    slug: "wardrome-technocracy",
+    title: "Wardrome: Technocracy",
+    coverImage: "/covers/wardrome-technocracy.jpg",
+    shortDescription: "Lead an eight-ship civilization, speak with officers, and explore a galaxy in open beta.",
+    description:
+      "Wardrome: Technocracy is a free 3D narrative sci-fi adventure and strategy game in public beta. Play as The Founder, command a mobile civilization of eight specialized ships, speak with officers, respond to reports, pilot the fleet among planets and asteroids, and gather resources as missions move between ship interiors, space, and planetary surfaces. Desktop visitors can currently use guest access or sign in with a Wardrome account. On phones and tablets, the developer recommends installing the game to the home screen and playing in landscape. As an evolving beta, it may contain bugs, uneven pacing, and systems that are still being refined. This catalog entry launches the official Wardrome-hosted game; no game files are copied, embedded, or redistributed.",
+    categories: ["Adventure", "Strategy"],
+    tags: ["Sci-Fi", "Fleet Command", "Open Beta"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only public beta; no copying, embedding, rehosting, redistribution, source-code reuse, game-file distribution, or additional artwork permission provided",
+    sourceUrl: "https://wardrome.com/wardrome-technocracy/",
+    attribution: "Ricardo Piana / Wardrome; cover is an official Wardrome gameplay screenshot supplied with the developer submission",
+    embedUrl: "https://wardrome.com/technocracy/",
+  },
+  {
+    slug: "one-life-journal",
+    title: "One Life Journal",
+    coverImage: "/covers/one-life-journal.svg",
+    shortDescription: "Guide one fictional life through learning, work, relationships, and later years.",
+    description:
+      "One Life Journal is a free browser life simulation that follows one fictional person from birth through childhood, work, relationships, and later life. Around 30 decisions affect family, skills, savings, energy, mood, health, and the journal that records the character's story. No account, download, or personal information is required. Progress is saved locally in the current browser, while starting, advancing, and restoring a life requires an internet connection to the game's simulation server. It supports phone and desktop browsers and offers 19 interface languages. Historical population data provides context, while schools, jobs, relationships, finances, outcomes, and narrative rules are fictional rather than personal lifespan predictions. The project states that it is independent of the official 1 in 8 Billion game at 1in8b.life and is not endorsed by the United Nations. This external listing links only to the original playable page; no embedding, file hosting, copying, source-code reuse, screenshot use, or artwork reuse is authorized.",
+    categories: ["Simulation", "Interactive Fiction"],
+    tags: ["Life Simulator", "Choices", "Local Save"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no iframe embedding, file hosting, copying, source-code reuse, screenshot use, artwork reuse, redistribution, or additional asset permission provided",
+    sourceUrl: "https://1in8b-life.org/en/how-it-works/",
+    attribution: "One Life Journal / 1in8b-life.org; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://1in8b-life.org/en/",
+  },
+  {
+    slug: "onigiri-studio",
+    title: "Onigiri Studio",
+    coverImage: "/covers/onigiri-studio.svg",
+    shortDescription: "Shape a rice ball with simple drag controls, earn a score, and share the result.",
+    description:
+      "Onigiri Studio is a free single-player browser game about shaping a rice ball. Drag inward from around the rice using a mouse or touch controls, finish before the timer expires, and receive a score for the final shape. The completed result can be shared as text and a link or saved as an image. It requires no download and supports English and Japanese interfaces. The developer reports AI-assisted development. This listing opens the original hosted game directly because its Content Security Policy prohibits iframe embedding. No game files, code, screenshots, or artwork are copied or rehosted.",
+    categories: ["Casual", "Creative"],
+    tags: ["Rice Ball", "Mouse and Touch", "Score Challenge"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; iframe embedding is prohibited and no copying, rehosting, redistribution, source-code reuse, screenshot use, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://1666amsterdam.top/",
+    attribution: "Onigiri Studio; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://1666amsterdam.top/",
+  },
+  {
+    slug: "checkersclub",
+    title: "CheckersClub",
+    coverImage: "/covers/checkersclub.svg",
+    shortDescription: "Play four checkers variants online, challenge bots, and sharpen tactics with puzzles.",
+    description:
+      "CheckersClub is a browser platform for American, Spanish, Brazilian, and International draughts. Play other people in real time or train against computer opponents across multiple difficulty levels. The site also provides tactical puzzles, post-game engine analysis, live games, tournaments, leaderboards, forums, and learning material. Its touch-optimized interface supports phones, tablets, and desktop computers, and visitors can start playing without a download. This is a distinct game from Crown Hop: CheckersClub focuses on online competition and training tools and includes Spanish draughts, while Crown Hop offers local two-player play and Russian draughts. This catalog entry opens the official hosted site directly; no source code, game files, screenshots, or artwork are copied, embedded, redistributed, or rehosted.",
+    categories: ["Board", "Strategy"],
+    tags: ["Checkers", "Online Multiplayer", "Tactical Puzzles"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code, game-file, screenshot, artwork, copying, redistribution, embedding, rehosting, or additional asset permission provided",
+    sourceUrl: "https://checkersclub.com/",
+    attribution: "CheckersClub team; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://checkersclub.com/",
+  },
+  {
+    slug: "cluesprint",
+    title: "ClueSprint",
+    coverImage: "/covers/cluesprint.svg",
+    shortDescription: "Solve a fresh 7x7 mini crossword every day or revisit printable archive puzzles.",
+    description:
+      "ClueSprint is a free English-language daily mini crossword in open beta. A new 7x7 grid with Across and Down clues opens at midnight UTC each day, with solve time and used hints recorded as the result. Past daily puzzles remain available in an archive and can be printed with separate answer sheets or downloaded as PDFs. The game supports phone, tablet, and desktop browsers with no download, advertising, or purchase. Guest play does not require an account; optional Google sign-in synchronizes saved results across devices. ClueSprint also offers cooperative grids and turn-based Arrow duels with friends. Its current terms state that players must be at least 16. This external-only listing opens the official hosted game and does not copy, embed, rehost, or redistribute its puzzles, source code, screenshots, artwork, or game files.",
+    categories: ["Word", "Puzzle"],
+    tags: ["Daily Crossword", "7x7 Grid", "16+"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, puzzle copying, screenshot use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://cluesprintgame.com/about",
+    attribution: "ClueSprint; catalog cover is an original Threej graphic and contains no copied puzzle or site artwork",
+    embedUrl: "https://cluesprintgame.com/",
+  },
+  {
+    slug: "tallysprint",
+    title: "TallySprint",
+    coverImage: "/covers/tallysprint.svg",
+    shortDescription: "Place every number tile once to complete a grid of crossing equations.",
+    description:
+      "TallySprint is a free daily math crossword played in a browser. Place numbers from the tile bank into the grid, use each tile exactly once, and make every crossing equation true. Every published grid has one solution designed to be reached through reasoning rather than guessing. All players receive the same daily puzzle, while separate practice puzzles offer Easy, Medium, Hard, and Expert levels with progressively broader operations and larger numbers. The game also provides printable puzzles and answers, supports phones, tablets, and desktop computers, and offers eight interface languages. No account, email, purchase, or download is required; guest progress is stored on the current device. This external-only listing opens the official hosted game and does not copy, embed, rehost, or redistribute its puzzles, source code, screenshots, artwork, or game files.",
+    categories: ["Math", "Puzzle"],
+    tags: ["Daily Math", "Number Tiles", "Four Difficulties"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, puzzle copying, screenshot use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://tallysprint.com/how-to-play/",
+    attribution: "TallySprint; catalog cover is an original Threej graphic and contains no copied puzzle or site artwork",
+    embedUrl: "https://tallysprint.com/",
+  },
+  {
+    slug: "isocity",
+    title: "IsoCity",
+    coverImage: "/games/isocity/screenshot.png",
+    shortDescription: "Build a tiny isometric city freely with roads, buildings, trees, and waterways.",
+    description:
+      "IsoCity is an open-source isometric city-building sandbox by Victor Ribeiro. Choose tiles and paint roads, buildings, trees, walls, and water onto a compact canvas to create a city at your own pace. It deliberately has no budget, simulation, goals, timer, or win condition; the focus is relaxed construction and visual experimentation. The developer notes that it works on phones but was not designed primarily for small screens, so desktop play provides the most comfortable controls. Threej hosts the static HTML, CSS, JavaScript, and texture files directly from the MIT-licensed repository. The supplied texture artwork is credited by the project to Kenney.",
+    categories: ["Sandbox", "Simulation"],
+    tags: ["City Builder", "Isometric", "Open Source"],
+    featured: false,
+    mobile: true,
+    license: "MIT License; texture artwork credited by the project to Kenney",
+    sourceUrl: "https://github.com/victorqribeiro/isocity",
+    attribution: "Victor Ribeiro; textures credited to Kenney",
+    embedUrl: "/games/isocity/index.html",
+  },
+  {
+    slug: "drink-the-ocean",
+    title: "Drink the Ocean",
+    coverImage: "/covers/drink-the-ocean.svg",
+    shortDescription: "Sip the sea, press water into salt, buy upgrades, and reveal the ocean floor.",
+    description:
+      "Drink the Ocean is a free single-player incremental browser game by Pinidi Studio and distributed through Playgama. Fill the character's belly with seawater, return to the press to convert it into salt, and spend that salt on capacity and drinking-tool upgrades. As the water level falls, shipwrecks, a whale skeleton, a sunken city, and the plug at the bottom are revealed; later runs can replace the sea with other liquids. The Playgama build supports desktop and mobile browsers, with landscape recommended for touch controls, and may display platform advertising or prompts. DrinkOceanGame.com is an independent guide and player page, not Pinidi Studio or Playgama. This external listing opens that submitted page directly and does not copy, embed, rehost, or redistribute the game, source code, screenshots, artwork, or game files.",
+    categories: ["Incremental", "Simulation"],
+    tags: ["Upgrades", "Ocean", "Single Player"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing through an independent Playgama player page; no source-code reuse, embedding, rehosting, redistribution, screenshot use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://drinkoceangame.com/terms",
+    attribution: "Game by Pinidi Studio and distributed by Playgama; submitted page maintained independently; catalog cover is an original Threej graphic",
+    embedUrl: "https://drinkoceangame.com/",
+  },
+  {
+    slug: "last-chime",
+    title: "Last Chime",
+    coverImage: "/covers/last-chime.svg",
+    shortDescription: "Add the gates on two marble rails and choose the route that hits its target exactly.",
+    description:
+      "Last Chime is a free daily mental-arithmetic game from Honest Little Apps. Each run starts both marbles at the same number and places three addition gates along each rail. Calculate both routes, then select the rail that reaches the displayed target exactly. A daily set contains three runs and produces one score, with a new shared set arriving at midnight UTC. The studio-hosted game works in phone and desktop browsers with no account or download required. A short explanatory film and transcript are available on the page, while the separate Number Beasts iPhone app is optional and not required for browser play. This external-only listing opens the original studio page and does not copy, embed, rehost, or redistribute its source code, game files, video, screenshots, or artwork.",
+    categories: ["Math", "Puzzle"],
+    tags: ["Daily Challenge", "Mental Arithmetic", "Marble Rails"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, video copying, screenshot use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://headless-quhsreirtff-simpletonfacts-140e.wix-site-host.com/motion/last-chime-marble-game.html",
+    attribution: "Honest Little Apps; catalog cover is an original Threej graphic and does not reuse studio artwork",
+    embedUrl: "https://headless-quhsreirtff-simpletonfacts-140e.wix-site-host.com/motion/last-chime-marble-game.html?via=threej",
+  },
+  {
+    slug: "football-krillion",
+    title: "Football Krillion",
+    coverImage: "/covers/football-krillion.svg",
+    shortDescription: "Find rare players or teams across seven daily men's World Cup trivia clues.",
+    description:
+      "Football Krillion is a free daily sports trivia game by anoxia covering the 22 men's World Cup tournaments from Uruguay 1930 through Qatar 2022. Each round presents seven clues and gives players 30 seconds per question to name a valid player or national team. Correct less-obvious answers score more through fixed record-based tiers, while practice rounds and a recent archive provide additional play. The game works in mobile and desktop browsers, and its daily quiz, practice rounds, and recent archive require no account or payment during launch; optional one-time passes add training topics and a personal notebook. This proprietary external-only listing opens the official playable site and does not copy, embed, rehost, or redistribute its source code, game files, screenshots, branding, or artwork.",
+    categories: ["Trivia", "Sports"],
+    tags: ["World Cup", "Daily Challenge", "Rarity Scoring"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, screenshot use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://footballkrillion.net/",
+    attribution: "anoxia / Football Krillion; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://footballkrillion.net/",
+  },
+  {
+    slug: "save-sokcho",
+    title: "Save Sokcho",
+    coverImage: "/covers/save-sokcho.svg",
+    shortDescription: "Party with friends and fight monsters across a fantasy version of Sokcho.",
+    description:
+      "Save Sokcho (속초를 지켜라) is a Korean-language online browser RPG set in a fantasy interpretation of Sokcho, South Korea. Create a character with a nickname and color, meet other players, form a party with friends, and battle monsters while exploring locations including Jangsa Village and the closed Central Market. The official game offers touch controls and desktop support, starts without a login, and keeps character continuity in the same browser unless its site data is cleared. This proprietary external-only listing opens the creator-hosted game and does not copy, embed, rehost, or redistribute its source code, game files, screenshots, branding, or artwork.",
+    categories: ["RPG", "Multiplayer"],
+    tags: ["Korean", "Party Play", "Monster Battles"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, screenshot use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://onlinehikers.com/play",
+    attribution: "Online Hikers / Save Sokcho; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://onlinehikers.com/play",
+  },
+  {
+    slug: "iron-county-red-mesa-pass",
+    title: "Iron County: Red Mesa Pass",
+    coverImage: "/covers/iron-county-red-mesa-pass.svg",
+    shortDescription: "Deploy specialized defenses and hold a canyon road through four enemy waves.",
+    description:
+      "Iron County: Red Mesa Pass is a free four-wave tower-defense browser demo from Trustwell Safety Limited. Place a Scout at the first road bend, then spend supplies on Ironclad armor defense and Skyguard anti-air coverage to protect the fort from convoys and drones. The official studio page launches directly without an account, download, or browser-edition payment and supports phone and desktop play through touch, mouse, or keyboard navigation. Development used AI-assisted code and generated terrain artwork. A separately linked mobile edition includes a free 20-wave run and offers an optional one-time campaign purchase. This external-only listing opens the official studio demo and does not copy, embed, rehost, or redistribute its source code, game files, screenshots, branding, or artwork.",
+    categories: ["Tower Defense", "Strategy"],
+    tags: ["Four Waves", "Canyon Defense", "Tactical Deployment"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, screenshot use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://trustwellsafety.co.nz/iron-county-demo/",
+    attribution: "Trustwell Safety Limited; catalog cover is an original Threej graphic and does not reuse studio artwork",
+    embedUrl:
+      "https://trustwellsafety.co.nz/iron-county-demo/?utm_source=threej_browser_demo&utm_medium=referral&utm_campaign=iron_county_playable_demo",
+  },
+  {
+    slug: "orbitlet-daily-nonogram",
+    title: "Orbitlet Daily Nonogram",
+    coverImage: "/covers/orbitlet-daily-nonogram.svg",
+    shortDescription: "Solve a shared daily picture-logic grid with step-by-step deduction hints.",
+    description:
+      "Orbitlet Daily Nonogram is a free shared picture-logic puzzle from Orbitlet Games. Use the row and column clues to determine which grid cells to fill, compare completion times with friends, or request hints that identify where to look, explain the deduction, and then reveal the move. A new puzzle appears at 00:00 UTC, with easy boards early in the week, medium boards from Wednesday through Friday, and hard weekend puzzles. Today's puzzle and the latest seven days are free without an account or ads; an optional Orbitlet Plus subscription unlocks the older archive. This proprietary external-only listing opens the original playable page and does not copy, embed, rehost, or redistribute its source code, puzzle data, game files, screenshots, branding, or artwork.",
+    categories: ["Puzzle", "Logic"],
+    tags: ["Nonogram", "Daily Challenge", "Deduction Hints"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, puzzle-data copying, screenshot use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://orbitlet.com/nonogram/daily/",
+    attribution: "Orbitlet Games; catalog cover is an original Threej graphic and does not reuse Orbitlet artwork",
+    embedUrl: "https://orbitlet.com/nonogram/daily/",
+  },
+  {
+    slug: "seven-deadly-sins-test-21-questions",
+    title: "7 Deadly Sins Test: 21 Questions",
+    coverImage: "/covers/seven-deadly-sins-test-21-questions.svg",
+    shortDescription: "Rate 21 everyday habits, compare seven tendencies, and share your result card.",
+    description:
+      "7 Deadly Sins Test is a free browser personality quiz created by Allen Zhao. Rate 21 everyday statements, three for each tendency, to receive separate scores for Pride, Greed, Lust, Envy, Gluttony, Wrath, and Sloth, plus a leading result or tie. Scoring happens in the browser, and players can save or share a result card without exposing their complete answers unless they choose a card style containing all seven scores. The quiz takes about three minutes, requires no signup or download, and offers English, Vietnamese, Polish, Thai, German, Indonesian, and Russian editions. It is intended for entertainment and self-reflection rather than diagnosis or moral judgment. This proprietary external-only listing opens the creator-hosted quiz and does not copy, embed, rehost, or redistribute its source code, question set, screenshots, branding, or artwork.",
+    categories: ["Trivia", "Social"],
+    tags: ["Personality Quiz", "21 Questions", "Multilingual"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, question-set copying, screenshot use, branding use, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://7deadlysinstest.com/",
+    attribution: "Allen Zhao; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://7deadlysinstest.com/",
+  },
+  {
+    slug: "razaki-racers",
+    title: "Razaki Racers",
+    coverImage: "/covers/razaki-racers.svg",
+    shortDescription: "Drift, boost, use items, and race colorful rivals across low-poly 3D tracks.",
+    description:
+      "Razaki Racers is a free low-poly 3D kart racer from Razaki Games. Choose from 27 racers and 18 equal-performance vehicles, then drift for charged boosts, collect items and gems, hit boost pads, and take ramp shortcuts across 44 tracks in 11 cups. Modes include computer races with selectable difficulty and speed, Time Trial with a local best ghost, Grand Prix, Battle, challenge cards, and private online rooms for up to 12 racers using invite links or room codes. The browser game supports keyboard, gamepad, phone and tablet touch controls, optional tilt steering, and local progress without an account; it also has no ads. Anonymous play statistics can be disabled in Privacy settings, while linked play-history sharing remains off unless enabled by the player. This proprietary external-only listing opens the official hosted game and does not copy, embed, rehost, or redistribute its source code, game files, screenshots, character designs, branding, or artwork.",
+    categories: ["Racing", "Multiplayer"],
+    tags: ["Kart Racing", "Online Rooms", "Time Trial"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, screenshot use, character-design use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://razakigames.com/razaki-racers/",
+    attribution: "Razaki Games; catalog cover is an original Threej graphic and does not reuse studio artwork",
+    embedUrl: "https://razakiracers.razakigames.com/",
+  },
+  {
+    slug: "twinkle-trail-daily",
+    title: "Twinkle Trail Daily",
+    coverImage: "/covers/twinkle-trail-daily.svg",
+    shortDescription: "Watch four festive lights, then repeat the growing sequence through six daily rounds.",
+    description:
+      "Twinkle Trail Daily is an original Christmas-themed memory game from WishTree, developed with Codex assistance. Watch four ornaments light up, then repeat their order by touch or with the number and arrow keys. A run begins with three lights and adds one after every correct round across six rounds, with an optional Slow pace setting and no answer timer. Everyone receives the same pattern until the puzzle changes at 00:00 UTC; the latest seven daily puzzles remain replayable, while generated challenge links preserve a specific sequence for friends after the date changes. The free browser game starts without an account or download and contains no ads. This proprietary external-only listing opens the original WishTree-hosted game and does not copy, embed, rehost, or redistribute its source code, generated patterns, game files, screenshots, branding, or artwork.",
+    categories: ["Memory", "Puzzle"],
+    tags: ["Daily Challenge", "Christmas", "Sequence Memory"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, generated-pattern copying, screenshot use, branding use, artwork reuse, game-file hosting, or additional asset permission provided",
+    sourceUrl: "https://getwishtree.com/updates/browser-puzzle-share-codes",
+    attribution: "WishTree; developed with Codex assistance; catalog cover is an original Threej graphic and does not reuse WishTree artwork",
+    embedUrl: "https://getwishtree.com/daily-memory-game",
+  },
+  {
+    slug: "tenpai-gg",
+    title: "Tenpai.gg",
+    coverImage: "/covers/tenpai-gg.svg",
+    shortDescription: "Play riichi mahjong online, solve daily discard puzzles, and review decisions with AI.",
+    description:
+      "Tenpai.gg is a browser platform for four-player Japanese riichi mahjong. Play hanchan or tonpuusen against three server bots or with friends, enter free ranked tables, build a Glicko-2 rating and kyu/dan rank, and revisit completed hands through replays and engine-assisted discard reviews. Its Daily Discard Puzzle presents one real-match position each day and asks which tile to cut; the deterministic engine verifies solutions, and the puzzle works without an account or timer. The broader puzzle area also offers rated training, timed Puzzle Rush, and friend challenges drawn from hundreds of thousands of mined positions. Guest play works on desktop, tablet, and phone without a download, while an optional account preserves progression across devices and Premium adds deeper analysis. English and French interfaces are available. This proprietary external-only listing opens the original Tenpai.gg site and does not copy, embed, rehost, or redistribute its source code, match positions, game data, screenshots, branding, or artwork.",
+    categories: ["Board", "Strategy"],
+    tags: ["Riichi Mahjong", "Daily Puzzle", "Online Multiplayer"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, match-position copying, game-data copying, screenshot use, branding use, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://tenpai.gg/",
+    attribution: "Tenpai.gg Team; catalog cover is an original Threej graphic and does not reuse Tenpai.gg artwork",
+    embedUrl: "https://tenpai.gg/",
+  },
+  {
+    slug: "deepcut-duel",
+    title: "Deepcut Duel",
+    coverImage: "/covers/deepcut-duel.svg",
+    shortDescription: "Answer five daily trivia questions and score more by finding less-obvious correct answers.",
+    description:
+      "Deepcut Duel is a free browser trivia game where curiosity scores more than the obvious answer. Everyone receives the same five mixed-topic questions each day at 00:00 UTC, with 25 seconds per question and correct answers worth 1 to 40 points across six treasure tiers. The familiarity tiers are editorial estimates curated in advance from published-source answer lists, not live player-frequency statistics. Unlimited mode supplies additional random five-question sets, while sports, NFL, music, and movie sections offer focused daily and unlimited rounds. After any round, players can create an asynchronous duel link so friends answer the same questions later; duel questions allow 30 seconds, links last 30 days, and completed challengers join a shared ranking. The game works on phone and desktop browsers without an account or download. This proprietary external-only listing opens the original hosted game and does not copy, embed, rehost, or redistribute its source code, questions, answer lists, game data, screenshots, branding, or artwork.",
+    categories: ["Trivia", "Social"],
+    tags: ["Daily Challenge", "Rarity Scoring", "Friend Duels"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, embedding, rehosting, redistribution, question copying, answer-list copying, game-data copying, screenshot use, branding use, artwork reuse, or additional asset permission provided",
+    sourceUrl: "https://deepcutduel.com/about",
+    attribution: "Mirai / Deepcut Duel; catalog cover is an original Threej graphic and does not reuse site artwork",
+    embedUrl: "https://deepcutduel.com/",
+  },
 ];
 
 const games: Game[] = [...coreGames, ...talha37Games];
@@ -1471,6 +2145,28 @@ export function getAllGames(): Game[] {
 
 export function getNewestGames(limit = 5): Game[] {
   return [...coreGames].slice(-limit).reverse();
+}
+
+export function sortGamesByNewest(gamesToSort: Game[]): Game[] {
+  const coreOrder = new Map(coreGames.map((game, index) => [game.slug, index]));
+  const legacyOrder = new Map(talha37Games.map((game, index) => [game.slug, index]));
+
+  return [...gamesToSort].sort((a, b) => {
+    const aCoreIndex = coreOrder.get(a.slug);
+    const bCoreIndex = coreOrder.get(b.slug);
+
+    if (aCoreIndex !== undefined && bCoreIndex !== undefined) {
+      return bCoreIndex - aCoreIndex;
+    }
+    if (aCoreIndex !== undefined) {
+      return -1;
+    }
+    if (bCoreIndex !== undefined) {
+      return 1;
+    }
+
+    return (legacyOrder.get(b.slug) ?? -1) - (legacyOrder.get(a.slug) ?? -1);
+  });
 }
 
 export function getGameBySlug(slug: string): Game | undefined {

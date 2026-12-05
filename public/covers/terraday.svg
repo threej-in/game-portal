@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Terraday</title>
+  <desc id="desc">A mystery country outline with compass and distance markers for a daily geography puzzle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#092b2a"/>
+      <stop offset=".55" stop-color="#17483e"/>
+      <stop offset="1" stop-color="#0b2526"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8d893"/>
+      <stop offset="1" stop-color="#dda45f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#031211" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g opacity=".12" fill="none" stroke="#b9d9c6" stroke-width="2">
+    <path d="M0 170h800M0 335h800M0 500h800M0 665h800M0 830h800"/>
+    <path d="M130 0v1000M300 0v1000M470 0v1000M640 0v1000"/>
+  </g>
+  <text x="72" y="105" fill="#c8dbcf" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="8">TODAY'S MYSTERY COUNTRY</text>
+  <g filter="url(#shadow)">
+    <circle cx="400" cy="430" r="280" fill="#0e3433" stroke="#87a99c" stroke-width="5"/>
+    <circle cx="400" cy="430" r="233" fill="none" stroke="#87a99c" stroke-width="3" stroke-dasharray="10 15" opacity=".55"/>
+    <path d="M274 263l71-45 54 35 69-5 43 72-27 56 42 51-38 48 17 71-69 22-40 72-53-43-73 17-28-67 33-54-41-54 47-57z" fill="url(#land)" stroke="#fff2c9" stroke-width="7" stroke-linejoin="round"/>
+    <g transform="translate(590 236)">
+      <circle r="58" fill="#f4eddb" stroke="#c89b55" stroke-width="5"/>
+      <path d="M0-43l12 31 31 12-31 12L0 43l-12-31-31-12 31-12z" fill="#c9503f"/>
+      <text x="0" y="-69" text-anchor="middle" fill="#f4eddb" font-family="Arial, sans-serif" font-size="22" font-weight="800">N</text>
+    </g>
+    <g transform="translate(146 590)">
+      <circle r="17" fill="#e75b49" stroke="#ffd1b0" stroke-width="5"/>
+      <path d="M0 21c20 0 36 16 36 36S20 93 0 93s-36-16-36-36S-20 21 0 21z" fill="none" stroke="#e75b49" stroke-width="5" stroke-dasharray="8 8"/>
+      <path d="M36 57h112" stroke="#e75b49" stroke-width="5" stroke-dasharray="9 9"/>
+    </g>
+  </g>
+  <text x="400" y="805" text-anchor="middle" fill="#f6f2e6" font-family="Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="3">TERRADAY</text>
+  <text x="400" y="865" text-anchor="middle" fill="#f2c77c" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="7">ONE COUNTRY · EVERY DAY</text>
+  <rect x="235" y="908" width="330" height="55" rx="28" fill="#f2c77c"/>
+  <text x="400" y="945" text-anchor="middle" fill="#12362f" font-family="Arial, sans-serif" font-size="23" font-weight="900" letter-spacing="4">OUTLINE OR DISTANCE</text>
+</svg>

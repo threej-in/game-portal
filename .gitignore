@@ -44,3 +44,4 @@ yarn-error.log*
 next-env.d.ts
 game-portal-threej-in-deploy.zip
 .next.zip
+next-build.tar.gz

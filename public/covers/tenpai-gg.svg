@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Tenpai.gg catalog cover</title>
+  <desc id="desc">An original riichi mahjong illustration with a hand of tiles and one highlighted discard.</desc>
+  <defs>
+    <linearGradient id="felt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#235a4b"/>
+      <stop offset="1" stop-color="#102f2b"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#071915" flood-opacity=".72"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#felt)"/>
+  <path d="M0 80h640M0 320h640M80 0v400M560 0v400" stroke="#f5edda" stroke-opacity=".06" stroke-width="2"/>
+  <circle cx="320" cy="205" r="151" fill="none" stroke="#d4b96e" stroke-opacity=".22" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(64 170)">
+      <rect width="75" height="112" rx="8" fill="#f3eedf" stroke="#d1c4a4" stroke-width="4"/>
+      <circle cx="25" cy="35" r="10" fill="#c4423c"/><circle cx="50" cy="35" r="10" fill="#285b8e"/>
+      <circle cx="25" cy="76" r="10" fill="#285b8e"/><circle cx="50" cy="76" r="10" fill="#c4423c"/>
+    </g>
+    <g transform="translate(145 170)">
+      <rect width="75" height="112" rx="8" fill="#f3eedf" stroke="#d1c4a4" stroke-width="4"/>
+      <path d="M22 88V27m16 61V27m16 61V27" stroke="#28734f" stroke-width="8" stroke-linecap="round"/>
+      <path d="M18 45h40M18 69h40" stroke="#28734f" stroke-width="5"/>
+    </g>
+    <g transform="translate(226 170)">
+      <rect width="75" height="112" rx="8" fill="#f3eedf" stroke="#d1c4a4" stroke-width="4"/>
+      <circle cx="38" cy="31" r="9" fill="#285b8e"/><circle cx="22" cy="57" r="9" fill="#c4423c"/>
+      <circle cx="54" cy="57" r="9" fill="#28734f"/><circle cx="38" cy="83" r="9" fill="#285b8e"/>
+    </g>
+    <g transform="translate(307 170)">
+      <rect width="75" height="112" rx="8" fill="#f3eedf" stroke="#d1c4a4" stroke-width="4"/>
+      <text x="37.5" y="79" fill="#b23c34" font-family="serif" font-size="66" font-weight="900" text-anchor="middle">中</text>
+    </g>
+    <g transform="translate(388 170)">
+      <rect width="75" height="112" rx="8" fill="#f3eedf" stroke="#d1c4a4" stroke-width="4"/>
+      <path d="M21 30h33M21 53h33M21 76h33" stroke="#285b8e" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(488 190) rotate(10)">
+      <rect width="75" height="112" rx="8" fill="#ffe49b" stroke="#e0aa3d" stroke-width="5"/>
+      <circle cx="38" cy="31" r="9" fill="#c4423c"/><circle cx="22" cy="57" r="9" fill="#285b8e"/>
+      <circle cx="54" cy="57" r="9" fill="#28734f"/><circle cx="38" cy="83" r="9" fill="#c4423c"/>
+    </g>
+  </g>
+  <path d="M466 243h25" stroke="#ffd86a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M480 230l15 13-15 13" fill="none" stroke="#ffd86a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="31" y="27" width="337" height="96" rx="18" fill="#081c1a" fill-opacity=".93" stroke="#d4b96e" stroke-width="3" filter="url(#shadow)"/>
+  <text x="54" y="60" fill="#d4b96e" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">RIICHI MAHJONG ONLINE</text>
+  <text x="54" y="103" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="900">TENPAI.GG</text>
+  <rect x="331" y="342" width="279" height="31" rx="16" fill="#081c1a" fill-opacity=".9"/>
+  <text x="471" y="363" fill="#f3eedf" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">PLAY · PUZZLE · REVIEW</text>
+</svg>

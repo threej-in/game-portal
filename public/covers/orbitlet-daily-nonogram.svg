@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Orbitlet Daily Nonogram catalog cover</title>
+  <desc id="desc">An original picture-logic grid forming a small ringed planet against a starry background.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#203b4f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#050912" flood-opacity=".72"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#space)"/>
+  <g fill="#d8eff3" opacity=".75">
+    <circle cx="72" cy="62" r="3"/><circle cx="127" cy="131" r="2"/><circle cx="191" cy="47" r="3"/>
+    <circle cx="466" cy="53" r="2"/><circle cx="563" cy="101" r="3"/><circle cx="595" cy="208" r="2"/>
+    <circle cx="74" cy="295" r="2"/><circle cx="179" cy="348" r="3"/><circle cx="535" cy="334" r="3"/>
+  </g>
+  <rect x="176" y="55" width="288" height="288" rx="18" fill="#edf4ed" stroke="#7fa1a6" stroke-width="4" filter="url(#shadow)"/>
+  <g stroke="#9eb2b2" stroke-width="2">
+    <path d="M224 55v288M272 55v288M320 55v288M368 55v288M416 55v288"/>
+    <path d="M176 103h288M176 151h288M176 199h288M176 247h288M176 295h288"/>
+  </g>
+  <g fill="#1b3445">
+    <rect x="225" y="104" width="46" height="46" rx="5"/>
+    <rect x="273" y="104" width="46" height="46" rx="5"/>
+    <rect x="321" y="104" width="46" height="46" rx="5"/>
+    <rect x="369" y="104" width="46" height="46" rx="5"/>
+    <rect x="177" y="152" width="46" height="46" rx="5"/>
+    <rect x="225" y="152" width="46" height="46" rx="5"/>
+    <rect x="369" y="152" width="46" height="46" rx="5"/>
+    <rect x="417" y="152" width="46" height="46" rx="5"/>
+    <rect x="225" y="200" width="46" height="46" rx="5"/>
+    <rect x="417" y="200" width="46" height="46" rx="5"/>
+    <rect x="225" y="248" width="46" height="46" rx="5"/>
+    <rect x="273" y="248" width="46" height="46" rx="5"/>
+    <rect x="321" y="248" width="46" height="46" rx="5"/>
+    <rect x="369" y="248" width="46" height="46" rx="5"/>
+  </g>
+  <g fill="#e8a74e">
+    <rect x="273" y="152" width="46" height="46" rx="5"/>
+    <rect x="321" y="152" width="46" height="46" rx="5"/>
+    <rect x="273" y="200" width="46" height="46" rx="5"/>
+    <rect x="321" y="200" width="46" height="46" rx="5"/>
+    <rect x="369" y="200" width="46" height="46" rx="5"/>
+  </g>
+  <path d="M138 272c113 42 261 53 367-39" fill="none" stroke="#f3cc77" stroke-width="12" stroke-linecap="round" filter="url(#shadow)"/>
+  <circle cx="144" cy="270" r="12" fill="#f3cc77"/>
+  <rect x="35" y="25" width="243" height="72" rx="15" fill="#07101d" fill-opacity=".9" stroke="#f3cc77" stroke-width="3" filter="url(#shadow)"/>
+  <text x="56" y="52" fill="#f3cc77" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">NEW AT 00:00 UTC</text>
+  <text x="56" y="81" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="900">DAILY NONOGRAM</text>
+  <rect x="332" y="350" width="273" height="30" rx="15" fill="#07101d" fill-opacity=".86"/>
+  <text x="469" y="371" fill="#d8eff3" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="3">ORBITLET GAMES</text>
+</svg>

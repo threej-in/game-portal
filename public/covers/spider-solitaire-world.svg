@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Spider Solitaire World cover</title>
+  <desc id="desc">Playing cards arranged like a spider web over a midnight blue card table.</desc>
+  <defs>
+    <radialGradient id="table" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#234f7a"/>
+      <stop offset="0.58" stop-color="#112c51"/>
+      <stop offset="1" stop-color="#07162f"/>
+    </radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="18" stdDeviation="17" flood-color="#020a19" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#table)"/>
+  <g fill="none" stroke="#8ec7ed" stroke-width="4" opacity="0.2">
+    <circle cx="450" cy="612" r="110"/>
+    <circle cx="450" cy="612" r="210"/>
+    <circle cx="450" cy="612" r="315"/>
+    <path d="M450 282v660M164 447l572 330M164 777l572-330M450 612L236 360M450 612l214-252M450 612L236 864M450 612l214 252"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="450" y="119" fill="#a9d9ff" font-size="38" font-weight="700" letter-spacing="11">DAILY DEAL</text>
+    <text x="450" y="215" fill="#fff" font-size="82" font-weight="700">SPIDER</text>
+    <text x="450" y="286" fill="#f5c85c" font-size="55" font-weight="700" letter-spacing="7">SOLITAIRE</text>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(158 422) rotate(-13 125 190)">
+      <rect width="250" height="380" rx="23" fill="#fffdf5" stroke="#d8d2c2" stroke-width="7"/>
+      <text x="30" y="55" fill="#bf2941" font-family="Georgia, serif" font-size="43" font-weight="700">Q</text>
+      <path d="M125 134l59 59-59 59-59-59z" fill="#d9314e"/>
+      <text x="220" y="348" fill="#bf2941" font-family="Georgia, serif" font-size="43" font-weight="700" text-anchor="end">Q</text>
+    </g>
+    <g transform="translate(325 381)">
+      <rect width="250" height="380" rx="23" fill="#fffdf5" stroke="#d8d2c2" stroke-width="7"/>
+      <text x="30" y="55" fill="#17213d" font-family="Georgia, serif" font-size="43" font-weight="700">K</text>
+      <path d="M125 120c-30 46-74 69-74 112 0 35 28 58 60 46l-17 47h62l-17-47c32 12 60-11 60-46 0-43-44-66-74-112z" fill="#17213d"/>
+      <text x="220" y="348" fill="#17213d" font-family="Georgia, serif" font-size="43" font-weight="700" text-anchor="end">K</text>
+    </g>
+    <g transform="translate(492 422) rotate(13 125 190)">
+      <rect width="250" height="380" rx="23" fill="#fffdf5" stroke="#d8d2c2" stroke-width="7"/>
+      <text x="30" y="55" fill="#bf2941" font-family="Georgia, serif" font-size="43" font-weight="700">A</text>
+      <path d="M125 145c-46-63-111 2 0 98 111-96 46-161 0-98z" fill="#d9314e"/>
+      <text x="220" y="348" fill="#bf2941" font-family="Georgia, serif" font-size="43" font-weight="700" text-anchor="end">A</text>
+    </g>
+  </g>
+  <g transform="translate(450 817)" fill="#07162f" stroke="#f5c85c" stroke-width="9">
+    <circle r="63" fill="#f5c85c"/>
+    <circle cy="-72" r="27"/>
+    <circle cx="62" cy="-39" r="27"/>
+    <circle cx="69" cy="34" r="27"/>
+    <circle cx="-69" cy="34" r="27"/>
+    <circle cx="-62" cy="-39" r="27"/>
+    <path d="M-48-26l-82-67M-58 9l-99 12M-40 42l-72 78M48-26l82-67M58 9l99 12M40 42l72 78" fill="none" stroke-linecap="round"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <rect x="159" y="963" width="582" height="100" rx="50" fill="#f5c85c"/>
+    <text x="450" y="1031" fill="#112c51" font-size="39" font-weight="900">1  |  2  |  4 SUITS</text>
+    <text x="450" y="1142" fill="#a9d9ff" font-size="31" font-weight="700" letter-spacing="5">BUILD EVERY SEQUENCE</text>
+  </g>
+</svg>

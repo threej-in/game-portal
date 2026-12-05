@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Twinkle Trail Daily catalog cover</title>
+  <desc id="desc">An original festive memory-game illustration with four glowing ornaments on a Christmas tree.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10213b"/>
+      <stop offset="1" stop-color="#071522"/>
+    </linearGradient>
+    <radialGradient id="goldGlow">
+      <stop offset="0" stop-color="#fffbd0" stop-opacity=".95"/>
+      <stop offset=".35" stop-color="#ffd95c" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#ffd95c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#02080e" flood-opacity=".72"/>
+    </filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#night)"/>
+  <g fill="#d8efff" opacity=".75">
+    <circle cx="65" cy="55" r="3"/><circle cx="132" cy="112" r="2"/><circle cx="201" cy="54" r="2"/>
+    <circle cx="451" cy="47" r="3"/><circle cx="565" cy="91" r="2"/><circle cx="597" cy="183" r="3"/>
+    <circle cx="91" cy="269" r="2"/><circle cx="549" cy="287" r="3"/>
+  </g>
+  <circle cx="322" cy="184" r="155" fill="url(#goldGlow)" opacity=".28"/>
+  <g filter="url(#shadow)">
+    <path d="M321 48l-77 97h39l-91 109h63l-93 111h318l-94-111h64l-91-109h39z" fill="#145a43" stroke="#082f2d" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M321 66l-51 67h27l-74 92h51l-76 98h247l-77-98h52l-75-92h28z" fill="#1c7654" opacity=".85"/>
+    <rect x="298" y="342" width="48" height="40" rx="5" fill="#70432e"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="322" cy="119" r="27" fill="#ffd34f" stroke="#fff4bd" stroke-width="5"/>
+    <circle cx="268" cy="207" r="27" fill="#ef5f6d" stroke="#ffd4d9" stroke-width="5"/>
+    <circle cx="376" cy="207" r="27" fill="#58c9ee" stroke="#d6f6ff" stroke-width="5"/>
+    <circle cx="322" cy="293" r="27" fill="#73d489" stroke="#dcffe5" stroke-width="5"/>
+  </g>
+  <g fill="#0a2230" font-family="Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">
+    <text x="322" y="126">1</text><text x="268" y="214">2</text><text x="376" y="214">3</text><text x="322" y="300">4</text>
+  </g>
+  <rect x="27" y="25" width="309" height="87" rx="17" fill="#07121f" fill-opacity=".92" stroke="#ffd95c" stroke-width="3" filter="url(#shadow)"/>
+  <text x="49" y="57" fill="#ffd95c" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">SIX DAILY ROUNDS</text>
+  <text x="49" y="94" fill="#fff" font-family="Arial, sans-serif" font-size="35" font-weight="900">TWINKLE TRAIL</text>
+  <rect x="398" y="344" width="215" height="31" rx="16" fill="#07121f" fill-opacity=".9"/>
+  <text x="506" y="365" fill="#e8f6ff" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">WATCH · REMEMBER · REPEAT</text>
+</svg>

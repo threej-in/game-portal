@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Rupee Recount</title>
+  <desc id="desc">Stacks of generic ten, twenty, and fifty rupee note cards form a daily arithmetic puzzle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102b32"/>
+      <stop offset=".55" stop-color="#174d48"/>
+      <stop offset="1" stop-color="#0b242b"/>
+    </linearGradient>
+    <linearGradient id="ten" x1="0" x2="1">
+      <stop offset="0" stop-color="#e7a867"/>
+      <stop offset="1" stop-color="#bd704e"/>
+    </linearGradient>
+    <linearGradient id="twenty" x1="0" x2="1">
+      <stop offset="0" stop-color="#e9cf62"/>
+      <stop offset="1" stop-color="#c59c3f"/>
+    </linearGradient>
+    <linearGradient id="fifty" x1="0" x2="1">
+      <stop offset="0" stop-color="#77c2a2"/>
+      <stop offset="1" stop-color="#3d8b78"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#031313" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="665" cy="120" r="190" fill="#e9cf62" opacity=".08"/>
+  <text x="70" y="104" fill="#b9d5ca" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="8">TODAY'S TILL</text>
+  <g transform="translate(90 205)" filter="url(#shadow)" font-family="Arial, sans-serif" font-weight="900">
+    <g transform="rotate(-7 180 120)">
+      <rect width="390" height="205" rx="24" fill="url(#ten)" stroke="#ffd5a6" stroke-width="6"/>
+      <rect x="24" y="24" width="342" height="157" rx="17" fill="none" stroke="#743f34" stroke-width="5" opacity=".6"/>
+      <circle cx="195" cy="102" r="57" fill="#f7d19c" opacity=".36"/>
+      <text x="55" y="75" fill="#4f302d" font-size="46">₹10</text>
+      <text x="195" y="128" text-anchor="middle" fill="#59352e" font-size="76">10</text>
+    </g>
+    <g transform="translate(220 190) rotate(7 180 120)">
+      <rect width="390" height="205" rx="24" fill="url(#twenty)" stroke="#fff0a9" stroke-width="6"/>
+      <rect x="24" y="24" width="342" height="157" rx="17" fill="none" stroke="#72571f" stroke-width="5" opacity=".6"/>
+      <circle cx="195" cy="102" r="57" fill="#fff4b7" opacity=".38"/>
+      <text x="55" y="75" fill="#51451f" font-size="46">₹20</text>
+      <text x="195" y="128" text-anchor="middle" fill="#59491d" font-size="76">20</text>
+    </g>
+    <g transform="translate(35 390) rotate(-4 180 120)">
+      <rect width="390" height="205" rx="24" fill="url(#fifty)" stroke="#c5f0dc" stroke-width="6"/>
+      <rect x="24" y="24" width="342" height="157" rx="17" fill="none" stroke="#1f5c51" stroke-width="5" opacity=".65"/>
+      <circle cx="195" cy="102" r="57" fill="#d7f7e6" opacity=".3"/>
+      <text x="55" y="75" fill="#15483f" font-size="46">₹50</text>
+      <text x="195" y="128" text-anchor="middle" fill="#194d43" font-size="76">50</text>
+    </g>
+  </g>
+  <g transform="translate(510 590)" filter="url(#shadow)">
+    <circle r="92" fill="#f4efe0" stroke="#e9cf62" stroke-width="8"/>
+    <text x="0" y="31" text-anchor="middle" fill="#184942" font-family="Arial, sans-serif" font-size="102" font-weight="900">?</text>
+  </g>
+  <rect x="0" y="815" width="800" height="185" fill="#081e24" opacity=".97"/>
+  <text x="400" y="895" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="72" font-weight="900">RUPEE RECOUNT</text>
+  <text x="400" y="953" text-anchor="middle" fill="#e9cf62" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="7">TOTAL + NOTES + ONE CLUE</text>
+</svg>

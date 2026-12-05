@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/sync-external-games.mjs --if-enabled && node scripts/precompress-static.mjs && next build",
+    "build": "node scripts/validate-games.mjs && node scripts/sync-external-games.mjs --if-enabled && node scripts/precompress-static.mjs && next build",
     "compress:static": "node scripts/precompress-static.mjs",
     "sync:games": "node scripts/sync-external-games.mjs",
+    "validate:games": "node scripts/validate-games.mjs",
     "start": "next start",
     "start:cpanel": "node app.js",
     "lint": "eslint ."

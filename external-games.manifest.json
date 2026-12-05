@@ -27,5 +27,10 @@
     "repoUrl": "https://github.com/jakesgordon/javascript-racer.git",
     "targetPath": "public/games/racer",
     "overlayPath": "external-game-overrides/racer"
+  },
+  {
+    "slug": "isocity",
+    "repoUrl": "https://github.com/victorqribeiro/isocity.git",
+    "targetPath": "public/games/isocity"
   }
 ]

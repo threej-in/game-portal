@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Razaki Racers catalog cover</title>
+  <desc id="desc">An original low-poly kart-racing scene with three vehicles drifting around a colorful bend.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#536fe6"/>
+      <stop offset="1" stop-color="#8fd7ea"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#495269"/>
+      <stop offset="1" stop-color="#20263a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#11162e" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="527" cy="69" r="43" fill="#ffd86a"/>
+  <path d="M0 202L94 116l56 57 91-111 84 114 72-79 93 93 58-53 92 67v196H0z" fill="#405f77"/>
+  <path d="M0 230l106-73 79 73 104-86 93 86 103-73 155 76v167H0z" fill="#4b926d"/>
+  <path d="M-54 418c159-84 238-147 378-137 137 10 215 76 370-3v160H-54z" fill="url(#road)"/>
+  <path d="M-27 402c164-76 234-126 352-117 127 9 208 69 340-1" fill="none" stroke="#f7f0d8" stroke-width="7" stroke-dasharray="30 22"/>
+  <path d="M-35 359c148-73 223-122 351-113 153 11 233 83 362-2" fill="none" stroke="#ffcc42" stroke-width="15"/>
+  <path d="M-29 354c146-70 219-117 345-108 151 11 228 78 356-2" fill="none" stroke="#f4f5f8" stroke-width="5" stroke-dasharray="18 18"/>
+  <g transform="translate(335 259) rotate(7)" filter="url(#shadow)">
+    <ellipse cx="0" cy="69" rx="79" ry="19" fill="#11162a" opacity=".45"/>
+    <rect x="-62" y="16" width="124" height="56" rx="18" fill="#f6bd25" stroke="#141a32" stroke-width="6"/>
+    <path d="M-36 16l14-31h44l14 31z" fill="#e9534f" stroke="#141a32" stroke-width="6"/>
+    <circle cx="-46" cy="70" r="18" fill="#15182a" stroke="#8990a4" stroke-width="5"/>
+    <circle cx="46" cy="70" r="18" fill="#15182a" stroke="#8990a4" stroke-width="5"/>
+    <circle cy="-13" r="17" fill="#fff0d2" stroke="#141a32" stroke-width="5"/>
+    <path d="M-19-15l19-20 19 20z" fill="#e9534f"/>
+  </g>
+  <g transform="translate(509 287) rotate(-8) scale(.72)" filter="url(#shadow)">
+    <rect x="-62" y="16" width="124" height="56" rx="18" fill="#6dd0d0" stroke="#141a32" stroke-width="7"/>
+    <path d="M-36 16l14-31h44l14 31z" fill="#8f6be8" stroke="#141a32" stroke-width="7"/>
+    <circle cx="-46" cy="70" r="18" fill="#15182a"/><circle cx="46" cy="70" r="18" fill="#15182a"/>
+  </g>
+  <g transform="translate(183 302) rotate(13) scale(.62)" filter="url(#shadow)">
+    <rect x="-62" y="16" width="124" height="56" rx="18" fill="#ec5f66" stroke="#141a32" stroke-width="8"/>
+    <path d="M-36 16l14-31h44l14 31z" fill="#f6e05e" stroke="#141a32" stroke-width="8"/>
+    <circle cx="-46" cy="70" r="18" fill="#15182a"/><circle cx="46" cy="70" r="18" fill="#15182a"/>
+  </g>
+  <path d="M214 344c-27 4-54 17-74 34m362-36c31 1 60 11 84 29" fill="none" stroke="#d9f7ff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <rect x="29" y="27" width="358" height="96" rx="18" fill="#11162f" fill-opacity=".92" stroke="#ffcc42" stroke-width="4" filter="url(#shadow)"/>
+  <text x="53" y="62" fill="#ffcc42" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">DRIFT · BOOST · FLY</text>
+  <text x="53" y="103" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="900">RAZAKI RACERS</text>
+  <rect x="411" y="351" width="201" height="29" rx="15" fill="#11162f" fill-opacity=".88"/>
+  <text x="512" y="371" fill="#eaf8ff" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">UP TO 12 ONLINE</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Night Walker cover</title>
+  <desc id="desc">A moonlit defence tower watches a winding path through a dark forest.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07091c"/>
+      <stop offset="0.56" stop-color="#182247"/>
+      <stop offset="1" stop-color="#172d35"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fffbd2"/>
+      <stop offset="0.72" stop-color="#d7e8e1"/>
+      <stop offset="1" stop-color="#8ac6c8"/>
+    </radialGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#71829a"/>
+      <stop offset="0.52" stop-color="#35445d"/>
+      <stop offset="1" stop-color="#1c263b"/>
+    </linearGradient>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#01030c" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#night)"/>
+  <circle cx="675" cy="236" r="116" fill="url(#moon)" filter="url(#glow)"/>
+  <g fill="#c9eef0" opacity="0.72">
+    <circle cx="118" cy="184" r="5"/><circle cx="253" cy="126" r="7"/><circle cx="423" cy="206" r="4"/>
+    <circle cx="791" cy="122" r="6"/><circle cx="561" cy="92" r="4"/><circle cx="330" cy="300" r="5"/>
+  </g>
+  <path d="M0 655l90-205 76 152 91-249 100 245 79-194 93 239 94-181 91 181 86-233 100 242v548H0z" fill="#0c1d28"/>
+  <path d="M-40 1200c116-212 223-330 321-355 134-35 212 89 336 43 91-34 177-128 323-91v403z" fill="#273a3f"/>
+  <path d="M88 1200c72-172 154-255 247-249 88 6 112 108 197 115 76 6 135-70 280-42" fill="none" stroke="#65705d" stroke-width="86" stroke-linecap="round"/>
+  <path d="M88 1200c72-172 154-255 247-249 88 6 112 108 197 115 76 6 135-70 280-42" fill="none" stroke="#c8a96a" stroke-width="48" stroke-linecap="round" stroke-dasharray="8 28" opacity="0.65"/>
+  <g filter="url(#shadow)" transform="translate(247 470)">
+    <path d="M41 0h244l-21 88h-202z" fill="#25334b" stroke="#91a2b5" stroke-width="8"/>
+    <path d="M77 88h172l34 406H43z" fill="url(#tower)" stroke="#91a2b5" stroke-width="9"/>
+    <path d="M29-72h62V8H29zM132-72h62V8h-62zM235-72h62V8h-62z" fill="#53647c"/>
+    <path d="M132 342h62v152h-62z" fill="#111a2b"/>
+    <path d="M93 162h47v67H93zM187 162h47v67h-47z" fill="#ffd268" filter="url(#glow)"/>
+    <path d="M163 88V15M163 15l126-39" stroke="#d6dfea" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="303" cy="-28" r="24" fill="#ff684d" filter="url(#glow)"/>
+  </g>
+  <g fill="#f35c50" filter="url(#glow)">
+    <circle cx="679" cy="878" r="14"/><circle cx="730" cy="906" r="11"/><circle cx="770" cy="877" r="9"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="116" fill="#a8e3df" font-size="39" font-weight="800" letter-spacing="12">TOWER DEFENCE</text>
+    <text x="450" y="216" fill="#fff" font-size="91" font-weight="900">NIGHT</text>
+    <text x="450" y="291" fill="#ffd268" font-size="63" font-weight="900" letter-spacing="9">WALKER</text>
+    <text x="450" y="1143" fill="#b9dcd5" font-size="32" font-weight="800" letter-spacing="7">HOLD UNTIL DAWN</text>
+  </g>
+</svg>

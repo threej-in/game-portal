@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Chimefall cover</title>
+  <desc id="desc">A glowing first-person tunnel filled with falling metallic chimes.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090d22"/>
+      <stop offset="0.55" stop-color="#17264b"/>
+      <stop offset="1" stop-color="#371f54"/>
+    </linearGradient>
+    <radialGradient id="portal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff7bd"/>
+      <stop offset="0.18" stop-color="#7ce9ff"/>
+      <stop offset="0.52" stop-color="#4265df" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#10162f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4ad"/>
+      <stop offset="0.3" stop-color="#df9d3f"/>
+      <stop offset="0.68" stop-color="#fff0a0"/>
+      <stop offset="1" stop-color="#9e542c"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#030714" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" rx="52" fill="url(#sky)"/>
+  <ellipse cx="450" cy="610" rx="390" ry="420" fill="url(#portal)" opacity="0.8"/>
+  <g fill="none" stroke="#65cbe9" opacity="0.25">
+    <path d="M68 1050L450 560 832 1050" stroke-width="8"/>
+    <path d="M0 889L450 560 900 889M0 733L450 560 900 733" stroke-width="5"/>
+    <ellipse cx="450" cy="560" rx="126" ry="92" stroke-width="6"/>
+    <ellipse cx="450" cy="560" rx="247" ry="199" stroke-width="5"/>
+  </g>
+  <g filter="url(#shadow)" fill="url(#metal)" stroke="#fff0a0" stroke-width="6">
+    <g transform="translate(165 405) rotate(-13)">
+      <path d="M0 0h105l21 222H-21z"/>
+      <circle cx="52" cy="249" r="25"/>
+      <path d="M52-92V0" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(653 376) rotate(12)">
+      <path d="M0 0h96l20 202H-20z"/>
+      <circle cx="48" cy="227" r="23"/>
+      <path d="M48-107V0" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(365 466)">
+      <path d="M0 0h170l34 350H-34z"/>
+      <circle cx="85" cy="393" r="39"/>
+      <path d="M85-148V0" fill="none" stroke-linecap="round" stroke-width="10"/>
+    </g>
+  </g>
+  <g filter="url(#glow)" fill="#adf4ff">
+    <circle cx="450" cy="554" r="18"/>
+    <circle cx="233" cy="728" r="10"/>
+    <circle cx="694" cy="689" r="12"/>
+  </g>
+  <path d="M0 1035l270-223 180 125 188-135 262 215v183H0z" fill="#070b1b" opacity="0.88"/>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" text-anchor="middle">
+    <text x="450" y="126" fill="#9feaff" font-size="39" font-weight="800" letter-spacing="12">FIRST PERSON ARCADE</text>
+    <text x="450" y="243" fill="#fff" font-size="105" font-weight="900">CHIMEFALL</text>
+    <text x="450" y="1120" fill="#f5c868" font-size="35" font-weight="800" letter-spacing="7">ENTER THE FALL</text>
+  </g>
+</svg>

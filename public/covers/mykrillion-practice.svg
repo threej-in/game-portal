@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">MyKrillion Original Practice</title>
+  <desc id="desc">Seven timed trivia prompts descend through increasingly rare answers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071a2a"/>
+      <stop offset=".55" stop-color="#123a50"/>
+      <stop offset="1" stop-color="#091726"/>
+    </linearGradient>
+    <linearGradient id="rare" x1="0" x2="1">
+      <stop offset="0" stop-color="#55d6be"/>
+      <stop offset="1" stop-color="#f5c85c"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020b12" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="660" cy="115" r="190" fill="#55d6be" opacity=".08"/>
+  <circle cx="115" cy="770" r="220" fill="#f5c85c" opacity=".07"/>
+  <text x="72" y="105" fill="#9fc6ce" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="8">ORIGINAL QUESTION BANK</text>
+  <g filter="url(#shadow)" transform="translate(110 188)">
+    <rect width="580" height="535" rx="30" fill="#0d2939" stroke="#39718a" stroke-width="4"/>
+    <g font-family="Arial, sans-serif" font-weight="900">
+      <g transform="translate(45 48)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">01</text>
+        <rect x="82" y="18" width="320" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 115)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">02</text>
+        <rect x="82" y="18" width="270" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 182)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">03</text>
+        <rect x="82" y="18" width="350" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 249)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">04</text>
+        <rect x="82" y="18" width="235" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 316)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">05</text>
+        <rect x="82" y="18" width="300" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 383)">
+        <rect width="490" height="55" rx="13" fill="#173c4f"/>
+        <text x="25" y="37" fill="#79afbe" font-size="22">06</text>
+        <rect x="82" y="18" width="195" height="18" rx="9" fill="#79afbe" opacity=".72"/>
+      </g>
+      <g transform="translate(45 450)">
+        <rect width="490" height="55" rx="13" fill="url(#rare)"/>
+        <text x="25" y="37" fill="#082331" font-size="22">07</text>
+        <text x="82" y="37" fill="#082331" font-size="21" letter-spacing="4">RARE ANSWER</text>
+      </g>
+    </g>
+  </g>
+  <circle cx="640" cy="705" r="82" fill="#f5c85c" stroke="#fff0bd" stroke-width="8" filter="url(#shadow)"/>
+  <text x="640" y="693" text-anchor="middle" fill="#0b2937" font-family="Arial, sans-serif" font-size="42" font-weight="900">25</text>
+  <text x="640" y="728" text-anchor="middle" fill="#0b2937" font-family="Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="3">SEC</text>
+  <text x="400" y="838" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="65" font-weight="900">MYKRILLION</text>
+  <text x="400" y="910" text-anchor="middle" fill="url(#rare)" font-family="Arial, sans-serif" font-size="58" font-weight="900">PRACTICE</text>
+  <text x="400" y="958" text-anchor="middle" fill="#a8c7cf" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="6">LESS OBVIOUS · MORE POINTS</text>
+</svg>

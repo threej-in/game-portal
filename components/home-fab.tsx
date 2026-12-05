@@ -4,36 +4,41 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 export function HomeFab() {
-  const [open, setOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     function onPointerDown(event: MouseEvent) {
-      if (!open || !panelRef.current) return;
+      if (!searchOpen || !panelRef.current) return;
+      if ((event.target as Element).closest("[data-home-fab-controls]")) return;
       if (!panelRef.current.contains(event.target as Node)) {
-        setOpen(false);
+        setSearchOpen(false);
       }
     }
 
     document.addEventListener("mousedown", onPointerDown);
     return () => document.removeEventListener("mousedown", onPointerDown);
-  }, [open]);
+  }, [searchOpen]);
 
   return (
     <>
-      {open ? (
+      {searchOpen ? (
         <div
           ref={panelRef}
-          className="fixed bottom-24 right-4 z-40 w-[min(360px,calc(100vw-1rem))] rounded-2xl border border-slate-700 bg-slate-950/95 p-3 shadow-2xl shadow-black/50 backdrop-blur sm:right-5"
+          className="fixed bottom-40 right-4 z-40 w-[min(360px,calc(100vw-1rem))] rounded-2xl border border-slate-700 bg-slate-950/95 p-3 shadow-2xl shadow-black/50 backdrop-blur sm:right-5"
         >
           <div className="mb-2 flex items-center justify-between gap-3">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-300">Search</p>
-              <p className="mt-1 text-xs text-slate-400">Find games by title, tag, or genre.</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-300">
+                Search
+              </p>
+              <p className="mt-1 text-xs text-slate-400">
+                Find games by title, tag, or genre.
+              </p>
             </div>
             <button
               type="button"
-              onClick={() => setOpen(false)}
+              onClick={() => setSearchOpen(false)}
               className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-700 bg-slate-900 text-slate-300 transition hover:bg-slate-800"
               aria-label="Close search"
             >
@@ -57,7 +62,7 @@ export function HomeFab() {
         </div>
       ) : null}
 
-      <div className="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-5 sm:right-5">
+      <div data-home-fab-controls className="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-5 sm:right-5">
         <Link
           href="/suggest-game"
           aria-label="Suggest a game"
@@ -73,9 +78,9 @@ export function HomeFab() {
 
         <button
           type="button"
-          onClick={() => setOpen((value) => !value)}
+          onClick={() => setSearchOpen((value) => !value)}
           aria-label="Open game search"
-          aria-expanded={open}
+          aria-expanded={searchOpen}
           className="group inline-flex h-14 w-14 items-center justify-center rounded-full border border-cyan-400/25 bg-cyan-500 text-slate-950 shadow-xl shadow-black/40 transition hover:scale-105 hover:bg-cyan-400"
         >
           <svg viewBox="0 0 24 24" className="h-6 w-6 fill-current" aria-hidden="true">

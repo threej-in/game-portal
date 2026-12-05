@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Boreen Unlimited</title>
+  <desc id="desc">A winding Irish country lane marked by seven rarity-scored trivia stages.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#153b4a"/>
+      <stop offset=".55" stop-color="#6b9b8c"/>
+      <stop offset="1" stop-color="#d5c68e"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#4d7a45"/>
+      <stop offset="1" stop-color="#1d432d"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9ca9c"/>
+      <stop offset="1" stop-color="#806b4e"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#07150e" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="620" cy="170" r="90" fill="#f2d485" opacity=".78"/>
+  <path d="M0 375c128-102 235-92 340-12 116-114 280-131 460 12v433H0z" fill="url(#hill)"/>
+  <path d="M0 516c157-91 294-56 416 8 112-89 239-97 384-6v319H0z" fill="#2c5a35"/>
+  <path d="M408 390c-51 93 112 120 49 210-55 78-249 80-254 259h395c-9-179-157-178-100-267 55-87-80-111-48-202z" fill="url(#road)" stroke="#eadbad" stroke-width="7"/>
+  <g fill="none" stroke="#f2e6b8" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 18" opacity=".85">
+    <path d="M429 415c-11 69 83 101 38 171-45 69-181 89-188 250"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="900" text-anchor="middle" filter="url(#shadow)">
+    <g transform="translate(416 431)"><circle r="27" fill="#75d6a0"/><text y="8" fill="#143824">1</text></g>
+    <g transform="translate(455 493)"><circle r="27" fill="#8ace78"/><text y="8" fill="#143824">2</text></g>
+    <g transform="translate(485 555)"><circle r="27" fill="#c3cc6c"/><text y="8" fill="#263824">3</text></g>
+    <g transform="translate(450 623)"><circle r="27" fill="#e6c85c"/><text y="8" fill="#3b3021">4</text></g>
+    <g transform="translate(377 687)"><circle r="27" fill="#e8a253"/><text y="8" fill="#3b2621">5</text></g>
+    <g transform="translate(307 756)"><circle r="27" fill="#df7353"/><text y="8" fill="#3b2021">6</text></g>
+    <g transform="translate(275 834)"><circle r="31" fill="#d65058" stroke="#ffd0af" stroke-width="5"/><text y="8" fill="#401d24">7</text></g>
+  </g>
+  <rect x="0" y="842" width="800" height="158" fill="#0b241c" opacity=".97"/>
+  <text x="400" y="916" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="77" font-weight="900">BOREEN</text>
+  <text x="400" y="969" text-anchor="middle" fill="#efc96b" font-family="Arial, sans-serif" font-size="39" font-weight="900" letter-spacing="9">UNLIMITED</text>
+</svg>
