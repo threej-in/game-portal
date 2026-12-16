@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Hoverline catalog cover</title>
+  <desc id="desc">A racing hovercraft crossing neon typing lanes.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07172d"/>
+      <stop offset="1" stop-color="#143d52"/>
+    </linearGradient>
+    <linearGradient id="craft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21d4fd"/>
+      <stop offset="1" stop-color="#52ff9d"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <path d="M0 300 208 190h224l208 110v60H0Z" fill="#09101e"/>
+  <path d="M58 324 246 214M582 324 394 214" stroke="#2d6072" stroke-width="5"/>
+  <path d="M157 324 282 214M483 324 358 214" stroke="#173a4c" stroke-width="4"/>
+  <g fill="#52ff9d" font-family="monospace" font-size="22" font-weight="700" opacity=".9">
+    <text x="68" y="93">SHIFT</text><text x="281" y="70">WPM</text><text x="475" y="111">SPACE</text>
+  </g>
+  <g filter="url(#glow)">
+    <path d="m236 228 34-50h100l34 50-21 26H257Z" fill="url(#craft)"/>
+    <path d="m282 180 17-28h42l17 28Z" fill="#d8fbff"/>
+    <path d="M253 254h134l-24 20h-86Z" fill="#ffca3a"/>
+  </g>
+  <path d="M277 286h86" stroke="#52ff9d" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="34" y="52" fill="#fff" font-family="Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="4">HOVERLINE</text>
+  <text x="37" y="80" fill="#8bd8e8" font-family="monospace" font-size="15" letter-spacing="3">TYPE FAST. RACE CLEAN.</text>
+</svg>

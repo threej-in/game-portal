@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Cricket 07 unofficial browser version catalog cover</title>
+  <desc id="desc">An original cricket stadium graphic with a batter, ball, and browser frame.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10264b"/>
+      <stop offset=".58" stop-color="#2778a7"/>
+      <stop offset="1" stop-color="#f0b35c"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3eaa63"/>
+      <stop offset="1" stop-color="#0b542f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#061322" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <g fill="#fff4c4">
+    <circle cx="82" cy="67" r="5"/><circle cx="162" cy="52" r="5"/><circle cx="243" cy="70" r="5"/>
+    <circle cx="396" cy="56" r="5"/><circle cx="489" cy="72" r="5"/><circle cx="571" cy="49" r="5"/>
+  </g>
+  <path d="M0 175c95-31 188-36 320-36s225 5 320 36v70H0z" fill="#17273c"/>
+  <path d="M0 188c101-24 205-29 320-29s219 5 320 29" fill="none" stroke="#f0f4f4" stroke-width="6" opacity=".65"/>
+  <path d="M0 226c121-21 210-22 320-22s199 1 320 22v134H0z" fill="url(#field)"/>
+  <ellipse cx="339" cy="313" rx="202" ry="61" fill="#c7a86d" opacity=".95"/>
+  <path d="M340 245v94" stroke="#f5ead4" stroke-width="4" stroke-dasharray="8 8"/>
+  <g transform="translate(401 130)" filter="url(#shadow)">
+    <circle cx="48" cy="28" r="18" fill="#f2c099"/>
+    <path d="M31 25c2-20 32-27 39-4l-2 12-38 2z" fill="#17375f"/>
+    <path d="M34 49c13-7 32-5 40 8l14 64-56 1-10-53z" fill="#f3f5f6" stroke="#17273c" stroke-width="5"/>
+    <path d="m31 63-39 41m81-41 28 34" fill="none" stroke="#f2c099" stroke-width="12" stroke-linecap="round"/>
+    <path d="m-8 104 63-50" stroke="#d5ab62" stroke-width="11" stroke-linecap="round"/>
+    <path d="m39 120-18 63m55-63 20 63" fill="none" stroke="#f3f5f6" stroke-width="17" stroke-linecap="round"/>
+    <path d="M9 185h37m35 0h38" stroke="#163151" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <circle cx="276" cy="244" r="14" fill="#bb2634" stroke="#fff" stroke-width="3"/>
+  <path d="m268 236 16 16m-18 0 20-18" stroke="#fff" stroke-width="2" opacity=".7"/>
+  <g transform="translate(30 29)" filter="url(#shadow)">
+    <rect width="318" height="118" rx="16" fill="#071321" fill-opacity=".92"/>
+    <circle cx="23" cy="20" r="5" fill="#ff625c"/><circle cx="40" cy="20" r="5" fill="#ffc24f"/><circle cx="57" cy="20" r="5" fill="#43c978"/>
+    <text x="24" y="70" fill="#fff" font-family="Arial, sans-serif" font-size="46" font-weight="900">CRICKET 07</text>
+    <text x="26" y="99" fill="#70d7e8" font-family="monospace" font-size="14" font-weight="700" letter-spacing="3">BROWSER EDITION</text>
+  </g>
+  <rect x="27" y="314" width="179" height="29" rx="14" fill="#f4c557"/>
+  <text x="116" y="334" text-anchor="middle" fill="#12213a" font-family="Arial, sans-serif" font-size="13" font-weight="900">UNOFFICIAL PORT</text>
+</svg>

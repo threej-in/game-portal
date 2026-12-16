@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">One Lovely Bounce catalog cover</title>
+  <desc id="desc">A bright bouncing orb splits across a sunrise landscape.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb56b"/>
+      <stop offset=".56" stop-color="#ffe7a7"/>
+      <stop offset="1" stop-color="#8fd5b4"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4da27d"/>
+      <stop offset="1" stop-color="#1e665d"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="520" cy="74" r="53" fill="#fff2b8" opacity=".9"/>
+  <path d="M0 278Q130 205 268 268T640 235v125H0Z" fill="url(#hill)"/>
+  <path d="M0 319q126-61 261-5t379-28v74H0Z" fill="#174c4b" opacity=".75"/>
+  <path d="M90 270Q213 80 338 194" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="10 10" opacity=".8"/>
+  <path d="M338 194Q427 98 512 186M338 194q83 5 149 72" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="10 10" opacity=".8"/>
+  <g filter="url(#glow)" fill="#ffcf42" stroke="#fff7c8" stroke-width="5">
+    <circle cx="337" cy="194" r="20"/><circle cx="512" cy="186" r="13"/><circle cx="487" cy="266" r="13"/>
+  </g>
+  <g fill="#f7ddae">
+    <circle cx="141" cy="291" r="12"/><circle cx="188" cy="306" r="12"/><circle cx="245" cy="286" r="12"/><circle cx="397" cy="293" r="12"/><circle cx="550" cy="295" r="12"/>
+  </g>
+  <rect x="22" y="20" width="390" height="82" rx="14" fill="#173e45" opacity=".9"/>
+  <text x="42" y="55" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="900">ONE LOVELY BOUNCE</text>
+  <text x="43" y="82" fill="#ffd65c" font-family="monospace" font-size="15" letter-spacing="3">A SUNRISE BOUNCE DEMO</text>
+</svg>

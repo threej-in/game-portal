@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Block Puzzle Torture</title>
+  <desc id="desc">An original darkly playful shape-packing puzzle cover</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17161b"/>
+      <stop offset="1" stop-color="#302326"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d79b57"/>
+      <stop offset="1" stop-color="#8a4d2e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="url(#bg)"/>
+  <path d="M0 292C120 253 204 326 331 285s216-25 309-2v77H0z" fill="#0c0c10" opacity="0.8"/>
+  <g transform="translate(48 48)" filter="url(#shadow)">
+    <rect width="264" height="264" rx="20" fill="url(#wood)" stroke="#f6c37c" stroke-width="7"/>
+    <g stroke="#5e321f" stroke-width="3" opacity="0.65">
+      <path d="M66 0v264M132 0v264M198 0v264M0 66h264M0 132h264M0 198h264"/>
+    </g>
+    <path d="M8 8h116v50H58v66H8z" fill="#efc849" stroke="#2a2020" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M140 8h116v116h-50V58h-66z" fill="#55c6ca" stroke="#2a2020" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M8 140h50v66h66v50H8z" fill="#ec6f64" stroke="#2a2020" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M140 140h116v116H140z" fill="#8294df" stroke="#2a2020" stroke-width="6"/>
+    <g fill="#272127">
+      <circle cx="38" cy="32" r="5"/><circle cx="61" cy="32" r="5"/>
+      <path d="M39 49q11-9 22 0" fill="none" stroke="#272127" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="222" cy="32" r="5"/><circle cx="243" cy="32" r="5"/>
+      <path d="M222 49q10 8 21 0" fill="none" stroke="#272127" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(345 72)">
+    <text x="0" y="0" fill="#efc849" font-family="Verdana, sans-serif" font-size="15" font-weight="700" letter-spacing="3">PACK THE RIGHT PIECES</text>
+    <text x="0" y="58" fill="#fff" font-family="Verdana, sans-serif" font-size="48" font-weight="800">BLOCK</text>
+    <text x="0" y="108" fill="#fff" font-family="Verdana, sans-serif" font-size="48" font-weight="800">PUZZLE</text>
+    <text x="0" y="148" fill="#ec6f64" font-family="Verdana, sans-serif" font-size="23" font-weight="800" letter-spacing="5">TORTURE</text>
+    <g transform="translate(0 178)">
+      <rect width="217" height="55" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="108" y="23" fill="#f7d5d5" font-family="Verdana, sans-serif" font-size="12" font-weight="700" text-anchor="middle">CARTOON BLOOD + SCREAMS</text>
+      <text x="108" y="42" fill="#acabb3" font-family="Verdana, sans-serif" font-size="11" text-anchor="middle">CONTENT WARNING</text>
+    </g>
+  </g>
+</svg>

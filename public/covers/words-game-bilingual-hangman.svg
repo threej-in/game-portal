@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Words Game Bilingual Hangman</title>
+  <desc id="desc">An original English-Spanish breakfast vocabulary puzzle cover</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4d9"/>
+      <stop offset="1" stop-color="#f5c89a"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#704126"/>
+      <stop offset="1" stop-color="#321d19"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#643f27" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="url(#bg)"/>
+  <path d="M0 291c127-43 213 26 344-4s200-18 296 1v72H0z" fill="#e89b65" opacity="0.46"/>
+  <g transform="translate(47 43)" filter="url(#shadow)">
+    <rect width="272" height="274" rx="24" fill="#fffdf5" stroke="#8c5733" stroke-width="6"/>
+    <path d="M53 64h112v140H53z" fill="none" stroke="#513529" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53 64V35h120M109 35v31" fill="none" stroke="#513529" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="109" cy="91" r="15" fill="#f0b248" stroke="#513529" stroke-width="6"/>
+    <path d="M109 107v46m0-28-31 22m31-22 30 22m-30 6-22 37m22-37 26 37" fill="none" stroke="#513529" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(169 105)">
+      <path d="M0 22h59v47a28 28 0 0 1-28 28h-3A28 28 0 0 1 0 69z" fill="#f2d6ab" stroke="#513529" stroke-width="6"/>
+      <path d="M59 34h11c22 0 22 34 0 34H59" fill="none" stroke="#513529" stroke-width="6"/>
+      <ellipse cx="30" cy="23" rx="29" ry="9" fill="url(#coffee)"/>
+      <path d="M13 7c-9-12 10-14 2-27M35 7c-9-12 10-14 2-27" fill="none" stroke="#c87d4c" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(29 230)" fill="#513529" font-family="Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="15">C</text><text x="54">A</text><text x="93">F</text><text x="132">E</text><text x="171">?</text><text x="210">?</text>
+    </g>
+    <path d="M29 239h30m9 0h30m9 0h30m9 0h30m9 0h30m9 0h30" stroke="#b77b4f" stroke-width="3"/>
+  </g>
+  <g transform="translate(352 80)">
+    <text x="0" y="0" fill="#a65c35" font-family="Verdana, sans-serif" font-size="14" font-weight="700" letter-spacing="3">ENGLISH + SPANISH</text>
+    <text x="0" y="57" fill="#3e2923" font-family="Verdana, sans-serif" font-size="42" font-weight="800">BILINGUAL</text>
+    <text x="0" y="104" fill="#d4653b" font-family="Verdana, sans-serif" font-size="42" font-weight="800">HANGMAN</text>
+    <rect y="130" width="232" height="5" rx="3" fill="#e2a245"/>
+    <text x="0" y="171" fill="#665048" font-family="Verdana, sans-serif" font-size="16" font-weight="700">CAFE + BREAKFAST</text>
+    <text x="0" y="198" fill="#866d61" font-family="Verdana, sans-serif" font-size="14">BEGINNER A1 WORD SET</text>
+    <g transform="translate(0 220)">
+      <rect width="46" height="35" rx="9" fill="#3e2923"/><rect x="54" width="46" height="35" rx="9" fill="#3e2923"/>
+      <rect x="108" width="46" height="35" rx="9" fill="#3e2923"/><rect x="162" width="46" height="35" rx="9" fill="#d4653b"/>
+      <g fill="#fff" font-family="Verdana, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+        <text x="23" y="23">A</text><text x="77" y="23">B</text><text x="131" y="23">C</text><text x="185" y="23">D</text>
+      </g>
+    </g>
+  </g>
+</svg>

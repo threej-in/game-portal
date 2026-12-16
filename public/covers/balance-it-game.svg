@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Balance It Game catalog cover</title>
+  <desc id="desc">Abstract shapes balance over a movable golden pivot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1df"/>
+      <stop offset="1" stop-color="#d9e9dc"/>
+    </linearGradient>
+    <linearGradient id="shape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173f5f"/>
+      <stop offset="1" stop-color="#20639b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#16333e" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g fill="none" stroke="#8ca9a0" stroke-width="2" opacity=".55">
+    <path d="M40 286h560"/><path d="M80 278v16M160 278v16M240 278v16M320 274v24M400 278v16M480 278v16M560 278v16"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M97 202h116l28-54h68l17 43h181l37 42-37 21H118l-42-26Z" fill="url(#shape)"/>
+    <circle cx="278" cy="187" r="21" fill="#f7f1df"/>
+    <path d="M326 253 294 307h64Z" fill="#f5b642" stroke="#b77b09" stroke-width="4"/>
+  </g>
+  <path d="M326 112v174" stroke="#ef476f" stroke-width="4" stroke-dasharray="8 9"/>
+  <circle cx="326" cy="111" r="9" fill="#ef476f"/>
+  <g fill="#173f5f" font-family="monospace" font-size="15" font-weight="700">
+    <text x="70" y="315">0</text><text x="307" y="321">50</text><text x="548" y="315">100</text>
+  </g>
+  <rect x="24" y="20" width="350" height="78" rx="14" fill="#153849"/>
+  <text x="43" y="56" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="900">BALANCE IT</text>
+  <text x="44" y="82" fill="#f5c75b" font-family="monospace" font-size="15" letter-spacing="3">FIND THE SWEET SPOT</text>
+</svg>

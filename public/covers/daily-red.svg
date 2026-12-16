@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Daily Red catalog cover</title>
+  <desc id="desc">Six glowing team markers face a red challenger at the summit of an original mountain scene.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18172d"/>
+      <stop offset=".62" stop-color="#63334a"/>
+      <stop offset="1" stop-color="#e47c65"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b6f7e"/>
+      <stop offset="1" stop-color="#222536"/>
+    </linearGradient>
+    <radialGradient id="team">
+      <stop offset="0" stop-color="#fff7bb"/>
+      <stop offset=".45" stop-color="#73d7ff"/>
+      <stop offset="1" stop-color="#2e68c5"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#75d9ff" flood-opacity=".8"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#080914" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="521" cy="69" r="42" fill="#ef5961" opacity=".8"/>
+  <g fill="#f5d9d3" opacity=".62">
+    <circle cx="62" cy="66" r="2"/><circle cx="129" cy="103" r="2"/><circle cx="212" cy="54" r="2"/><circle cx="584" cy="117" r="2"/>
+  </g>
+  <path d="M40 360 225 131l67 72 65-91 194 248z" fill="url(#mountain)"/>
+  <path d="m225 131-34 83 35-21 29 27 37-17zm192-19-46 91 47-28 45 37z" fill="#d8dde1" opacity=".82"/>
+  <path d="M0 329c127-35 231-15 333 4 103 19 196 13 307-18v45H0z" fill="#171a29"/>
+  <g transform="translate(475 118)" filter="url(#shadow)">
+    <circle cx="51" cy="28" r="18" fill="#c68a69"/>
+    <path d="M29 50h46l18 68H12z" fill="#b92335" stroke="#5b1623" stroke-width="5"/>
+    <path d="M35 116 20 171m48-55 20 55" stroke="#202333" stroke-width="15" stroke-linecap="round"/>
+    <path d="M8 174h33m36 0h34" stroke="#edf0eb" stroke-width="9" stroke-linecap="round"/>
+    <path d="m34 59-32 38m70-38 29 36" stroke="#c68a69" stroke-width="11" stroke-linecap="round"/>
+    <path d="M27 24c2-24 41-30 50-5l-4 14-48-1z" fill="#cf273a"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="124" cy="248" r="25" fill="url(#team)"/><circle cx="189" cy="271" r="25" fill="url(#team)"/>
+    <circle cx="255" cy="244" r="25" fill="url(#team)"/><circle cx="316" cy="280" r="25" fill="url(#team)"/>
+    <circle cx="377" cy="246" r="25" fill="url(#team)"/><circle cx="431" cy="287" r="25" fill="url(#team)"/>
+  </g>
+  <g fill="#1c2d52" stroke="#d8f5ff" stroke-width="3">
+    <path d="M105 248h38M124 229v38"/><path d="M170 271h38M189 252v38"/><path d="M236 244h38M255 225v38"/>
+    <path d="M297 280h38M316 261v38"/><path d="M358 246h38M377 227v38"/><path d="M412 287h38M431 268v38"/>
+  </g>
+  <g transform="translate(23 22)" filter="url(#shadow)">
+    <rect width="343" height="134" rx="17" fill="#090b18" fill-opacity=".94" stroke="#572738"/>
+    <text x="21" y="43" fill="#ef6570" font-family="monospace" font-size="13" font-weight="700" letter-spacing="3">ONE SUMMIT · ONE CHANCE</text>
+    <text x="20" y="91" fill="#fff" font-family="Arial, sans-serif" font-size="47" font-weight="900">DAILY RED</text>
+    <text x="21" y="119" fill="#cbd8e8" font-family="monospace" font-size="14" font-weight="700">6 × LEVEL 100 · DAILY</text>
+  </g>
+  <rect x="25" y="315" width="237" height="29" rx="14" fill="#ed5964"/>
+  <text x="143" y="335" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="900">UNOFFICIAL FAN GAME</text>
+</svg>

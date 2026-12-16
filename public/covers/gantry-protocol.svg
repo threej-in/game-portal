@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Gantry Protocol catalog cover</title>
+  <desc id="desc">A glowing four by four factory floor merges machine parts into a large mech.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2530"/>
+      <stop offset="1" stop-color="#090d12"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9cad1"/>
+      <stop offset=".48" stop-color="#536b76"/>
+      <stop offset="1" stop-color="#1e2c35"/>
+    </linearGradient>
+    <linearGradient id="hazard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd14f"/>
+      <stop offset="1" stop-color="#ef7d22"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#55dff2" flood-opacity=".75"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g opacity=".28" stroke="#8aa0aa" stroke-width="2">
+    <path d="M0 63h640M0 123h640M0 183h640M0 243h640M0 303h640"/>
+    <path d="M68 0v360M148 0v360M228 0v360M308 0v360M388 0v360M468 0v360M548 0v360"/>
+  </g>
+  <g transform="translate(311 79) skewX(-8)" filter="url(#shadow)">
+    <rect width="248" height="248" rx="10" fill="#17232c" stroke="#718993" stroke-width="5"/>
+    <g fill="#243640" stroke="#4b6570" stroke-width="3">
+      <rect x="8" y="8" width="52" height="52"/><rect x="68" y="8" width="52" height="52"/><rect x="128" y="8" width="52" height="52"/><rect x="188" y="8" width="52" height="52"/>
+      <rect x="8" y="68" width="52" height="52"/><rect x="68" y="68" width="52" height="52"/><rect x="128" y="68" width="52" height="52"/><rect x="188" y="68" width="52" height="52"/>
+      <rect x="8" y="128" width="52" height="52"/><rect x="68" y="128" width="52" height="52"/><rect x="128" y="128" width="52" height="52"/><rect x="188" y="128" width="52" height="52"/>
+      <rect x="8" y="188" width="52" height="52"/><rect x="68" y="188" width="52" height="52"/><rect x="128" y="188" width="52" height="52"/><rect x="188" y="188" width="52" height="52"/>
+    </g>
+    <g transform="translate(16 16)" fill="url(#steel)" stroke="#b9e9ef" stroke-width="3">
+      <circle cx="18" cy="18" r="15"/><circle cx="78" cy="78" r="18"/><rect x="127" y="5" width="36" height="36" rx="7"/>
+      <path d="m176 158 21-33 21 33-21 23z"/>
+    </g>
+  </g>
+  <g transform="translate(432 85)" filter="url(#glow)">
+    <path d="M30 31h62l24 37-12 76-23 18H42l-24-18L6 68z" fill="url(#steel)" stroke="#5ce8f6" stroke-width="5"/>
+    <path d="M47 48h29l16 22-15 23H47L31 70z" fill="#172734" stroke="#ffbd48" stroke-width="4"/>
+    <circle cx="62" cy="70" r="7" fill="#ff5e52"/>
+    <path d="M18 76-8 114m112-38 27 38M42 159l-13 44m52-44 13 44" fill="none" stroke="#78939e" stroke-width="14" stroke-linecap="round"/>
+    <path d="M7 206h39m32 0h40" stroke="#4ed9ed" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(27 29)" filter="url(#shadow)">
+    <rect width="314" height="171" rx="17" fill="#0b1118" fill-opacity=".94" stroke="#334752"/>
+    <text x="22" y="52" fill="#f5b841" font-family="monospace" font-size="13" font-weight="700" letter-spacing="3">FACTORY SHIFT // 2048</text>
+    <text x="21" y="96" fill="#fff" font-family="Arial, sans-serif" font-size="39" font-weight="900">GANTRY</text>
+    <text x="21" y="137" fill="#55dff2" font-family="Arial, sans-serif" font-size="39" font-weight="900">PROTOCOL</text>
+    <rect x="22" y="150" width="251" height="7" fill="url(#hazard)"/>
+  </g>
+  <g transform="translate(27 274)">
+    <rect width="253" height="56" rx="10" fill="#121e27" stroke="#405866" stroke-width="2"/>
+    <text x="17" y="24" fill="#9db2bd" font-family="monospace" font-size="12">SCRAP + SCRAP</text>
+    <text x="18" y="44" fill="#fff" font-family="monospace" font-size="16" font-weight="900">→ BUILD THE COLOSSUS</text>
+  </g>
+</svg>

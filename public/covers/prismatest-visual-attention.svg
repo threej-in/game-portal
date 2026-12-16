@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">PrismaTest Visual Attention catalog cover</title>
+  <desc id="desc">A colorful observation scene of geometric objects viewed through an eye.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13243b"/>
+      <stop offset="1" stop-color="#090d19"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#69e5d3"/>
+      <stop offset="1" stop-color="#3b77e8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#62d9d2" flood-opacity=".45"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g opacity=".22" fill="#afc4dd">
+    <circle cx="53" cy="70" r="4"/><circle cx="109" cy="44" r="2"/><circle cx="581" cy="65" r="4"/>
+    <path d="M17 272h237M29 290h211M51 308h178" stroke="#afc4dd" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(316 74)" filter="url(#glow)">
+    <path d="M0 107C51 30 108 0 159 0s108 30 159 107c-51 77-108 107-159 107S51 184 0 107Z" fill="#e9f4f5"/>
+    <circle cx="159" cy="107" r="76" fill="url(#iris)"/>
+    <circle cx="159" cy="107" r="38" fill="#07121f"/>
+    <circle cx="181" cy="82" r="13" fill="#fff" opacity=".85"/>
+  </g>
+  <g transform="translate(351 105)" filter="url(#shadow)">
+    <circle cx="26" cy="27" r="20" fill="#ffcf54"/>
+    <rect x="201" y="7" width="42" height="42" rx="7" fill="#ef5b6a" transform="rotate(13 222 28)"/>
+    <path d="m61 139 24-43 25 43z" fill="#9a7df0"/>
+    <path d="M224 121h41v58h-41z" fill="#54d09a"/>
+    <path d="m126 5 15 27 30 5-22 21 6 30-29-14-27 14 5-30-22-21 31-5z" fill="#ff895b"/>
+  </g>
+  <g transform="translate(29 31)" filter="url(#shadow)">
+    <rect width="287" height="180" rx="19" fill="#101c31" stroke="#263b5a" stroke-width="2"/>
+    <text x="23" y="44" fill="#71e0d4" font-family="monospace" font-size="14" font-weight="700" letter-spacing="3">LOOK CLOSELY</text>
+    <text x="22" y="88" fill="#fff" font-family="Arial, sans-serif" font-size="37" font-weight="900">VISUAL</text>
+    <text x="22" y="128" fill="#fff" font-family="Arial, sans-serif" font-size="37" font-weight="900">ATTENTION</text>
+    <rect x="22" y="145" width="157" height="24" rx="12" fill="#ef5b6a"/>
+    <text x="101" y="162" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="900">20 PICTURE TASKS</text>
+  </g>
+  <g transform="translate(55 244)">
+    <path d="M0 0h223v72H0z" fill="#17273e" stroke="#2f4868" stroke-width="2"/>
+    <circle cx="31" cy="36" r="16" fill="#ffcf54"/><rect x="72" y="20" width="32" height="32" rx="5" fill="#ef5b6a"/>
+    <path d="m138 53 18-34 19 34z" fill="#9a7df0"/><path d="M199 20h29v33h-29z" fill="#54d09a"/>
+    <text x="243" y="31" fill="#a9bdd5" font-family="monospace" font-size="13">WHAT CHANGED?</text>
+    <text x="243" y="53" fill="#fff" font-family="monospace" font-size="13" font-weight="700">COLOR · COUNT · POSITION</text>
+  </g>
+</svg>

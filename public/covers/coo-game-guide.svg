@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">COO game guide catalog cover</title>
+  <desc id="desc">A mechanical pigeon flies over a stylized Toronto skyline.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cd9e9"/>
+      <stop offset=".62" stop-color="#d7edf0"/>
+      <stop offset="1" stop-color="#f0b36b"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf2f3"/>
+      <stop offset=".45" stop-color="#7c929b"/>
+      <stop offset="1" stop-color="#263640"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#06141d" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="529" cy="74" r="42" fill="#fff5cb" opacity=".8"/>
+  <g fill="#46606b" opacity=".72">
+    <path d="M0 244h47v-56h30v56h35v-84h44v84h31v-45h38v45h39v-101h49v101h28v-61h42v61h257v116H0z"/>
+    <path d="M416 244h19V105h10V80h9v25h11v139h21V132h27v112z" fill="#273e49"/>
+    <path d="M444 80h12l-6-63z" fill="#273e49"/>
+  </g>
+  <path d="M0 272c92-22 168-9 259 10 113 24 218 15 381-18v96H0z" fill="#163f4a"/>
+  <path d="M0 300c108-15 214 15 318 24 106 10 209-1 322-35v71H0z" fill="#0b2733"/>
+  <g transform="translate(206 84)" filter="url(#shadow)">
+    <path d="M106 88C62 58 17 62 0 95c39-6 69 12 95 35z" fill="#627b85" stroke="#1e3039" stroke-width="5"/>
+    <path d="M120 83c46-42 98-46 126-18-44 3-75 27-105 55z" fill="#879ca4" stroke="#1e3039" stroke-width="5"/>
+    <ellipse cx="119" cy="112" rx="57" ry="42" fill="url(#metal)" stroke="#1e3039" stroke-width="6"/>
+    <circle cx="151" cy="83" r="32" fill="url(#metal)" stroke="#1e3039" stroke-width="6"/>
+    <path d="m178 82 40 12-39 14z" fill="#e59443" stroke="#613e20" stroke-width="4"/>
+    <circle cx="160" cy="75" r="8" fill="#ff4545" stroke="#211" stroke-width="4"/>
+    <circle cx="160" cy="75" r="2.5" fill="#fff"/>
+    <path d="m83 134-27 45 48-30m48-14 25 45-48-31" fill="none" stroke="#243942" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m69 111-48 22 50 11" fill="#334a54" stroke="#1e3039" stroke-width="5"/>
+    <circle cx="116" cy="112" r="16" fill="#233741" stroke="#a9c0c8" stroke-width="5"/>
+    <path d="M116 97v30M101 112h30" stroke="#58e4e8" stroke-width="4"/>
+  </g>
+  <rect x="24" y="22" width="362" height="87" rx="14" fill="#071720" fill-opacity=".9"/>
+  <text x="43" y="66" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="8">COO</text>
+  <text x="44" y="91" fill="#79e6e8" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">COVERT ORNITHOLOGICAL OPERATIONS</text>
+  <rect x="25" y="310" width="222" height="31" rx="15" fill="#e59443"/>
+  <text x="136" y="331" text-anchor="middle" fill="#1b2630" font-family="Arial, sans-serif" font-size="14" font-weight="900">TORONTO FIELD GUIDE</text>
+</svg>

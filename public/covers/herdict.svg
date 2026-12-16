@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Herdict catalog cover</title>
+  <desc id="desc">A flock of pixel-inspired sheep gathers around a numbered answer dial.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#69c9e8"/>
+      <stop offset="1" stop-color="#dff3d5"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#75bd5c"/>
+      <stop offset="1" stop-color="#337044"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#17342d" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="554" cy="57" r="34" fill="#fff5ad"/>
+  <path d="M0 211c85-39 154-34 228-4 73 29 150 24 233-7 75-29 128-22 179 2v158H0z" fill="url(#grass)"/>
+  <path d="M0 256c92-25 176-13 263 13 108 33 220 16 377-27v118H0z" fill="#28583a" opacity=".68"/>
+  <g transform="translate(310 82)" filter="url(#shadow)">
+    <circle cx="113" cy="93" r="92" fill="#f8f1df" stroke="#183b4d" stroke-width="8"/>
+    <circle cx="113" cy="93" r="67" fill="#173651"/>
+    <path d="M113 93 163 50" stroke="#ffcd57" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="113" cy="93" r="12" fill="#ffcd57"/>
+    <g fill="#173651" font-family="monospace" font-size="13" font-weight="900">
+      <text x="101" y="18">50</text><text x="176" y="53">75</text><text x="185" y="132">100</text><text x="98" y="181">0</text><text x="28" y="130">25</text>
+    </g>
+    <rect x="63" y="202" width="100" height="31" rx="15" fill="#ffcd57"/>
+    <text x="113" y="223" text-anchor="middle" fill="#173651" font-family="Arial, sans-serif" font-size="14" font-weight="900">LOCK IN</text>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(58 236)">
+      <rect x="9" y="16" width="69" height="48" rx="20" fill="#fff8e9"/>
+      <rect x="0" y="25" width="24" height="30" rx="8" fill="#252c35"/>
+      <rect x="21" y="58" width="10" height="29" fill="#252c35"/><rect x="58" y="58" width="10" height="29" fill="#252c35"/>
+      <circle cx="7" cy="38" r="3" fill="#fff"/>
+    </g>
+    <g transform="translate(153 252) scale(.82)">
+      <rect x="9" y="16" width="69" height="48" rx="20" fill="#ffe49c"/>
+      <rect x="0" y="25" width="24" height="30" rx="8" fill="#603c43"/>
+      <rect x="21" y="58" width="10" height="29" fill="#603c43"/><rect x="58" y="58" width="10" height="29" fill="#603c43"/>
+      <circle cx="7" cy="38" r="3" fill="#fff"/>
+    </g>
+    <g transform="translate(229 243) scale(.92)">
+      <rect x="9" y="16" width="69" height="48" rx="20" fill="#f7b2b9"/>
+      <rect x="0" y="25" width="24" height="30" rx="8" fill="#30333c"/>
+      <rect x="21" y="58" width="10" height="29" fill="#30333c"/><rect x="58" y="58" width="10" height="29" fill="#30333c"/>
+      <circle cx="7" cy="38" r="3" fill="#fff"/>
+    </g>
+  </g>
+  <rect x="23" y="23" width="282" height="155" rx="18" fill="#102c42" fill-opacity=".94"/>
+  <text x="44" y="74" fill="#fff" font-family="Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="3">HERDICT</text>
+  <text x="45" y="105" fill="#ffcf59" font-family="monospace" font-size="14" font-weight="700" letter-spacing="2">THINK LIKE THE HERD</text>
+  <text x="45" y="137" fill="#c7e9eb" font-family="Arial, sans-serif" font-size="18" font-weight="700">7 daily questions</text>
+  <text x="45" y="160" fill="#c7e9eb" font-family="Arial, sans-serif" font-size="18" font-weight="700">30 seconds each</text>
+</svg>

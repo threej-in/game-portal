@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Doodle Blitz</title>
+  <desc id="desc">An original rapid doodle recognition game cover</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf3"/>
+      <stop offset="1" stop-color="#fff0c9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="9" flood-color="#34284f" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="#7665e8"/>
+  <path d="M0 0h640v83C523 44 427 104 306 71S106 56 0 111z" fill="#5a4bc7"/>
+  <path d="M0 306c121-53 212 31 333-8s196-35 307-4v66H0z" fill="#ffcf3f"/>
+  <g transform="translate(48 39) rotate(-2 139 139)" filter="url(#shadow)">
+    <rect width="278" height="278" rx="22" fill="url(#paper)"/>
+    <g stroke="#e4d9ba" stroke-width="2">
+      <path d="M0 55h278M0 110h278M0 165h278M0 220h278"/>
+      <path d="M55 0v278M110 0v278M165 0v278M220 0v278"/>
+    </g>
+    <g fill="none" stroke="#34284f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M51 174c25-59 52-95 89-95 36 0 66 37 88 95"/>
+      <path d="M67 169c8 52 43 72 73 72s65-20 72-72"/>
+      <path d="M96 104 77 69l43 19M183 103l20-34-44 19"/>
+      <circle cx="111" cy="148" r="7" fill="#34284f"/><circle cx="170" cy="148" r="7" fill="#34284f"/>
+      <path d="m132 170 9 8 9-8M141 178v15m0 0q-17 15-30-2m30 2q17 15 30-2"/>
+    </g>
+    <g transform="translate(214 18)">
+      <circle cx="25" cy="25" r="25" fill="#ff625f"/>
+      <text x="25" y="32" fill="#fff" font-family="Verdana, sans-serif" font-size="19" font-weight="800" text-anchor="middle">10</text>
+    </g>
+  </g>
+  <g transform="translate(361 76)">
+    <text x="0" y="0" fill="#ffec89" font-family="Verdana, sans-serif" font-size="14" font-weight="700" letter-spacing="4">3 DOODLES. 30 SECONDS.</text>
+    <text x="0" y="65" fill="#fff" font-family="Verdana, sans-serif" font-size="48" font-weight="800">DOODLE</text>
+    <text x="0" y="118" fill="#ffcf3f" font-family="Verdana, sans-serif" font-size="48" font-weight="800">BLITZ!</text>
+    <g transform="translate(0 146)">
+      <path d="M0 24q25-39 50 0t50 0 50 0 50 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="24" r="6" fill="#ff625f"/><circle cx="100" cy="24" r="6" fill="#44dbba"/><circle cx="200" cy="24" r="6" fill="#ffcf3f"/>
+    </g>
+    <rect y="202" width="218" height="43" rx="21" fill="#34284f"/>
+    <text x="109" y="230" fill="#fff" font-family="Verdana, sans-serif" font-size="14" font-weight="700" text-anchor="middle">DRAW FAST. GET GUESSED.</text>
+  </g>
+</svg>

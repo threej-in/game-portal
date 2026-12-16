@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">AI Overrun Living City catalog cover</title>
+  <desc id="desc">A neon city skyline with three glowing network uplinks.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090d22"/>
+      <stop offset="1" stop-color="#24133e"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15243a"/>
+      <stop offset="1" stop-color="#05070e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="510" cy="70" r="42" fill="#ff3ea5" opacity=".2"/>
+  <g fill="#10162c">
+    <path d="M0 114h86v152H0zM72 72h92v194H72zM151 126h80v140h-80zM218 45h104v221H218zM309 99h91v167h-91zM388 61h112v205H388zM488 119h68v147h-68zM544 80h96v186h-96z"/>
+  </g>
+  <g fill="#20e3ff" opacity=".75">
+    <path d="M92 102h9v24h-9zM119 102h9v24h-9zM244 80h10v28h-10zM278 80h10v28h-10zM417 91h11v27h-11zM457 91h11v27h-11zM575 109h9v24h-9zM604 109h9v24h-9z"/>
+  </g>
+  <path d="M0 283 211 227h218l211 56v77H0Z" fill="url(#road)"/>
+  <path d="m320 242-25 118h50Z" fill="#f4f7ff" opacity=".75"/>
+  <g filter="url(#glow)" fill="#ff3ea5" stroke="#ffd5ec" stroke-width="3">
+    <path d="M145 184v-54l17-17 17 17v54l-17 17Z"/>
+    <path d="M303 151V83l17-17 17 17v68l-17 17Z"/>
+    <path d="M461 184v-54l17-17 17 17v54l-17 17Z"/>
+  </g>
+  <g fill="none" stroke="#20e3ff" stroke-width="3" opacity=".75">
+    <path d="M162 113Q320 13 478 113"/>
+    <path d="M162 150q158 92 316 0"/>
+  </g>
+  <rect x="20" y="20" width="470" height="74" rx="10" fill="#070a17" opacity=".82"/>
+  <text x="38" y="55" fill="#fff" font-family="Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="2">AI OVERRUN</text>
+  <text x="39" y="81" fill="#20e3ff" font-family="monospace" font-size="18" letter-spacing="5">LIVING CITY</text>
+  <rect x="524" y="20" width="92" height="40" rx="20" fill="#e52d59"/>
+  <text x="570" y="46" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800">18+</text>
+</svg>
