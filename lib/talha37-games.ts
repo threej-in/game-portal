@@ -4,7 +4,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-01-candy-crush-game",
     title: "Candy Crush Game",
-    coverImage: "/covers/talha37-01-candy-crush-game.svg",
+    coverImage: "/covers/talha37-01-candy-crush-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Candy Crush Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -19,7 +19,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-02-pac-man-game",
     title: "Pac Man Game",
-    coverImage: "/covers/talha37-02-pac-man-game.svg",
+    coverImage: "/covers/talha37-02-pac-man-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Pac Man Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -34,7 +34,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-04-doodle-jump-game",
     title: "Doodle Jump Game",
-    coverImage: "/covers/talha37-04-doodle-jump-game.svg",
+    coverImage: "/covers/talha37-04-doodle-jump-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Doodle Jump Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -49,7 +49,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-07-crossy-road-game",
     title: "Crossy Road Game",
-    coverImage: "/covers/talha37-07-crossy-road-game.svg",
+    coverImage: "/covers/talha37-07-crossy-road-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Crossy Road Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -64,7 +64,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-08-rock-paper-scissors",
     title: "Rock Paper Scissors",
-    coverImage: "/covers/talha37-08-rock-paper-scissors.svg",
+    coverImage: "/covers/talha37-08-rock-paper-scissors.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Rock Paper Scissors implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Arcade"],
@@ -79,7 +79,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-09-flappy-bird-game",
     title: "Flappy Bird Game",
-    coverImage: "/covers/talha37-09-flappy-bird-game.svg",
+    coverImage: "/covers/talha37-09-flappy-bird-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Flappy Bird Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -94,7 +94,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-11-wordle-game",
     title: "Wordle Game",
-    coverImage: "/covers/talha37-11-wordle-game.svg",
+    coverImage: "/covers/talha37-11-wordle-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Wordle Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Puzzle", "Strategy"],
@@ -109,7 +109,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-12-hangman-game",
     title: "Hangman Game",
-    coverImage: "/covers/talha37-12-hangman-game.svg",
+    coverImage: "/covers/talha37-12-hangman-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Hangman Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Puzzle", "Strategy"],
@@ -124,7 +124,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-14-archery-game",
     title: "Archery Game",
-    coverImage: "/covers/talha37-14-archery-game.svg",
+    coverImage: "/covers/talha37-14-archery-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Archery Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade", "Skill"],
@@ -139,7 +139,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-15-tic-tac-toe",
     title: "Tic Tac Toe",
-    coverImage: "/covers/talha37-15-tic-tac-toe.svg",
+    coverImage: "/covers/talha37-15-tic-tac-toe.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Tic Tac Toe implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Arcade"],
@@ -154,7 +154,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-16-minesweeper-game",
     title: "Minesweeper Game",
-    coverImage: "/covers/talha37-16-minesweeper-game.svg",
+    coverImage: "/covers/talha37-16-minesweeper-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Minesweeper Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Puzzle", "Strategy"],
@@ -169,7 +169,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-17-speed-typing-game",
     title: "Speed Typing Game 17",
-    coverImage: "/covers/talha37-17-speed-typing-game.svg",
+    coverImage: "/covers/talha37-17-speed-typing-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Speed Typing Game 17 implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Puzzle"],
@@ -184,7 +184,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-18-breakout-game",
     title: "Breakout Game",
-    coverImage: "/covers/talha37-18-breakout-game.svg",
+    coverImage: "/covers/talha37-18-breakout-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Breakout Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -199,7 +199,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-19-ping-pong-game",
     title: "Ping Pong Game",
-    coverImage: "/covers/talha37-19-ping-pong-game.svg",
+    coverImage: "/covers/talha37-19-ping-pong-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Ping Pong Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -214,7 +214,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-21-tilting-maze-game",
     title: "Tilting Maze Game",
-    coverImage: "/covers/talha37-21-tilting-maze-game.svg",
+    coverImage: "/covers/talha37-21-tilting-maze-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Tilting Maze Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -229,7 +229,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-23-type-number-guessing-game",
     title: "Type Number Guessing Game 23",
-    coverImage: "/covers/talha37-23-type-number-guessing-game.svg",
+    coverImage: "/covers/talha37-23-type-number-guessing-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Type Number Guessing Game 23 implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Puzzle"],
@@ -244,7 +244,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-24-snake-game",
     title: "Snake Game",
-    coverImage: "/covers/talha37-24-snake-game.svg",
+    coverImage: "/covers/talha37-24-snake-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Snake Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -259,7 +259,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-26-insect-catch-game",
     title: "Insect Catch Game",
-    coverImage: "/covers/talha37-26-insect-catch-game.svg",
+    coverImage: "/covers/talha37-26-insect-catch-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Insect Catch Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -274,7 +274,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-27-typing-game",
     title: "Typing Game 27",
-    coverImage: "/covers/talha37-27-typing-game.svg",
+    coverImage: "/covers/talha37-27-typing-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Typing Game 27 implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Puzzle"],
@@ -289,7 +289,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-29-shape-clicker-game",
     title: "Shape Clicker Game",
-    coverImage: "/covers/talha37-29-shape-clicker-game.svg",
+    coverImage: "/covers/talha37-29-shape-clicker-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Shape Clicker Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -304,7 +304,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-31-speak-number-guessing-game",
     title: "Speak Number Guessing Game 31",
-    coverImage: "/covers/talha37-31-speak-number-guessing-game.svg",
+    coverImage: "/covers/talha37-31-speak-number-guessing-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Speak Number Guessing Game 31 implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Casual", "Puzzle"],
@@ -319,7 +319,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-32-fruit-slicer-game",
     title: "Fruit Slicer Game",
-    coverImage: "/covers/talha37-32-fruit-slicer-game.svg",
+    coverImage: "/covers/talha37-32-fruit-slicer-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Fruit Slicer Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -334,7 +334,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-33-quiz-game",
     title: "Quiz Game",
-    coverImage: "/covers/talha37-33-quiz-game.svg",
+    coverImage: "/covers/talha37-33-quiz-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Quiz Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Puzzle", "Strategy"],
@@ -349,7 +349,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-34-emoji-catcher-game",
     title: "Emoji Catcher Game",
-    coverImage: "/covers/talha37-34-emoji-catcher-game.svg",
+    coverImage: "/covers/talha37-34-emoji-catcher-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Emoji Catcher Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -364,7 +364,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-35-whack-a-mole-game",
     title: "Whack A Mole Game",
-    coverImage: "/covers/talha37-35-whack-a-mole-game.svg",
+    coverImage: "/covers/talha37-35-whack-a-mole-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Whack A Mole Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -379,7 +379,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-36-simon-says-game",
     title: "Simon Says Game",
-    coverImage: "/covers/talha37-36-simon-says-game.svg",
+    coverImage: "/covers/talha37-36-simon-says-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Simon Says Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Arcade"],
@@ -394,7 +394,7 @@ export const talha37Games: Game[] = [
   {
     slug: "talha37-37-sliding-puzzle-game",
     title: "Sliding Puzzle Game",
-    coverImage: "/covers/talha37-37-sliding-puzzle-game.svg",
+    coverImage: "/covers/talha37-37-sliding-puzzle-game.png",
     shortDescription: "Browser game from the HTML, CSS and JavaScript games collection.",
     description: "Self-hosted Sliding Puzzle Game implementation imported from the HTML, CSS and JavaScript games repository.",
     categories: ["Puzzle", "Strategy"],

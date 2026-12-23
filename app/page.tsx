@@ -6,7 +6,6 @@ import { HomeFab } from "@/components/home-fab";
 import { SiteFooter } from "@/components/site-footer";
 import { getAllCategories, getAllGames, sortGamesByNewest } from "@/lib/games";
 import { getMostPlayedGameSlug, readPlayStats, sortGamesByPopularity } from "@/lib/play-stats";
-import { readAllVideos } from "@/lib/video-store";
 
 export const dynamic = "force-dynamic";
 
@@ -29,7 +28,7 @@ type HomePageProps = {
 
 export default async function Home({ searchParams }: HomePageProps) {
   const { sort, adult, category } = await searchParams;
-  const [stats, mostPlayedSlug, videos] = await Promise.all([readPlayStats(), getMostPlayedGameSlug(), readAllVideos()]);
+  const [stats, mostPlayedSlug] = await Promise.all([readPlayStats(), getMostPlayedGameSlug()]);
   const allGames = getAllGames();
   const categories = getAllCategories();
   const sortMode = sort === "newest" ? "newest" : "popular";
@@ -195,7 +194,7 @@ export default async function Home({ searchParams }: HomePageProps) {
           ))}
         </div>
       </section>
-      <SiteFooter gameCount={allGames.length} videoCount={videos.length} />
+      <SiteFooter gameCount={allGames.length} />
       <HomeFab />
     </main>
   );

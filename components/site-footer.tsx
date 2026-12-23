@@ -2,30 +2,25 @@ import Link from "next/link";
 
 type SiteFooterProps = {
   gameCount?: number;
-  videoCount?: number;
 };
 
-export function SiteFooter({ gameCount, videoCount }: SiteFooterProps) {
+export function SiteFooter({ gameCount }: SiteFooterProps) {
   return (
     <footer className="mt-8 border-t border-slate-800/70 px-3 py-8">
       <div className="grid gap-6 rounded-2xl border border-slate-800/70 bg-slate-950/55 p-5 shadow-2xl shadow-black/25 backdrop-blur sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <h2 className="text-base font-black tracking-tight text-white">Threej</h2>
           <p className="mt-2 max-w-sm text-sm leading-6 text-slate-400">
-            Browser games and full source videos behind viral clips, organized for fast viewing.
+            Browser games organized for fast discovery and instant play across desktop and mobile devices.
           </p>
         </div>
 
         <div>
           <h3 className="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300">Catalog</h3>
-          <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
+          <div className="mt-3 text-sm">
             <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-3">
               <div className="text-2xl font-black text-white">{gameCount ?? "-"}</div>
               <div className="text-xs text-slate-500">Games</div>
-            </div>
-            <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-3">
-              <div className="text-2xl font-black text-white">{videoCount ?? "-"}</div>
-              <div className="text-xs text-slate-500">Videos</div>
             </div>
           </div>
         </div>
@@ -34,9 +29,7 @@ export function SiteFooter({ gameCount, videoCount }: SiteFooterProps) {
           <h3 className="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300">Explore</h3>
           <div className="mt-3 flex flex-col gap-2 text-sm text-slate-400">
             <Link href="/" className="hover:text-cyan-200">Games</Link>
-            <Link href="/videos" className="hover:text-cyan-200">Video sources</Link>
             <Link href="/suggest-game" className="hover:text-cyan-200">Suggest a game</Link>
-            <Link href="/submit-video" className="hover:text-cyan-200">Submit a video</Link>
             <Link href="/sitemap.xml" className="hover:text-cyan-200">Sitemap</Link>
           </div>
         </div>
@@ -44,7 +37,7 @@ export function SiteFooter({ gameCount, videoCount }: SiteFooterProps) {
         <div>
           <h3 className="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300">Source</h3>
           <p className="mt-3 text-sm leading-6 text-slate-400">
-            Game pages link to original projects where available. Video pages link back to the researched source.
+            Game pages link to original projects and official websites where available.
           </p>
           <a
             href="https://github.com/threej-in/game-portal"
@@ -63,4 +56,3 @@ export function SiteFooter({ gameCount, videoCount }: SiteFooterProps) {
     </footer>
   );
 }
-
