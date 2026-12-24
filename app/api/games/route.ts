@@ -9,6 +9,7 @@ export function GET() {
     shortDescription: game.shortDescription,
     categories: game.categories,
     mobile: game.mobile,
+    ageRating: game.ageRating ?? null,
     playUrl: `/play/${game.slug}`,
   }));
 

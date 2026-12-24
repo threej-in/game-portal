@@ -1,6 +1,18 @@
-# Threej.in Chrome Extension
+# Threej Games Chrome Extension
 
-This extension shows the live game catalog from `https://threej.in` and opens the selected game directly.
+This Manifest V3 extension shows the live catalog from `https://threej.in` and opens selected games directly.
+
+The website installation page uses `NEXT_PUBLIC_CHROME_EXTENSION_URL` for the published Chrome Web Store listing. When it is not set, the website offers the packaged ZIP with manual installation instructions.
+
+## Features
+
+- Live searchable game catalog
+- Category filtering
+- Locally saved favorites and recent games
+- Random game launcher
+- Adult games hidden until the user explicitly opts in
+- Cached catalog fallback when the API is temporarily unavailable
+- No analytics, advertising, or remote code
 
 ## Load it in Chrome
 
@@ -13,7 +25,7 @@ This extension shows the live game catalog from `https://threej.in` and opens th
 ## How it works
 
 - Popup fetches `https://threej.in/api/games`
-- Shows all games with cover images and titles
+- Preferences and a fallback catalog are stored with `chrome.storage.local`
 - Clicking a game opens:
   - `https://threej.in/play/<slug>`
 
@@ -29,3 +41,9 @@ This extension shows the live game catalog from `https://threej.in` and opens th
 ## Web Store package
 
 Create the upload ZIP from this folder only. Do not zip the whole project root.
+
+From PowerShell in the project root:
+
+```powershell
+Compress-Archive -Path chrome-extension\manifest.json,chrome-extension\popup.html,chrome-extension\popup.css,chrome-extension\popup.js,chrome-extension\icons -DestinationPath threej-games-extension-v1.1.0.zip -Force
+```

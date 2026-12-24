@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Threej.in Games",
   "short_name": "Threej Games",
-  "description": "Browse and launch games from threej.in directly from Chrome.",
-  "version": "1.0.0",
+  "description": "Search, save, and launch browser games from Threej.in directly from Chrome.",
+  "version": "1.1.0",
   "homepage_url": "https://threej.in",
   "minimum_chrome_version": "114",
   "action": {
@@ -15,6 +15,9 @@
     "48": "icons/icon-48.png",
     "128": "icons/icon-128.png"
   },
+  "permissions": [
+    "storage"
+  ],
   "host_permissions": [
     "https://threej.in/*"
   ]

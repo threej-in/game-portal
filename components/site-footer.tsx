@@ -30,6 +30,7 @@ export function SiteFooter({ gameCount }: SiteFooterProps) {
           <div className="mt-3 flex flex-col gap-2 text-sm text-slate-400">
             <Link href="/" className="hover:text-cyan-200">Games</Link>
             <Link href="/suggest-game" className="hover:text-cyan-200">Suggest a game</Link>
+            <Link href="/chrome-extension" className="hover:text-cyan-200">Chrome extension</Link>
             <Link href="/sitemap.xml" className="hover:text-cyan-200">Sitemap</Link>
           </div>
         </div>
