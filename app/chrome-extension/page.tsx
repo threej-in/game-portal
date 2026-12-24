@@ -2,9 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/site-footer";
+import { chromeExtensionWebStoreUrl } from "@/lib/chrome-extension";
 import { getAllGames } from "@/lib/games";
-
-const webStoreUrl = process.env.NEXT_PUBLIC_CHROME_EXTENSION_URL;
 
 export const metadata: Metadata = {
   title: "Chrome Extension",
@@ -42,24 +41,14 @@ export default function ChromeExtensionPage() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              {webStoreUrl ? (
-                <a
-                  href={webStoreUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl bg-cyan-400 px-5 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-300"
-                >
-                  Add to Chrome
-                </a>
-              ) : (
-                <a
-                  href="/downloads/threej-games-extension-v1.1.0.zip"
-                  download
-                  className="rounded-xl bg-cyan-400 px-5 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-300"
-                >
-                  Download extension
-                </a>
-              )}
+              <a
+                href={chromeExtensionWebStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-xl bg-cyan-400 px-5 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-300"
+              >
+                Add to Chrome
+              </a>
               <Link
                 href="/"
                 className="rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-bold text-slate-200 transition hover:border-slate-500 hover:text-white"
@@ -79,21 +68,6 @@ export default function ChromeExtensionPage() {
           </div>
         </div>
       </section>
-
-      {!webStoreUrl ? (
-        <section className="mt-6 rounded-2xl border border-amber-300/20 bg-amber-300/5 p-5 sm:p-7">
-          <h2 className="text-lg font-black text-white">Install the downloaded package</h2>
-          <p className="mt-2 text-sm leading-6 text-slate-400">
-            Until the Chrome Web Store listing is configured, Chrome requires the extension to be loaded manually.
-          </p>
-          <ol className="mt-5 grid gap-3 text-sm text-slate-300 sm:grid-cols-2">
-            <li className="rounded-xl border border-slate-800 bg-slate-950/60 p-4"><strong className="text-cyan-300">1.</strong> Download and extract the ZIP file.</li>
-            <li className="rounded-xl border border-slate-800 bg-slate-950/60 p-4"><strong className="text-cyan-300">2.</strong> Open <code className="text-white">chrome://extensions</code>.</li>
-            <li className="rounded-xl border border-slate-800 bg-slate-950/60 p-4"><strong className="text-cyan-300">3.</strong> Enable Developer mode.</li>
-            <li className="rounded-xl border border-slate-800 bg-slate-950/60 p-4"><strong className="text-cyan-300">4.</strong> Choose Load unpacked and select the extracted folder.</li>
-          </ol>
-        </section>
-      ) : null}
 
       <SiteFooter gameCount={gameCount} />
     </main>

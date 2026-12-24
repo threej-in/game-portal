@@ -5,6 +5,7 @@ import { AdultGamesToggle } from "@/components/adult-games-toggle";
 import { ChromeExtensionPrompt } from "@/components/chrome-extension-prompt";
 import { HomeFab } from "@/components/home-fab";
 import { SiteFooter } from "@/components/site-footer";
+import { chromeExtensionWebStoreUrl } from "@/lib/chrome-extension";
 import { getAllCategories, getAllGames, sortGamesByNewest } from "@/lib/games";
 import { getMostPlayedGameSlug, readPlayStats, sortGamesByPopularity } from "@/lib/play-stats";
 
@@ -39,7 +40,6 @@ export default async function Home({ searchParams }: HomePageProps) {
   const games = orderedGames.filter(
     (game) => (showAdult || !game.ageRating) && (!activeCategory || game.categories.includes(activeCategory)),
   );
-  const chromeExtensionUrl = process.env.NEXT_PUBLIC_CHROME_EXTENSION_URL;
 
   const catalogHref = (
     nextSort: "popular" | "newest",
@@ -198,8 +198,8 @@ export default async function Home({ searchParams }: HomePageProps) {
       </section>
       <SiteFooter gameCount={allGames.length} />
       <ChromeExtensionPrompt
-        installHref={chromeExtensionUrl || "/chrome-extension"}
-        opensNewTab={Boolean(chromeExtensionUrl)}
+        installHref={chromeExtensionWebStoreUrl}
+        opensNewTab
       />
       <HomeFab />
     </main>

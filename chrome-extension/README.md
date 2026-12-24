@@ -2,7 +2,7 @@
 
 This Manifest V3 extension shows the live catalog from `https://threej.in` and opens selected games directly.
 
-The website installation page uses `NEXT_PUBLIC_CHROME_EXTENSION_URL` for the published Chrome Web Store listing. When it is not set, the website offers the packaged ZIP with manual installation instructions.
+The website links to the published [Chrome Web Store listing](https://chromewebstore.google.com/detail/threejin-games/anafiijfnamhiiggkgojepibhclcmjpm). `NEXT_PUBLIC_CHROME_EXTENSION_URL` can override that URL when needed.
 
 ## Features
 
