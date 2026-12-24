@@ -24,7 +24,6 @@ The extension uses `chrome.storage.local` on the user's device to store:
 
 - Saved game identifiers
 - Recently opened game identifiers
-- Whether the user chose to show games marked 18+
 - A cached copy of the public game catalog and its cache time
 
 This information is not transmitted to Threej.in or any third party. Users can remove it by clearing the extension's data or uninstalling the extension.
@@ -39,7 +38,7 @@ When a user clicks a game, the extension opens the selected game on `https://thr
 - `host_permissions` for `https://threej.in/*`
   - Required so the extension can fetch the live game catalog and display game cover images from the website.
 - `storage`
-  - Required to keep favorites, recent games, the adult-content preference, and the fallback catalog locally on the user's device.
+  - Required to keep favorites, recent games, and the fallback catalog locally on the user's device.
 
 ## Contact
 

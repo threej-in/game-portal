@@ -10,7 +10,7 @@ The website links to the published [Chrome Web Store listing](https://chromewebs
 - Category filtering
 - Locally saved favorites and recent games
 - Random game launcher
-- Adult games hidden until the user explicitly opts in
+- Family-safe catalog with all age-rated games excluded
 - Cached catalog fallback when the API is temporarily unavailable
 - No analytics, advertising, or remote code
 
@@ -45,5 +45,5 @@ Create the upload ZIP from this folder only. Do not zip the whole project root.
 From PowerShell in the project root:
 
 ```powershell
-Compress-Archive -Path chrome-extension\manifest.json,chrome-extension\popup.html,chrome-extension\popup.css,chrome-extension\popup.js,chrome-extension\icons -DestinationPath threej-games-extension-v1.1.0.zip -Force
+Compress-Archive -Path chrome-extension\manifest.json,chrome-extension\popup.html,chrome-extension\popup.css,chrome-extension\popup.js,chrome-extension\icons -DestinationPath threej-games-extension-v1.1.1.zip -Force
 ```

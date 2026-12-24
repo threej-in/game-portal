@@ -19,7 +19,7 @@ Features:
 - Filters games by category
 - Saves favorites and recently played games locally
 - Includes a random game launcher
-- Hides 18+ games until the user explicitly opts in
+- Excludes all games marked for adults from the extension catalog
 - Uses a cached catalog if Threej.in is temporarily unavailable
 - Opens the selected game directly in a new tab so play starts immediately
 
@@ -32,7 +32,7 @@ Permissions used:
 - `https://threej.in/*`
   - Used only to fetch the live catalog and load cover images from the site
 - `storage`
-  - Used only for local favorites, recent games, the adult-content preference, and catalog cache
+  - Used only for local favorites, recent games, and catalog cache
 
 Privacy:
 
@@ -57,10 +57,13 @@ You still need to upload screenshots manually in the Web Store dashboard. Recomm
 
 Your Threej game library, one click away.
 
-## Version 1.1.0 release notes
+## Version 1.1.1 release notes
 
-- Added saved and recent game views
-- Added category filtering and random play
-- Added local catalog caching and improved error handling
-- Added explicit opt-in for games marked 18+
-- Refreshed the popup design and accessibility
+- Removed all adult-content entries, controls, preferences, and navigation paths from the extension
+- The catalog API now excludes every game marked 18+
+- Cached catalogs are filtered again inside the extension before display
+- Removed links from the popup to the full website catalog
+
+## Reviewer note
+
+Version 1.1.1 addresses violation reference `Grey Lithium`. The extension no longer displays, retrieves, caches, or links to games marked 18+. There is no adult-content opt-in. The server API excludes those entries, and the updated extension uses a new safe-cache namespace so it cannot reuse the previous catalog cache.

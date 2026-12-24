@@ -3,8 +3,7 @@
   "name": "Threej.in Games",
   "short_name": "Threej Games",
   "description": "Search, save, and launch browser games from Threej.in directly from Chrome.",
-  "version": "1.1.0",
-  "homepage_url": "https://threej.in",
+  "version": "1.1.1",
   "minimum_chrome_version": "114",
   "action": {
     "default_title": "Threej.in Games",

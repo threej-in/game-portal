@@ -231,25 +231,6 @@ input:focus-visible {
   cursor: pointer;
 }
 
-.adult-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 34px;
-  margin-top: 13px;
-  padding: 0 10px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.adult-toggle input {
-  accent-color: var(--danger);
-}
-
 .catalog-meta {
   min-height: 34px;
   justify-content: space-between;
@@ -348,18 +329,6 @@ input:focus-visible {
 
 .cover-wrap.has-error .cover-fallback {
   display: grid;
-}
-
-.age-badge {
-  position: absolute;
-  top: 7px;
-  left: 7px;
-  padding: 3px 6px;
-  border-radius: 7px;
-  color: #fff;
-  background: rgba(176, 38, 38, 0.92);
-  font-size: 9px;
-  font-weight: 900;
 }
 
 .card-copy {

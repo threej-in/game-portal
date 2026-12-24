@@ -1,10 +1,9 @@
 const SITE_ORIGIN = "https://threej.in";
 const API_URL = `${SITE_ORIGIN}/api/games`;
-const CACHE_KEY = "threejCatalogCache";
-const CACHE_TIME_KEY = "threejCatalogCachedAt";
+const CACHE_KEY = "threejSafeCatalogCacheV2";
+const CACHE_TIME_KEY = "threejSafeCatalogCachedAtV2";
 const FAVORITES_KEY = "threejFavoriteGames";
 const RECENTS_KEY = "threejRecentGames";
-const ADULT_KEY = "threejShowAdultGames";
 const MAX_RECENTS = 12;
 
 const statusEl = document.getElementById("status");
@@ -12,7 +11,6 @@ const cacheStatusEl = document.getElementById("cache-status");
 const gridEl = document.getElementById("games-grid");
 const searchInput = document.getElementById("search-input");
 const categorySelect = document.getElementById("category-select");
-const adultToggle = document.getElementById("adult-toggle");
 const favoriteCount = document.getElementById("favorite-count");
 const randomButton = document.getElementById("random-button");
 const retryButton = document.getElementById("retry-button");
@@ -45,7 +43,6 @@ function normalizeGame(game) {
     shortDescription: typeof game.shortDescription === "string" ? game.shortDescription : "",
     categories: Array.isArray(game.categories) ? game.categories.filter((item) => typeof item === "string") : [],
     mobile: Boolean(game.mobile),
-    ageRating: game.ageRating === "18+" ? "18+" : null,
     playUrl: typeof game.playUrl === "string" ? game.playUrl : `/play/${game.slug}`,
   };
 }
@@ -77,7 +74,7 @@ function getVisibleGames() {
   const selectedCategory = categorySelect.value;
   const recentOrder = new Map(recents.map((slug, index) => [slug, index]));
 
-  let visible = games.filter((game) => adultToggle.checked || game.ageRating !== "18+");
+  let visible = [...games];
 
   if (activeView === "favorites") {
     visible = visible.filter((game) => favorites.has(game.slug));
@@ -142,7 +139,6 @@ function renderGames() {
       const coverWrap = fragment.querySelector(".cover-wrap");
       const image = fragment.querySelector(".game-cover");
       const fallback = fragment.querySelector(".cover-fallback");
-      const ageBadge = fragment.querySelector(".age-badge");
       const title = fragment.querySelector(".game-title");
       const category = fragment.querySelector(".game-category");
       const saveButton = fragment.querySelector(".save-button");
@@ -153,7 +149,6 @@ function renderGames() {
       fallback.textContent = initials(game.title);
       title.textContent = game.title;
       category.textContent = game.categories[0] || (game.mobile ? "Mobile game" : "Browser game");
-      ageBadge.hidden = game.ageRating !== "18+";
       launchButton.title = `Play ${game.title}`;
       launchButton.setAttribute("aria-label", `Play ${game.title}`);
       launchButton.addEventListener("click", () => openGame(game));
@@ -169,16 +164,13 @@ function renderGames() {
     }
   }
 
-  const hiddenAdultCount = adultToggle.checked ? 0 : games.filter((game) => game.ageRating === "18+").length;
-  const adultNote = hiddenAdultCount ? `; ${hiddenAdultCount} adult ${hiddenAdultCount === 1 ? "title" : "titles"} hidden` : "";
-  statusEl.textContent = `${visible.length} ${visible.length === 1 ? "game" : "games"}${adultNote}`;
+  statusEl.textContent = `${visible.length} ${visible.length === 1 ? "game" : "games"}`;
 }
 
 async function loadPreferences() {
-  const stored = await storageGet([FAVORITES_KEY, RECENTS_KEY, ADULT_KEY]);
+  const stored = await storageGet([FAVORITES_KEY, RECENTS_KEY]);
   favorites = new Set(Array.isArray(stored[FAVORITES_KEY]) ? stored[FAVORITES_KEY] : []);
   recents = Array.isArray(stored[RECENTS_KEY]) ? stored[RECENTS_KEY].slice(0, MAX_RECENTS) : [];
-  adultToggle.checked = stored[ADULT_KEY] === true;
 }
 
 async function loadGames() {
@@ -238,19 +230,6 @@ for (const button of viewButtons) {
     renderGames();
   });
 }
-
-adultToggle.addEventListener("change", async () => {
-  if (adultToggle.checked) {
-    const confirmed = window.confirm("Show games marked 18+? These titles may contain mature themes and are intended for adults only.");
-    if (!confirmed) {
-      adultToggle.checked = false;
-      return;
-    }
-  }
-
-  await storageSet({ [ADULT_KEY]: adultToggle.checked });
-  renderGames();
-});
 
 randomButton.addEventListener("click", () => {
   const candidates = getVisibleGames();
