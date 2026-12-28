@@ -2973,16 +2973,473 @@ const coreGames: Game[] = [
     attribution: "Pet Bubble Pop developer / Y8; original catalog cover generated for Threej without reusing game artwork",
     embedUrl: "https://www.y8.com/games/pet_bubble_pop",
   },
+  {
+    slug: "idle-cat-gunner",
+    title: "Idle Cat Gunner",
+    coverImage: "/covers/idle-cat-gunner.webp",
+    shortDescription: "Auto-battle, merge 65 weapons, build synergies, and climb daily leaderboards.",
+    description:
+      "Idle Cat Gunner is a free browser idle shooter where your cat moves, finds targets, and attacks automatically while you manage upgrades and equipment. Collect and merge 65 weapons across seven gun types, build three-slot weapon synergies, unlock pets, tackle raids, and use Rebirth to continue progressing. Its Daily Rogue Trial offers a short fair-start run with a shared daily seed and community leaderboard. Mouse and touchscreen controls are supported on desktop and mobile. No account or installation is required; the first launch downloads about 23 MB, and progress is stored locally in the current browser.",
+    categories: ["Idle", "Shooter", "Action"],
+    tags: ["Auto Battle", "Weapon Merge", "Pets", "Raids", "Daily Challenge", "Leaderboard"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, game-file hosting, copying, rehosting, redistribution, embedding, or additional asset rights claimed",
+    sourceUrl: "https://catgunner.games/",
+    attribution: "Idle Cat Gunner by CatGunner; official forest cover downloaded from the submitted game website",
+    embedUrl: "https://catgunner.games/",
+  },
+  {
+    slug: "seafoam-wash",
+    title: "Seafoam Wash",
+    coverImage: "/covers/seafoam-wash.jpg",
+    shortDescription: "Spray away muddy paw prints and reveal colorful scenes in a relaxing 3D wash.",
+    description:
+      "Seafoam Wash, also published as FunWash, is a free 3D pressure-washing game where you hold and drag to clean muddy surfaces, rotate objects to inspect hidden areas, and reveal the artwork underneath. Work through six scenes, switch among seven spray nozzles, play the shared daily challenge, or clean at your own pace. It runs with Three.js and WebGL 2 on desktop and mobile browsers and requires no sign-in or download.",
+    categories: ["Casual", "Simulation", "Puzzle"],
+    tags: ["Pressure Washing", "3D", "Relaxing", "Daily Challenge", "Touch Controls", "WebGL 2"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, copying, rehosting, redistribution, embedding, game-file hosting, or additional asset rights claimed",
+    sourceUrl: "https://seafoam-wash.xuanyuanwushuang.chatgpt.site/",
+    attribution: "Seafoam Wash / FunWash by tianming; official sunset gameplay cover downloaded from the submitted website",
+    embedUrl: "https://seafoam-wash.xuanyuanwushuang.chatgpt.site/",
+  },
+  {
+    slug: "glass-pulse",
+    title: "ガラス抜きチャレンジ｜Glass Pulse",
+    coverImage: "/covers/glass-pulse.png",
+    shortDescription: "Release a glowing ball at the perfect instant and shatter aligned glass panels.",
+    description:
+      "ガラス抜きチャレンジ｜Glass Pulse is an original Japanese timing arcade game. Watch the moving glass panels, then tap, click, or press Space to release a glowing ball when the openings align. The number of panels shattered becomes your score, while alignment accuracy and recent results help you improve each attempt. Choose a difficulty, take on the daily challenge, and save a shareable score card. It is free to play without registration on mobile and desktop browsers.",
+    categories: ["Arcade", "Timing", "Daily Challenge"],
+    tags: ["Japanese", "Glass", "High Score", "Reaction", "Shareable Results", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing submitted with creator permission; no embedding, game-file hosting, copying, rehosting, redistribution, source-code reuse, or additional asset rights granted",
+    sourceUrl: "https://garasunuki.org/",
+    attribution: "Glass Pulse development team; official promotional cover downloaded from garasunuki.org",
+    embedUrl: "https://garasunuki.org/",
+  },
+  {
+    slug: "safar-game",
+    title: "Safar Game",
+    coverImage: "/covers/safar-game.png",
+    shortDescription: "Cruise endlessly through seven Indian landscapes in ten iconic vehicles.",
+    description:
+      "Safar Game is a calm, endless 3D Indian road-trip experience originally created by indie developer Ankur. Drive ten vehicles through seven procedurally generated landscapes with changing weather and day-night conditions. Stop for roadside chai, tune the radio, use autodrive, frame scenes in photo mode, or share a road link with friends. Keyboard, touchscreen, and standard gamepad controls are supported, and no account or download is required.",
+    categories: ["Driving", "Simulation", "Casual"],
+    tags: ["India", "Endless Road", "Procedural", "Dynamic Weather", "Photo Mode", "Gamepad"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, copying, rehosting, redistribution, embedding, game-file hosting, or additional asset rights claimed",
+    sourceUrl: "https://safargame.org/",
+    attribution: "Original game by Ankur; official Safar Game promotional cover downloaded from the submitted website",
+    embedUrl: "https://safargame.org/",
+  },
+  {
+    slug: "meriam-kaleng-simulator",
+    title: "Meriam Kaleng Simulator",
+    coverImage: "/covers/meriam-kaleng-simulator.jpg",
+    shortDescription: "Build five-part tin-can cannons, manage a warung, and battle village rivals.",
+    description:
+      "Meriam Kaleng Simulator is a free 3D simulation and action game inspired by Indonesia's nostalgic tin-can cannon tradition. Assemble custom five-segment cannons in the 360-degree Bengkel workshop, stock shelves and serve customers at a village Warung, then test each build in street battles against local NPCs. Progress and collections save in the current browser. The game runs with WebGL 2 on modern Chrome, Safari, Edge, and Firefox browsers across mobile and PC, with no APK download or signup required.",
+    categories: ["Simulation", "Action", "Crafting"],
+    tags: ["Indonesia", "Tin-Can Cannon", "Workshop", "Shop Management", "NPC Battles", "WebGL 2"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, copying, rehosting, redistribution, embedding, game-file hosting, or additional asset rights claimed",
+    sourceUrl: "https://meriamkalengsimulator.com/",
+    attribution: "Meriam Kaleng Simulator Team; official gameplay cover downloaded from the submitted website",
+    embedUrl: "https://meriamkalengsimulator.com/",
+  },
+  {
+    slug: "evoguess-game",
+    title: "EvoGuess Game",
+    coverImage: "/covers/evoguess-game.png",
+    shortDescription: "Rank four animals by evolutionary closeness and reveal their shared family tree.",
+    description:
+      "EvoGuess Game is a free daily animal-evolution puzzle. Each round presents a target animal and four possible relatives to rank from the most recent shared ancestor to the most distant. Submit the order to reveal an evolutionary tree with estimated divergence dates, then continue through seven rounds for a maximum score of 14. Casual, Hard, and Apex difficulties, practice runs, and the previous seven daily puzzles are available. No signup, payment, or download is required, and completed daily scores save in the browser.",
+    categories: ["Puzzle", "Educational", "Daily Challenge"],
+    tags: ["Animals", "Evolution", "Phylogeny", "Cladogram", "Practice Mode", "Shareable Score"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, copying, rehosting, redistribution, embedding, game-file hosting, photography reuse, or additional asset rights claimed",
+    sourceUrl: "https://evoguessgame.com/",
+    attribution: "EvoGuess Game team; official promotional cover downloaded from the submitted website",
+    embedUrl: "https://evoguessgame.com/",
+  },
+  {
+    slug: "qb-dimes-game",
+    title: "QB Dimes Game",
+    coverImage: "/covers/qb-dimes-game.png",
+    shortDescription: "Read the defense, time six throws, and chase a perfect quarterback score.",
+    description:
+      "QB Dimes Game is an independent six-snap American-football quarterback challenge. Read the pass rush and receiver routes, lock in the release when the target ring flashes, then choose the right throwing lane and pass type. The shared daily sequence uses six snaps and a 600-point scoring system, while unlimited practice and a two-minute drill provide additional ways to sharpen timing and accuracy. Touch controls work on phones and mouse controls on desktop, with no account, payment, or download required.",
+    categories: ["Sports", "Timing", "Daily Challenge"],
+    tags: ["American Football", "Quarterback", "Passing", "Accuracy", "Practice Mode", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no source-code reuse, copying, rehosting, redistribution, embedding, game-file hosting, or additional asset rights claimed",
+    sourceUrl: "https://qbdimesgame.com/",
+    attribution: "QB Dimes Game team; official promotional cover downloaded from the submitted website",
+    embedUrl: "https://qbdimesgame.com/",
+  },
+  {
+    slug: "jom-niaga-pasar-malam",
+    title: "Jom Niaga! Pasar Malam Simulator",
+    coverImage: "/covers/jom-niaga-pasar-malam.jpg",
+    shortDescription: "Price local food, hire staff, and grow a Malaysian night-market business.",
+    description:
+      "Jom Niaga! Pasar Malam Simulator is a free 3D business simulation originally created by Zulhakimi Zambari. Choose from eight Malaysian food stalls, manage stock and menu prices, hire staff, decorate your stall, and expand across three night-market locations. The independent Jom Niaga fan site hosts the game with the original developer's permission and provides Bahasa Melayu and English guidance. It works in mobile and desktop browsers without a download or account, with progress saved locally in the current browser.",
+    categories: ["Simulation", "Management", "Casual"],
+    tags: ["Malaysia", "Night Market", "Food Stalls", "Shop Management", "Staff", "Bilingual"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary original game hosted by an independent fan site with the original developer's permission; external link-only catalog listing; no source-code reuse, copying, rehosting by Threej, redistribution, or additional asset rights claimed",
+    sourceUrl: "https://jomniaga.org/",
+    attribution:
+      "Original game by Zulhakimi Zambari; independent Jom Niaga fan site; official gameplay cover downloaded from the submitted website",
+    embedUrl: "https://jomniaga.org/",
+  },
+  {
+    slug: "pips-hint",
+    title: "Pips Hint",
+    coverImage: "/covers/pips-hint.png",
+    shortDescription: "Place dominoes, satisfy region rules, and request progressive logic hints.",
+    description:
+      "Pips Hint offers free browser-based domino logic practice with multiple difficulty levels. Place every domino across neighboring squares while satisfying each colored region's total, equality, difference, greater-than, or less-than rule. Rotate pieces, undo moves, and request progressive logic hints when stuck instead of immediately revealing the full solution. Guest progress is saved in the current browser, with no registration or download required. The broader site also provides independent hints and walkthroughs for NYT Pips and is not affiliated with The New York Times. Ads may be present.",
+    categories: ["Puzzle", "Logic", "Educational"],
+    tags: ["Dominoes", "Practice Mode", "Progressive Hints", "Region Rules", "Multiple Difficulties", "Guest Play"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only editorial listing; no copying, rehosting, embedding, redistribution, source-code reuse, third-party asset reuse, or additional rights granted",
+    sourceUrl: "https://pipshint.com/?tab=practice",
+    attribution:
+      "Pips Hint Team; official raster app icon retrieved for the submitted website; independent fan-made companion not affiliated with The New York Times",
+    embedUrl: "https://pipshint.com/?tab=practice",
+  },
+  {
+    slug: "play-daily-intuition",
+    title: "Play Daily Intuition",
+    coverImage: "/covers/play-daily-intuition.png",
+    shortDescription: "Trust your senses across five daily perception and estimation challenges.",
+    description:
+      "Play Daily Intuition is a free browser game built around quick perception and estimation tests. Every day at 00:00 UTC, all players receive the same five-round challenge selected from eight test types covering number sense, timing, color recall, spatial memory, angles, reflexes, and related intuition skills. Each round scores accuracy toward a daily total of 500, while unlimited freshly generated practice runs let players continue without changing their daily score or streak. It supports touch controls on phones and tablets as well as desktop browsers, with no account or download required.",
+    categories: ["Daily Challenge", "Puzzle", "Casual"],
+    tags: ["Perception", "Estimation", "Memory", "Timing", "Reflexes", "Practice Mode"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, rehosting, redistribution, game-content reuse, source-code reuse, or additional asset rights granted",
+    sourceUrl: "https://playdailyintuition.com/",
+    attribution: "Play Daily Intuition / TeeWong; official promotional cover downloaded from the submitted website",
+    embedUrl: "https://playdailyintuition.com/",
+  },
+  {
+    slug: "still-stars",
+    title: "Still Stars: The Game",
+    coverImage: "/covers/still-stars.jpg",
+    shortDescription: "Explore the last city on Earth with temporary powers, arcade games, and duels.",
+    description:
+      "Still Stars: The Game is a free 3D science-fiction action adventure from the makers of the Still Stars animated series. Explore the last city on Earth, an orbital ring, and the Moon across seven levels while using a power watch that temporarily grants strength, speed, or disguises. The game also includes forty playable arcade games and online duels where players can face AI immediately or invite a friend with a link. It runs with Three.js on computers, phones, and tablets in nineteen languages, with no account, download, advertising, or purchases required. Buttons inside the game can open related Still Stars episodes on YouTube.",
+    categories: ["Action", "Adventure", "Arcade", "Multiplayer"],
+    tags: ["3D", "Science Fiction", "Power Watch", "Seven Levels", "Online Duels", "19 Languages"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing authorized by the makers; source code is not public and no copying, embedding, rehosting, redistribution, source-code reuse, or additional asset rights are granted",
+    sourceUrl: "https://playstillstars.com/",
+    attribution:
+      "Still Stars team; official 1920x1080 cover downloaded from the maker-provided press kit at playstillstars.com/press",
+    embedUrl: "https://play.playstillstars.com/",
+  },
+  {
+    slug: "xrace",
+    title: "xRace",
+    coverImage: "/covers/xrace.jpg",
+    shortDescription: "Race friends around Mirai Bay or battle for the highest drift score.",
+    description:
+      "xRace is a free 3D browser racing game from Bink Online set in Mirai Bay. Pick a car, tune it in the garage, explore the city, and invite friends into circuit races, 60- or 90-second drift battles, and tandem sessions. Public and invited events support up to eight drivers, while solo play lets racers chase pace ghosts and drift scores. It works on desktop and mobile with keyboard and touch controls and requires no download. The official site blocks iframe embedding, so this listing opens xRace directly in a new tab.",
+    categories: ["Racing", "Multiplayer", "Arcade"],
+    tags: ["3D", "Circuit Racing", "Drifting", "Car Tuning", "Eight Players", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; iframe embedding is blocked and no copying, rehosting, redistribution, source-code reuse, game-file hosting, or additional asset rights are granted",
+    sourceUrl: "https://xrace.io/",
+    attribution: "xRace by Bink Online; official Mirai Bay cover downloaded from the submitted game website",
+    embedUrl: "https://xrace.io/",
+  },
+  {
+    slug: "coovert-ops",
+    title: "Coovert Ops",
+    coverImage: "/covers/coovert-ops.png",
+    shortDescription: "Blend into a pigeon flock, expose rival agents, and survive rooftop spy battles.",
+    description:
+      "Coovert Ops is a free independent 3D browser game from Pigeon Agents Online. Blend into a flock of ordinary pigeons, watch for the red scarf that appears when an agent aims a dart launcher, expose rivals, and become the last agent standing. Practice offline with eleven bots, join public matchmaking, or create a private room for two to twelve players using WebRTC. Daily Hunt provides the same five observation scenes to everyone each day. The game supports mouse and touch controls on WebGL 2-capable computers, phones, tablets, and Chromebooks without a download. It is separate from and unaffiliated with the similarly named Steam game.",
+    categories: ["Action", "Stealth", "Multiplayer", "Daily Challenge"],
+    tags: ["Pigeons", "Social Deduction", "Twelve Players", "Private Rooms", "WebRTC", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, hosting, copying, redistribution, source-code reuse, game-file reuse, or additional asset rights are authorized",
+    sourceUrl: "https://pigeonagents.online/",
+    attribution: "Pigeon Agents Online; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://pigeonagents.online/",
+  },
+  {
+    slug: "rove-mild",
+    title: "Rove Mild",
+    coverImage: "/covers/rove-mild.webp",
+    shortDescription: "Take an unhurried scenic drive with no races, missions, or clock.",
+    description:
+      "Rove Mild is a free single-player scenic driving game designed around enjoying the landscape rather than racing. Explore five regions with eight vehicles, including roads through Monument Valley and the lakes below Mount Fuji. Drive manually, enable Auto drive to move the camera, or use Photo mode to save a postcard containing the current road, vehicle, view, and lighting. Friends can open shared postcards and continue from the same scene. The game supports desktop and mobile browsers with touch controls and optional standard gamepads, with no account, payment, advertising, or download required.",
+    categories: ["Driving", "Simulation", "Casual"],
+    tags: ["Scenic", "Free Roam", "Auto Drive", "Photo Mode", "Postcards", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, rehosting, redistribution, source-code reuse, game-file hosting, or additional asset rights are granted",
+    sourceUrl: "https://rovemild.com/",
+    attribution: "Rove Mild; official Cape Road gameplay cover downloaded from the submitted homepage",
+    embedUrl: "https://rovemild.com/",
+  },
+  {
+    slug: "base-demolish",
+    title: "Base Demolish",
+    coverImage: "/covers/base-demolish.png",
+    shortDescription: "Break weak supports, topple robot forts, and keep the hostages safe.",
+    description:
+      "Base Demolish is a free 3D physics puzzle built around controlled destruction. Aim a cannon at weak supports, use falling floors and beams to clear groups of red robots, and avoid harming the green hostages. Every level provides limited shots, while unlocked islands also offer a sandbox with unlimited ammunition. All 600 levels run in WebGL 2-capable desktop and mobile browsers with keyboard, mouse, or touch controls, without an account or download. This independent browser game is separate from the mobile game of the same name.",
+    categories: ["Puzzle", "Physics", "Action"],
+    tags: ["Demolition", "Cannon", "Robot Forts", "Hostages", "600 Levels", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://basedemolish.com/",
+    attribution: "Base Demolish; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://basedemolish.com/",
+  },
+  {
+    slug: "pairskip",
+    title: "Pairskip",
+    coverImage: "/covers/pairskip.png",
+    shortDescription: "Play seven quick games together on one phone or through a private invite.",
+    description:
+      "Pairskip is a collection of seven free browser games for couples, including Guess Our Memory, Tonight's Date, Daily Couple Challenge, Guess My Five, Would You Rather, Who Is More Likely To?, and a Couple Compatibility Test. Partners can pass one phone back and forth or play apart using a private invitation link, either live or across time zones. Online rooms expire after 48 hours, while saved local rounds remain available in the same browser. Pairskip works on mobile and desktop without a download, account, subscription, credit card, or daily round limit.",
+    categories: ["Multiplayer", "Party", "Casual"],
+    tags: ["Couples", "Two Players", "Pass and Play", "Private Invite", "Long Distance", "Mobile"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no source-code, game-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://couplesgamesonline.com/",
+    attribution: "Pairskip by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://couplesgamesonline.com/",
+  },
+  {
+    slug: "domba-juara",
+    title: "Domba Juara",
+    coverImage: "/covers/domba-juara.jpg",
+    shortDescription: "Train a Domba Garut ram and compete in quick arena duels alone or with a friend.",
+    description:
+      "Domba Juara is a free Indonesian browser arena game inspired by Domba Garut ram contests. Push opponents beyond the white line using charges, guards, dodges, and the Guntur special move. Its modes include an eight-arena league with 44 opponents, a six-arena tournament with 18 stars, 16 exploration routes, daily duels, training, local two-player matches, and a Legend Mission unlocked after becoming champion. Rounds last up to 30 seconds. The game supports touch controls on phones and tablets plus mouse or keyboard controls on computers, with no account, purchase, APK, or download required.",
+    categories: ["Action", "Sports", "Multiplayer", "Daily Challenge"],
+    tags: ["Domba Garut", "Ram Duels", "Local Multiplayer", "Arena", "Indonesian", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no source-code, game-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://gamedombagarut.com/",
+    attribution: "Domba Juara by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://gamedombagarut.com/",
+  },
+  {
+    slug: "maze-generator",
+    title: "Maze Generator",
+    coverImage: "/covers/maze-generator.png",
+    shortDescription: "Create custom printable mazes, answer sheets, and Minecraft build plans.",
+    description:
+      "Maze Generator is a free browser tool for creating random printable puzzles for children, adults, classrooms, and commercial projects. Choose easy, medium, or hard presets; set custom dimensions from 3 to 100 rows and columns; and generate grid, circular, or room-based layouts. A reusable numeric code recreates the same maze later. Print directly or export watermark-free PDFs with optional answer pages, high-resolution PNGs, editable SVGs, Minecraft build-plan PDFs, and .mcfunction files. Generation and exports run locally on phones and computers without an account, installation, or daily limit.",
+    categories: ["Puzzle", "Educational", "Creative"],
+    tags: ["Maze Maker", "Printable", "Solutions", "PDF Export", "Classroom", "Minecraft"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage listing; generated mazes are offered free for home, classroom, and commercial use, while no source-code, site-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://mazegenerator.app/",
+    attribution: "Maze Generator by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://mazegenerator.app/",
+  },
+  {
+    slug: "fivesift",
+    title: "FiveSift",
+    coverImage: "/covers/fivesift.png",
+    shortDescription: "Filter five-letter words, plan stronger guesses, or play daily and unlimited rounds.",
+    description:
+      "FiveSift is a free five-letter word finder and browser word game. Narrow its 12,575-word list using known positions, misplaced and required letters, exclusions, repeated letters, vowel counts, common-word and puzzle-word dictionaries, or a letter rack with blanks. Sort results, request a next guess designed to eliminate more possibilities, copy a candidate, share the current filters, or save a private shortlist in the browser. FiveSift also includes its own six-guess Daily and Unlimited puzzle modes. It works without an account or payment and is an independent English word tool not affiliated with The New York Times.",
+    categories: ["Word", "Puzzle", "Daily Challenge"],
+    tags: ["Five Letter Words", "Word Finder", "Wordle Helper", "Daily Puzzle", "Unlimited", "No Signup"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage listing; no source-code, site-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://find5letterwords.com/",
+    attribution: "FiveSift by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://find5letterwords.com/",
+  },
+  {
+    slug: "sunny-rounds",
+    title: "Sunny Rounds",
+    coverImage: "/covers/sunny-rounds.png",
+    shortDescription: "Enjoy calm, accessible trivia, cards, word, and memory games at your own pace.",
+    description:
+      "Sunny Rounds is a free collection of accessible browser games designed for seniors and relaxed play. Answer five changing daily trivia questions, match cards alone or with a partner on one screen, find six hidden words, play draw-one solitaire with large cards and undo, or reveal a garden through matching tiles. It also provides printable trivia with a separate answer key. Adjustable text sizes, hints, tap controls, keyboard support, and timer-free rounds make the games easier to approach. Progress and garden collectibles stay in the current browser. Sunny Rounds works on computers, tablets, and phones without ads, signup, payment, or downloads.",
+    categories: ["Casual", "Puzzle", "Card", "Daily Challenge"],
+    tags: ["Seniors", "Accessible", "Trivia", "Word Search", "Memory Match", "Solitaire"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage listing; no source-code, game-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://sunnyrounds.com/",
+    attribution: "Sunny Rounds by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://sunnyrounds.com/",
+  },
+  {
+    slug: "arrow-tides",
+    title: "Arrow Tides",
+    coverImage: "/covers/arrow-tides.png",
+    shortDescription: "Clear winding arrows in the right order across daily puzzles and 140 levels.",
+    description:
+      "Arrow Tides is a free browser logic puzzle where each arrow must travel along its bends and escape through a clear edge. Its 140 verified-solvable levels span five rule sets: Classic, Colors, Dock, Slide, and Countdown. A shared daily board rotates between puzzle types throughout the week. Undo, restart, optional hints, full solutions, clean-clear tracking, themes, sound controls, and browser-local progress support relaxed or completionist play. There are no lives, countdown timers, purchases, accounts, or downloads. Tap controls work on phones and tablets, while computers also support mouse and full keyboard navigation.",
+    categories: ["Puzzle", "Logic", "Daily Challenge"],
+    tags: ["Arrows", "140 Levels", "Five Modes", "Hints", "No Timer", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage listing; no source-code, game-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://arrowtides.com/",
+    attribution: "Arrow Tides by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://arrowtides.com/",
+  },
+  {
+    slug: "staravel",
+    title: "Staravel",
+    coverImage: "/covers/staravel.png",
+    shortDescription: "Place one star in every row, column, and region without letting stars touch.",
+    description:
+      "Staravel is a relaxing Star Battle-style logic puzzle with exactly one solution per board. Place one star in each row, column, and colored region while ensuring that no two stars touch, even diagonally. Its campaign begins with approachable 6×6 boards and continues beyond 5,000 levels. Random mode offers endless boards up to 10×10 across Easy, Medium, Hard, Expert, and Master difficulties, while the shared Daily gives everyone the same puzzle. Explanatory hints teach the next logical deduction rather than revealing only an answer. Staravel is free on phones, tablets, and computers without an account or download, can be installed for offline play, and offers optional Plus features.",
+    categories: ["Puzzle", "Logic", "Daily Challenge"],
+    tags: ["Star Battle", "Queens", "5000+ Levels", "Endless", "Hints", "Offline Play"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; no embedding, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are granted",
+    sourceUrl:
+      "https://staravel.app/?lang=en&play=level&utm_source=threej&utm_medium=directory&utm_campaign=levels6",
+    attribution: "Staravel development team; official promotional cover downloaded from the submitted homepage",
+    embedUrl:
+      "https://staravel.app/?lang=en&play=level&utm_source=threej&utm_medium=directory&utm_campaign=levels6",
+  },
+  {
+    slug: "pop-clinic-3d",
+    title: "Pop Clinic 3D",
+    coverImage: "/covers/pop-clinic-3d.png",
+    shortDescription: "Warm, extract, pull, and peel through a tactile clay-style pore spa.",
+    description:
+      "Pop Clinic 3D is a free clay-style 3D spa simulation built around four tactile treatment tools. Warm the area with a steam wand, time extractor releases, pull marked deep plugs with tweezers, and prepare and peel a pore strip. Progress through 24 campaign levels that introduce tools gradually, practice the original 18-pore board without a clock in Relax, or clear as many targets as possible in the 60-second Rush mode. Rotate and zoom the treatment view for precise movements. The WebGL game supports touch controls on mobile devices and mouse controls on desktop browsers without an account, download, or in-game purchases.",
+    categories: ["Simulation", "Casual", "Time Management"],
+    tags: ["Spa", "Clay Style", "24 Levels", "Relax Mode", "60s Rush", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary developer-hosted player; linking and embedding the existing hosted player with credit are permitted, but copying, rehosting, or redistributing game files is not permitted",
+    sourceUrl: "https://popclinic3d.com/",
+    attribution: "Pop Clinic 3D development team; official promotional cover provided by the developer website",
+    embedUrl: "https://popclinic3d.com/embed/pop-clinic",
+  },
+  {
+    slug: "tipping-point",
+    title: "Tipping Point",
+    coverImage: "/covers/tipping-point.jpg",
+    shortDescription: "Estimate where everyday objects balance and test each choice on a fulcrum.",
+    description:
+      "Tipping Point is a free browser balance game from Daily Games. Each round presents an everyday object, such as a hammer, baseball bat, or guitar, assembled from modeled parts and weights. Drag the object until the fulcrum appears to sit beneath its true balance point, then let go to see whether it holds or tips over. Greater accuracy earns more points across a five-round run. The collection contains 921 objects, offering varied shapes and weight distributions to judge visually. Play with drag controls or keyboard arrows without creating an account or downloading an application.",
+    categories: ["Physics", "Casual", "Educational"],
+    tags: ["Balance", "Estimation", "Five Rounds", "921 Objects", "Fulcrum", "No Signup"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage listing; no source-code, game-file, artwork, embedding, hosting, or redistribution rights are implied",
+    sourceUrl: "https://playdaily.org/tipping-point",
+    attribution: "Tipping Point by Daily Games; official promotional cover downloaded from the submitted page",
+    embedUrl: "https://playdaily.org/tipping-point",
+  },
+  {
+    slug: "silk-passage",
+    title: "Silk Passage",
+    coverImage: "/covers/silk-passage.webp",
+    shortDescription: "Play atmospheric 3D backgammon solo, locally with a friend, or by online invite.",
+    description:
+      "Silk Passage is a free 3D backgammon game set on a palace terrace at sunset. Move all fifteen stones into your home board and bear them off before your opponent, with automatic dice handling keeping turns focused on strategy. Play against the computer, share one screen with a friend, or create an online invitation for a remote match. The Three.js game supports mouse controls on desktop and touch controls on mobile devices without an account, installation, or download. Silk Passage was developed with AI coding tools and is not open source.",
+    categories: ["Board", "Strategy", "Multiplayer"],
+    tags: ["Backgammon", "3D", "Computer Opponent", "Local Multiplayer", "Online Invite", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external link-only listing; linking to the official game is permitted, but no source-code, game-file, artwork, embedding, hosting, or redistribution rights are granted",
+    sourceUrl: "https://allfree.games/play/silk-passage/",
+    attribution: "Silk Passage by AllFree.games; official promotional cover downloaded from the submitted page",
+    embedUrl: "https://allfree.games/play/silk-passage/",
+  },
 ];
 
-const games: Game[] = [...coreGames, ...talha37Games];
+const openSourceLicensePatterns = [
+  /^MIT(?:\b|\s)/i,
+  /^Apache-2\.0\b/i,
+  /^AGPL-[0-9.]+/i,
+  /^GPL-[0-9.]+/i,
+  /^MPL-[0-9.]+/i,
+  /^Code MPL-[0-9.]+/i,
+  /^BSD(?:\b|-)/i,
+  /^ISC\b/i,
+  /^Zlib\b/i,
+  /^AEGIS Attribution License\b/i,
+];
+
+function addDerivedCategories(game: Game): Game {
+  const isOpenSource = openSourceLicensePatterns.some((pattern) => pattern.test(game.license));
+  if (!isOpenSource || game.categories.includes("Open Source")) {
+    return game;
+  }
+
+  return {
+    ...game,
+    categories: [...game.categories, "Open Source"],
+  };
+}
+
+const categorizedCoreGames = coreGames.map(addDerivedCategories);
+const categorizedTalha37Games = talha37Games.map(addDerivedCategories);
+const games: Game[] = [...categorizedCoreGames, ...categorizedTalha37Games];
 
 export function getAllGames(): Game[] {
   return games;
 }
 
 export function getNewestGames(limit = 5): Game[] {
-  return [...coreGames].slice(-limit).reverse();
+  return [...categorizedCoreGames].slice(-limit).reverse();
 }
 
 export function sortGamesByNewest(gamesToSort: Game[]): Game[] {
@@ -3029,7 +3486,7 @@ export function searchGames(query?: string, category?: string): Game[] {
     }
 
     const q = query.toLowerCase();
-    const text = `${game.title} ${game.shortDescription} ${game.tags.join(" ")}`.toLowerCase();
+    const text = `${game.title} ${game.shortDescription} ${game.categories.join(" ")} ${game.tags.join(" ")}`.toLowerCase();
     return categoryMatch && text.includes(q);
   });
 }
