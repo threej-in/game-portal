@@ -45,5 +45,5 @@ Create the upload ZIP from this folder only. Do not zip the whole project root.
 From PowerShell in the project root:
 
 ```powershell
-Compress-Archive -Path chrome-extension\manifest.json,chrome-extension\popup.html,chrome-extension\popup.css,chrome-extension\popup.js,chrome-extension\icons -DestinationPath threej-games-extension-v1.1.1.zip -Force
+Compress-Archive -Path chrome-extension\manifest.json,chrome-extension\popup.html,chrome-extension\popup.css,chrome-extension\popup.js,chrome-extension\icons -DestinationPath threej-games-extension-v1.1.4.zip -Force
 ```

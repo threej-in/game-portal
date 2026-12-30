@@ -264,6 +264,7 @@ input:focus-visible {
 .game-card {
   position: relative;
   min-width: 0;
+  min-height: 166px;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -290,7 +291,7 @@ input:focus-visible {
 .cover-wrap {
   position: relative;
   display: block;
-  aspect-ratio: 16 / 9;
+  height: 106px;
   overflow: hidden;
   background: #0b1520;
 }

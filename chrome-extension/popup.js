@@ -82,8 +82,6 @@ function getVisibleGames() {
     visible = visible
       .filter((game) => recentOrder.has(game.slug))
       .sort((a, b) => recentOrder.get(a.slug) - recentOrder.get(b.slug));
-  } else {
-    visible = [...visible].sort((a, b) => a.title.localeCompare(b.title));
   }
 
   if (selectedCategory !== "all") {
@@ -143,9 +141,15 @@ function renderGames() {
       const category = fragment.querySelector(".game-category");
       const saveButton = fragment.querySelector(".save-button");
 
+      image.loading = "eager";
+      image.decoding = "async";
+      image.referrerPolicy = "no-referrer";
       image.src = new URL(game.coverImage, SITE_ORIGIN).href;
       image.alt = `${game.title} cover`;
-      image.addEventListener("error", () => coverWrap.classList.add("has-error"));
+      image.addEventListener("error", () => {
+        coverWrap.classList.add("has-error");
+        image.removeAttribute("src");
+      }, { once: true });
       fallback.textContent = initials(game.title);
       title.textContent = game.title;
       category.textContent = game.categories[0] || (game.mobile ? "Mobile game" : "Browser game");
