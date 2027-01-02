@@ -43,7 +43,12 @@ export function GameCard({ game }: GameCardProps) {
           </span>
         </div>
         <div className="mt-4 flex items-center gap-2">
-          <Link className="btn btn-primary flex-1" href={game.ageRating ? `/game/${game.slug}` : `/play/${game.slug}`}>
+          <Link
+            className="btn btn-primary flex-1"
+            href={game.ageRating ? `/game/${game.slug}` : `/play/${game.slug}`}
+            target={game.openInNewTab ? "_blank" : undefined}
+            rel={game.openInNewTab ? "noreferrer" : undefined}
+          >
             {game.ageRating ? "Age warning" : "Play now"}
           </Link>
           <Link className="btn btn-secondary px-3" href={`/game/${game.slug}`} aria-label={`View details for ${game.title}`}>

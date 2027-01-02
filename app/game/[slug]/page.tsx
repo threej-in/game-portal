@@ -147,7 +147,12 @@ export default async function GameDetailsPage({ params }: GameDetailsPageProps) 
           ))}
         </div>
         <div className="mt-6 flex items-center gap-2">
-          <Link href={`/play/${game.slug}`} className="btn btn-primary">
+          <Link
+            href={`/play/${game.slug}`}
+            className="btn btn-primary"
+            target={game.openInNewTab ? "_blank" : undefined}
+            rel={game.openInNewTab ? "noreferrer" : undefined}
+          >
             {game.ageRating ? "Open 18+ external site" : "Play now"}
           </Link>
           <a href={game.sourceUrl} className="btn btn-secondary" target="_blank" rel="noreferrer">

@@ -131,6 +131,8 @@ export default async function Home({ searchParams }: HomePageProps) {
                 href={game.ageRating ? `/game/${game.slug}` : `/play/${game.slug}`}
                 className="absolute inset-0 z-10"
                 aria-label={game.ageRating ? `View age warning for ${game.title}` : `Play ${game.title}`}
+                target={game.openInNewTab ? "_blank" : undefined}
+                rel={game.openInNewTab ? "noreferrer" : undefined}
               />
               <Image
                 src={game.coverImage}

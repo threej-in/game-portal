@@ -1,4 +1,4 @@
-import { talha37Games } from "./talha37-games";
+﻿import { talha37Games } from "./talha37-games";
 
 export type Game = {
   slug: string;
@@ -16,6 +16,7 @@ export type Game = {
   sourceUrl: string;
   attribution: string;
   embedUrl: string;
+  openInNewTab?: boolean;
 };
 
 const coreGames: Game[] = [
@@ -3640,6 +3641,246 @@ const coreGames: Game[] = [
     sourceUrl: "https://thedayyouwereborngame.org/",
     attribution: "The Day You Were Born by The Day You Were Born; official promotional cover downloaded from the submitted homepage",
     embedUrl: "https://thedayyouwereborngame.org/",
+  },
+  {
+    slug: "teiso-tower",
+    title: "Teiso Tower",
+    coverImage: "/covers/teiso-tower.png",
+    shortDescription: "Level a cornerstone to 0.00 degrees and build a Tokyo skyscraper in ten seconds.",
+    description:
+      "Teiso Tower is a free Japanese 3D physics and timing game. Tap and hold the higher side of a cornerstone, then release to strike it with a mallet and level the spirit bubble as close to 0.00 degrees as possible within ten seconds. The closer the result, the taller your Tokyo skyscraper grows. Normal, Daily, and Practice modes are available, with anonymous rankings and phone/PC browser support without a download or signup.",
+    categories: ["Arcade", "Physics", "Casual"],
+    tags: ["Timing", "Physics", "Japanese", "Daily Challenge", "3D", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://teiso.app/",
+    attribution: "Teiso Tower by Teiso Tower; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://teiso.app/",
+  },
+  {
+    slug: "worldiqtest-numerical-reasoning",
+    title: "WorldIQTest - Numerical Reasoning",
+    coverImage: "/covers/worldiqtest-numerical-reasoning.jpg",
+    shortDescription: "Solve number paths and numerical analogies with explanations for every pattern.",
+    description:
+      "WorldIQTest - Numerical Reasoning is a free external brain-training exercise. Find missing values in ten generated number paths or solve five numerical analogies by identifying the hidden rule and applying it to a new pair. Each answer is checked in the browser and the underlying operation is explained, while practice history stays local without an account. This catalog entry links to the original training page and does not embed or redistribute the game.",
+    categories: ["Puzzle", "Educational", "Math"],
+    tags: ["Numerical Reasoning", "Number Patterns", "Analogies", "Brain Training", "Practice", "No Signup"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://www.worldiqtest.com/training/numerical-reasoning",
+    attribution: "WorldIQTest by IVKO Solutions LLC; official promotional cover downloaded from the submitted page",
+    embedUrl: "https://www.worldiqtest.com/training/numerical-reasoning",
+  },
+  {
+    slug: "yatra-kathmandu-fun",
+    title: "Yatra Kathmandu Fun",
+    coverImage: "/covers/yatra-kathmandu.png",
+    shortDescription: "Ride four bikes through Kathmandu streets with deliveries, stunts, rain, and night lighting.",
+    description:
+      "Yatra Kathmandu Fun is an independent MIT-based edition of Kathmandu Flow built with Three.js. Explore a browser recreation of Kathmandu's street layout on foot or by motorbike, choose from four bikes and eight landmarks, deliver food across town, and try wheelies, stoppies, drifts, and burnouts. Day/night settings, monsoon rain, a garage, map, postcard mode, keyboard controls, and phone touch controls are included. The game is available as an external link and remains hosted by Yatra Kathmandu Fun.",
+    categories: ["Driving", "Racing", "Simulation"],
+    tags: ["Kathmandu", "Motorbike", "Three.js", "Open Source", "Stunts", "WebGL 3D"],
+    featured: false,
+    mobile: true,
+    license:
+      "MIT base project (Kathmandu Flow); independent external edition with no additional hosting or asset rights claimed",
+    sourceUrl: "https://yatrakathmandu.fun/",
+    attribution: "Yatra Kathmandu Fun team; independent Kathmandu Flow edition; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://yatrakathmandu.fun/",
+  },
+  {
+    slug: "mp-bus-simulator",
+    title: "MP Bus Simulator",
+    coverImage: "/covers/mp-bus-simulator.jpg",
+    shortDescription: "Drive a bus along a fictional Bhopal lakefront, collect passengers, and park for points.",
+    description:
+      "MP Bus Simulator is a free browser driving game built with Three.js. Drive along fictional Madhya Pradesh routes inspired by Bhopal, pick up nine passengers at three Lake Line stops, and brake into the center of each bay for a perfect score. Choose Start Service, Free Drive, Highway Race, or longer intercity routes, then challenge a friend with a shared route link. The game supports phone and desktop controls and requires WebGL 2.",
+    categories: ["Driving", "Simulation", "Racing"],
+    tags: ["Bus", "Bhopal", "Three.js", "Passenger Stops", "Highway Race", "WebGL 2"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://mpbussimulator.net/",
+    attribution: "MP Bus Simulator by Anoxia; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://mpbussimulator.net/",
+  },
+  {
+    slug: "lava-miner-3d",
+    title: "Lava Miner 3D",
+    coverImage: "/covers/lava-miner-3d.jpg",
+    shortDescription: "Mine treasure inside a live volcano, upgrade your crew, and survive falling lava bombs.",
+    description:
+      "Lava Miner 3D is a free Three.js incremental digging game by solo developer Mert. Move a crane through a live volcano, hold to fill the scoop, unload ore before it melts, and invest in stronger scoops, cranes, heat armor, robots, and autopilot mining. Deeper layers add lava bombs, special powers, and permanent upgrades after eruptions. Progress saves in the current browser, and the game supports mouse or finger controls on phones and computers without a download or signup.",
+    categories: ["Simulation", "Idle", "Arcade"],
+    tags: ["Mining", "Volcano", "Incremental", "Robots", "Three.js", "WebGL 2"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external playable-page link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://mert-keskin3444444.github.io/lavmadencisi/en/",
+    attribution: "Lava Miner 3D by Mert; official promotional cover downloaded from the submitted playable page",
+    embedUrl: "https://mert-keskin3444444.github.io/lavmadencisi/en/",
+  },
+  {
+    slug: "draw-a-lie-guide",
+    title: "Draw a Lie - Independent Fan Guide",
+    coverImage: "/covers/draw-a-lie-guide.svg",
+    shortDescription: "Learn Bluff and Impostor modes, card painting, and when to call a bluff.",
+    description:
+      "Draw a Lie - Independent Fan Guide is an unofficial reading resource for players of the 2-6 player party game. It explains the differences between Bluff and Impostor modes, how painting cards works, when to call a bluff, and where to find answers to common questions and platform news. This is a guide rather than the playable game or its official site; the listing opens the independent guide directly and does not embed, copy, or host game assets.",
+    categories: ["Guide"],
+    tags: ["Bluff", "Impostor", "Party Game", "FAQs", "Fan Guide"],
+    featured: false,
+    mobile: true,
+    license:
+      "Independent external guide listing; no game embedding, source-code reuse, copying, rehosting, redistribution, or game-asset reuse permission provided",
+    sourceUrl: "https://drawalie.com/",
+    attribution: "Independent guide at Drawalie.com; original Draw a Lie game rights remain with its respective owners",
+    embedUrl: "https://drawalie.com/",
+  },
+  {
+    slug: "slice-that-fish",
+    title: "Slice That Fish",
+    coverImage: "/covers/slice-that-fish.png",
+    shortDescription: "Time chef cuts across 40 levels, or switch sides and help the fish dodge the blade.",
+    description:
+      "Slice That Fish is an independent, unofficial browser arcade game. Time the chef's cuts across 40 levels, or switch roles and guide the fish as it dodges the blade. It is free to play on phones and computers and remains hosted on the official site as an external link only.",
+    categories: ["Arcade", "Action", "Casual"],
+    tags: ["Fish", "Timing", "Dodge", "40 Levels", "Two Modes", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external homepage link-only listing; no embedding, copying, hosting, rehosting, redistribution, source-code reuse, game-file reuse, or additional asset rights are permitted",
+    sourceUrl: "https://slicethatfish.io/",
+    attribution: "Slice That Fish by Kel Lee; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://slicethatfish.io/",
+    openInNewTab: true,
+  },
+  {
+    slug: "rapid-tide",
+    title: "Rapid Tide",
+    coverImage: "/covers/rapid-tide.jpg",
+    shortDescription: "Race powerboats through four environments, upgrade your fleet, and explore in Free Ride mode.",
+    description:
+      "Rapid Tide is a free browser powerboat racing game with nine boats, four racing environments, vehicle upgrades, custom paint jobs, career progression, achievements, weekly challenges, global leaderboards, and an open-world Free Ride mode. It supports keyboard, touch, and game controllers on desktop and mobile devices, with no installation or signup required.",
+    categories: ["Racing", "Sports", "Simulation"],
+    tags: ["Powerboat", "Career", "Free Ride", "Upgrades", "WebGPU", "Controllers"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external playable-page listing; the game remains hosted at rapid-tide.vercel.app and is not copied or rehosted here",
+    sourceUrl: "https://rapid-tide.vercel.app/",
+    attribution: "Rapid Tide by its independent development team; official title artwork downloaded from the submitted homepage",
+    embedUrl: "https://rapid-tide.vercel.app/",
+  },
+  {
+    slug: "grid-zero",
+    title: "Grid Zero",
+    coverImage: "/covers/grid-zero.png",
+    shortDescription: "Command air, ground, and naval forces across a real-time battlefield with three rival factions.",
+    description:
+      "Grid Zero is a desktop real-time strategy game where the Coalition, Pact, and Rebels fight across air, ground, and naval fronts. Build airbases, scramble fighters, lead assaults, and reduce contested cities to rubble using mouse and keyboard controls. The official page recommends a laptop or desktop-sized screen and is not suitable for phones or small tablets.",
+    categories: ["Strategy", "Action", "Simulation"],
+    tags: ["Real-Time Strategy", "Air Combat", "Naval Combat", "Ground Combat", "Three Factions", "Desktop"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external playable-page listing; the game remains hosted at gridzero.cleut.com and is not copied or rehosted here",
+    sourceUrl: "https://gridzero.cleut.com/",
+    attribution: "Grid Zero by its independent developer; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://gridzero.cleut.com/",
+  },
+  {
+    slug: "enneagramwing",
+    title: "EnneagramWing",
+    coverImage: "/covers/enneagramwing.png",
+    shortDescription: "Explore nine Enneagram types and neighboring wings in a longer self-reflection questionnaire.",
+    description:
+      "EnneagramWing is a proprietary browser-based personality self-reflection questionnaire, not a scored arcade game or a diagnostic tool. Explore the nine-point diagram and optionally answer 108 statements over about 20 minutes to receive a free result covering type, wing, instinctual subtype, and development range. No sign-up is required, but responses are saved on the service and detailed reports are paid. The result must not be used for diagnosis, hiring, selection, or other high-stakes decisions.",
+    categories: ["Trivia", "Educational"],
+    tags: ["Personality Quiz", "Enneagram", "Self Reflection", "108 Questions", "Wings"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external-link-only listing; no embedding, rehosting, redistribution, code, questions, screenshots, branding, or other asset reuse is permitted",
+    sourceUrl: "https://enneagramwing.com/en",
+    attribution: "EnneagramWing by Alex Pavlov; official promotional cover downloaded from the submitted page",
+    embedUrl: "https://enneagramwing.com/en",
+  },
+  {
+    slug: "typing-race-with-friends",
+    title: "Typing Race with Friends",
+    coverImage: "/covers/typing-race-with-friends.png",
+    shortDescription: "Race 2 to 5 friends through the same word set in a private room and compare your typing speed.",
+    description:
+      "Typing Race with Friends is a free multiplayer browser typing game for two to five players. Create a private room, share the invite link or code, and race through the same 10, 25, or 50 English words. Missed keys must be corrected before you can continue, and the results compare finishing position, accuracy, and words per minute. Guest play works on desktop and mobile without an account.",
+    categories: ["Typing", "Racing", "Multiplayer"],
+    tags: ["Typing Race", "Friends", "Private Rooms", "WPM", "Accuracy", "2-5 Players"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external playable-page link-only listing; no redistribution, copying, rehosting, source-code reuse, or asset reuse permission is provided",
+    sourceUrl: "https://typingtestrank.com/race",
+    attribution: "Typing Race with Friends by TypingTestRank; official promotional cover downloaded from the submitted page",
+    embedUrl: "https://typingtestrank.com/race",
+  },
+  {
+    slug: "biri-biri-game",
+    title: "Biri Biri Game",
+    coverImage: "/covers/biri-biri-game.jpg",
+    shortDescription: "Keep your balance on numb legs and cross a temple hall to offer incense without toppling it.",
+    description:
+      "Biri Biri Game is a free 3D temple balance game inspired by a Japanese indie game concept. After kneeling in seiza, steady your numb legs, walk across the temple hall, and offer incense without losing your balance or sending the room tumbling. It runs in desktop and mobile browsers without a download or sign-up.",
+    categories: ["Arcade", "Simulation", "Casual"],
+    tags: ["Balance", "Temple", "3D", "Physics", "Seiza", "Mobile Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external playable-page listing; the game remains hosted at biri-biri-game.com and is not copied or rehosted here",
+    sourceUrl: "https://biri-biri-game.com/",
+    attribution: "Biri Biri Game by its independent developer; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://biri-biri-game.com/",
+  },
+  {
+    slug: "copper-run",
+    title: "Copper Run",
+    coverImage: "/covers/copper-run.png",
+    shortDescription: "Drive cargo between 14 African cities, practice safe cornering, or race the delivery clock.",
+    description:
+      "Copper Run is a free WebGL 2 truck-driving game from Mirai. Practice safe cornering with copper coils, take freight deliveries against a deadline, or explore 14 fictional African cities at your own pace. The official page includes keyboard and touch controls, with no installation or account required.",
+    categories: ["Driving", "Simulation", "Racing"],
+    tags: ["Truck", "African Cities", "Cargo", "Delivery", "WebGL 2", "Touch Controls"],
+    featured: false,
+    mobile: true,
+    license:
+      "Proprietary external playable-page link-only listing; the game remains hosted at africantruckgame.com and is not copied or rehosted here",
+    sourceUrl: "https://africantruckgame.com/",
+    attribution: "Copper Run by Mirai; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://africantruckgame.com/",
+  },
+  {
+    slug: "MWNeus",
+    title: "MWNeus",
+    coverImage: "/covers/MWNeus.jpg",
+    ageRating: "18+",
+    shortDescription: "MWNeus is a completed adult sandbox game.",
+    description:
+      "MWNeus is a completed adult sandbox game where you live with your childhood friend Neus, a bit of a tsundere who's keeping a secret. Your goal? Make her submit to your cock.",
+    categories: ["Sandbox", "Adult", "Simulation"],
+    tags: ["Neus", "Sandbox", "Adult", "Simulation"],
+    featured: false,
+    mobile: false,
+    license:
+      "Proprietary external playable-page link-only listing; the game remains hosted at africantruckgame.com and is not copied or rehosted here",
+    sourceUrl: "https://gamex.to/game/mwneus",
+    attribution: "MWNeus by MWNeus; official promotional cover downloaded from the submitted homepage",
+    embedUrl: "https://gamex.to/game/mwneus",
   },
 ];
 
